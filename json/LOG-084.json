@@ -11,7 +11,7 @@
   "inicioCaptura": "",
   "iniciativa": "Consultoria",
   "pmo": "",
-  "risco": "",
+  "risco": "Baixo",
   "status": "L2",
   "situacao": "Planejado",
   "prioridade": "",
@@ -3777,7 +3777,7 @@
   "fonte": {
     "arquivo": "LOG-084 - 4991 - Aumento da taxa de retorno de acessórios.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-084%20-%204991%20-%20Aumento%20da%20taxa%20de%20retorno%20de%20acess%C3%B3rios.xlsx?web=1",
-    "extraidoEm": "2026-11-30T15:21:47-03:00",
-    "excelModificadoEm": "2026-11-30T15:14:38-03:00"
+    "extraidoEm": "2026-11-30T17:06:01-03:00",
+    "excelModificadoEm": "2026-11-30T16:48:58-03:00"
   }
 }
