@@ -1191,6 +1191,11 @@
       "detalhe": "Catalde disponibilizou via e-mail o descritivo de precificação de frete"
     },
     {
+      "data": "2026-11-30",
+      "acoes": "Mck : Disponibilizar a list da transportadoras finalitas",
+      "detalhe": "Lista transportadoras finalista\nAerotrafic\nCabral (Lognos)\nIntegra\nCelistics \nIntermodal (IBL)\nDSLOG \nAerosoft\nRhomega"
+    },
+    {
       "data": "2026-11-27",
       "acoes": "Compras : Agendar comite para avaliar IBL e CABRAL antes de fechar o cenário final do BID.\nCompras: Para antecipar a minuta de contrato para as transportadoras novas.\nMck : To do, apresentar estudo comparando a tabela da expressa com a tabela convencional, cruzando redução de SLA e aumento de custo.\nMck: Recalcular as tebaelas FTL e lTL para eliminar possiveis overlaps",
       "detalhe": "Mck:Agenda chekpoint executivo\nMck apresentou o cenário com R4 (impacto 12.3MM ) e os impactos considerando todos forncedores + cenário sem Mctech e sem IBL (6,2MM)\nMck: Apresentou o cenário de SLA, na média foram mantidos em relação as tabelas atuais, LTL e FTL tiveram em média 1 dia de redução e AEREO um dia de acresc"
@@ -3955,7 +3960,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-11-30T15:03:42-03:00",
-    "excelModificadoEm": "2026-11-30T14:49:21-03:00"
+    "extraidoEm": "2026-11-30T17:22:54-03:00",
+    "excelModificadoEm": "2026-11-30T17:06:03-03:00"
   }
 }
