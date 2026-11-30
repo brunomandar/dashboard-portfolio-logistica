@@ -549,6 +549,8 @@ def processar(caminho):
             "arquivo": arquivo,
             "url": urllib.parse.quote(URL_PASTA_SHAREPOINT + arquivo, safe=":/") + "?web=1",
             "extraidoEm": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+            # data da última gravação do Excel no PC (mostra se o OneDrive trouxe a versão nova)
+            "excelModificadoEm": dt.datetime.fromtimestamp(os.path.getmtime(caminho)).astimezone().isoformat(timespec="seconds"),
         },
     }
     wb.close()
@@ -603,7 +605,7 @@ def main():
             projetos.append(projeto)
             vistos[pid] = nome
             reprog = [etapa for etapa in projeto["macroAtividades"] + projeto["cronogramaDetalhado"] if etapa.get("anotacao")]
-            print(f"  OK  {pid}  {projeto['projeto']}  [{len(projeto['entregaveis'])} entregável(is)]" + (f"  [{len(reprog)} etapa(s) reprogramada(s)]" if reprog else ""))
+            print(f"  OK  {pid}  {projeto['projeto']}  [{len(projeto['entregaveis'])} entregável(is)]  [Excel salvo em {projeto['fonte']['excelModificadoEm'][:16].replace('T', ' ')}]" + (f"  [{len(reprog)} etapa(s) reprogramada(s)]" if reprog else ""))
             for etapa in reprog:
                 print(f"        - {etapa.get('numero')} {etapa.get('atividade')}: {etapa['anotacao']}")
         except Exception as erro:  # segue com os demais projetos
@@ -618,6 +620,32 @@ def main():
     nomes_json = [f"{p['id']}.json" for p in projetos]
     agora = dt.datetime.now().astimezone().isoformat(timespec="seconds")
 
+    # Horário de atualização só muda quando o CONTEÚDO do projeto mudou.
+    # Se o Excel não mudou, mantém o horário anterior (assim o Git só vê mudança real).
+    def sem_carimbo(p):
+        copia = json.loads(json.dumps(p, ensure_ascii=False, default=str))
+        copia.get("fonte", {}).pop("extraidoEm", None)
+        copia.get("fonte", {}).pop("excelModificadoEm", None)
+        return copia
+    alterados = []
+    nomes_antes = {os.path.basename(a) for a in glob.glob(os.path.join(PASTA_JSON, "LOG-*.json"))}
+    for projeto, nome in zip(projetos, nomes_json):
+        anterior = None
+        try:
+            with open(os.path.join(PASTA_JSON, nome), encoding="utf-8") as f:
+                anterior = json.load(f)
+        except Exception:
+            anterior = None
+        if anterior and sem_carimbo(anterior) == sem_carimbo(projeto):
+            projeto["fonte"]["extraidoEm"] = anterior.get("fonte", {}).get("extraidoEm") or agora
+            if anterior.get("fonte", {}).get("excelModificadoEm"):
+                projeto["fonte"]["excelModificadoEm"] = anterior["fonte"]["excelModificadoEm"]
+        else:
+            projeto["fonte"]["extraidoEm"] = agora
+            alterados.append(projeto["id"])
+    lista_mudou = set(nomes_json) != nomes_antes
+    dados_em = agora if lista_mudou else max([p["fonte"]["extraidoEm"] for p in projetos] or [agora])
+
     for projeto, nome in zip(projetos, nomes_json):
         with open(os.path.join(PASTA_JSON, nome), "w", encoding="utf-8") as f:
             json.dump(projeto, f, ensure_ascii=False, indent=2, default=lambda v: 
@@ -630,7 +658,7 @@ def main():
             os.remove(antigo)
             removidos.append(os.path.basename(antigo))
 
-    indice = {"schemaVersion": "1.0", "geradoEm": agora, "totalProjetos": len(nomes_json), "arquivos": nomes_json}
+    indice = {"schemaVersion": "1.0", "geradoEm": dados_em, "totalProjetos": len(nomes_json), "arquivos": nomes_json}
     with open(os.path.join(PASTA_JSON, "projects.index.json"), "w", encoding="utf-8") as f:
         json.dump(indice, f, ensure_ascii=False, indent=2)
     with open(os.path.join(PASTA_JSON, "projects.index.js"), "w", encoding="utf-8") as f:
@@ -642,7 +670,7 @@ def main():
 
     with open(os.path.join(BASE_DIR, "MANIFESTO.txt"), "w", encoding="utf-8") as f:
         f.write("DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO\n\n")
-        f.write(f"Projetos JSON: {len(nomes_json)}\nGerado em: {agora}\n\nProjetos:\n")
+        f.write(f"Projetos JSON: {len(nomes_json)}\nDados atualizados em: {dados_em}\n\nProjetos:\n")
         f.writelines(f"- {n}\n" for n in nomes_json)
         if erros:
             f.write("\nArquivos com erro (não publicados):\n")
@@ -650,6 +678,8 @@ def main():
 
     print("")
     print(f"Projetos gerados: {len(projetos)}")
+    print(f"Projetos com dados alterados nesta rodada: {len(alterados)}" + (f" ({', '.join(alterados)})" if alterados else " (nenhum Excel mudou)"))
+    print(f"Última atualização real dos dados: {dados_em}")
     if ignorados:
         print(f"Ignorados (modelos): {', '.join(ignorados)}")
     if removidos:

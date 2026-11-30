@@ -376,6 +376,11 @@ window.DASHBOARD_SHOW_META = true;
     );
   }
 
+  // Última atualização REAL dos dados: horário em que algum projeto mudou (gravado pelo gerar_jsons.py)
+  function dataUpdatedAt(projects) {
+    const times = arrayOf(projects).map(project => Date.parse(project?.fonte?.extraidoEm || '')).filter(Number.isFinite);
+    return times.length ? new Date(Math.max(...times)) : new Date();
+  }
   function renderHero(projects) {
     const topArea = topKey(countsBy(state.projects, project => project.area));
     const updateDate = state.updatedAt || new Date();
@@ -1431,7 +1436,7 @@ window.DASHBOARD_SHOW_META = true;
       const projects = prepareProjects(await loadProjects({ force: true }));
       if (!projects.length) throw new Error('Nenhum projeto compatível foi carregado.');
       state.projects = projects;
-      state.updatedAt = new Date();
+      state.updatedAt = dataUpdatedAt(projects);
       renderDashboard();
       if (state.selectedId) {
         const selected = state.projects.find(project => project.id === state.selectedId);
@@ -1485,7 +1490,7 @@ window.DASHBOARD_SHOW_META = true;
       const projects = prepareProjects(await loadProjects());
       if (!projects.length) throw new Error('Nenhum projeto compatível foi carregado.');
       state.projects = projects;
-      state.updatedAt = new Date();
+      state.updatedAt = dataUpdatedAt(projects);
       setupMultiFilters();
       window.dashboardFilters = currentFilters();
       renderDashboard();
