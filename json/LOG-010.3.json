@@ -113,7 +113,7 @@
       "numero": "09.",
       "atividade": "Deadline envio RFP Round 3",
       "responsavel": "Compras",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-11-09",
       "fim": "2026-11-24",
       "anotacao": ""
@@ -122,7 +122,7 @@
       "numero": "10.",
       "atividade": "Equalização Round Round 3",
       "responsavel": "Compras/McK/Log",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-25",
       "fim": "2026-12-01",
       "anotacao": ""
@@ -1149,6 +1149,11 @@
   ],
   "historico": [
     {
+      "data": "2026-11-27",
+      "acoes": "Mck: montar para Móvel uma visão semelhante à de Engenharia, mostrando a cobertura por região/rota e fornecedores disponíveis",
+      "detalhe": "Mck:Agenda chekpoint executivo\nMck R3 concluido com ganho aproximado de 2,2 MM mas que pode variar devido os custos de escoltas que não foram apurados.\nSerá realizado uma ultima volta com a Brinks para inclusão dos custos de escolta.\nOs fornecedores finalistas já foram encaminhados para avaliação, mas a devolutiva de risco ainda estava pendente. A intenção é fechar essa análise antes da decisão definitiva de premiação\nLogistica : Solicitou que as rotas que tem cobertura da Brinks seja havalida a possibilidade de manter um quarto para backup."
+    },
+    {
       "data": "2026-11-12",
       "acoes": "Mckinsey: Usar Romega como referência para pressionar os outros a baixar preço de escolta, e conversar pessoalmente com a Márcia antes de dar feedback aos fornecedores para não faltar nada.\n\nMckinsey: Enviar bullet points para fornecedores com o que falta cotar (principalmente escolta da Brinks + meso pendentes)\n\nJaime/Raquel: Analisar a planilha de equalização salva na rede e identificar oportunidades e possiveis correções.",
       "detalhe": "Reunião Equalização do Bid Móvel - 12/11/26\nFornecedores cotaram por mesorregião e terminaram de cotar o longtail rota a rota, agora temos visão completa. Próximo round é para as transportadoras cotarem alguma coisa que faltou, como escolta por exemplo.\n*Cabral: cotou quase tudo, mas está com precificação mais alta, pouco competitiva. Serve como 3ª tabela para algumas regiões.\n*Celist: ganhou pouca coisa, só 2%. Já foi forte no RJ, perdeu tabela e hoje só faz cotação. Pode voltar.\n*Brinks: cotou frete, mas não cotou a tabela de escolta - ponto pendente.\n*Referência usada: tabela vigente com a IBL, e cotações de BR Samor, Cabral, Cenistics, IBL atualizada, Intermodal (IBL + Romega / Romega + TPC).\nTema central: Escolta\nPonto crítico que pode mudar muito a  projeção de cenários.\n* Hoje o TMS da Móvel é direcionado: SP vai para Omega, Sul vai para IBL, etc. Não calcula escolta na escolha.\n*Ideia futura: TMS escolher menor preço total, igual Engenharia, mas incluindo escolta parametrizada.\n* Risco: transportador com frete mais barato pode ter escolta muito mais cara e ficar mais caro no total\n*Problema operacional: hoje o transportador é definido no protocolo, antes da escolta. A escolta é definida depois, pelo somatório do romaneio inteiro (agrupamento de protocolos).Regra geral: acima de R$ 500 mil no Brasil, R$ 250 mil no RJ exige escolta. Tem variações no PGR (trajeto inteiro, só 150km de saída, etc).E a escolta tem que ser obrigatoriamente do mesmo transportador do romaneio. Não dá para pegar romaneio da Brinks e usar escolta mais barata da Cenistics, por exemplo.Por isso, para simulação dá para estimar, mas para implementar no sistema é mais complexo.\nO que está sendo cotado\n-Mesorregião para rodoviário, aéreo e dedicado.\n-Tabela Expressa (CV) na Móvel, com SLA padrão e SLA expresso separados. Exemplo Intermodal (fornecedor nota 10 no preenchimento - FTL + Meso): Simões Filho - Salvador cai de 4 para 2 dias, 5 para 3, etc. Redução média de 30% a 40% no SLA, alguns casos 50% (4 dias -> 2 dias, 8 dias -> 6 dias)."
@@ -1169,7 +1174,7 @@
       "detalhe": "No que se refere à Movel, o Bruno apresentou uma visão geral das atualizações realizadas na base de fornecedores da operação Expressa, com foco principal nos fornecedores de frete por moto.\nTambém foi informado que o BID está dividido em duas frentes distintas: uma voltada para a operação de SIM Card e outra para E-commerce. Para o E-commerce, a estratégia é utilizar a mesma base de fornecedores já contemplada no BID da Movel.\nEm relação aos fornecedores responsáveis pelas entregas de SIM Card, o Bruno ficou de compartilhar conosco a nova relação de fornecedores para avaliação."
     }
   ],
-  "statusProjeto": "12/11/2026 Equalização 2ª round -  já temos cotações por mes oregião e longtail rota a rota, Próximo round será apenas para fechar cotações que faltram como escolta para algumas transportadoras. Discussão sobre a projeção de cenarios com a escolta já que o frete é calculado por protocolo e a aescolta adicionada a um grupo de protocolos.\n30/10/2026: Retorno Rodada 2",
+  "statusProjeto": "27/11/2026- A MCK concluiu o R3 com ganho estimado de R$ 2,2 MM e realizará uma última rodada com a Brinks para inclusão dos custos de escolta. Os finalistas aguardam parecer da área de Risco para definição da premiação, enquanto a Logística solicita manter um quarto fornecedor como backup nas rotas atendidas pela Brinks.\n\n12/11/2026 Equalização 2ª round -  já temos cotações por mes oregião e longtail rota a rota, Próximo round será apenas para fechar cotações que faltram como escolta para algumas transportadoras. Discussão sobre a projeção de cenarios com a escolta já que o frete é calculado por protocolo e a aescolta adicionada a um grupo de protocolos.\n30/10/2026: Retorno Rodada 2",
   "financeiro": [
     {
       "id": "LOG-010.3",
@@ -3768,6 +3773,6 @@
   "fonte": {
     "arquivo": "LOG-010.3 - BID Transportes - Móvel.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.3%20-%20BID%20Transportes%20-%20M%C3%B3vel.xlsx?web=1",
-    "extraidoEm": "2026-11-27T16:46:18-03:00"
+    "extraidoEm": "2026-11-30T09:31:35-03:00"
   }
 }
