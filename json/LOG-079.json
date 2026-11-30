@@ -78,7 +78,7 @@
       "numero": "05.",
       "atividade": "VALIDAÇÃO E CRIAÇAO CADASTROS SGT3 E AD",
       "responsavel": "Logistica/GA",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-19",
       "fim": "2026-12-30",
       "anotacao": ""
@@ -629,7 +629,7 @@
       "numero": 5,
       "atividade": "VALIDAÇÃO E CRIAÇAO CADASTROS SGT3 E AD",
       "responsavel": "Logistica/GA",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-19",
       "fim": "2026-12-30",
       "anotacao": ""
@@ -647,7 +647,7 @@
       "numero": "5.2",
       "atividade": "Solicitar cadastratosr terceiros SGT3",
       "responsavel": "Logistisca",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-26",
       "fim": "2026-12-09",
       "anotacao": ""
@@ -674,7 +674,7 @@
       "numero": "5.5",
       "atividade": "Definir se as solcitaçõe de perfis serão enviados em um unico atributo ou vinculados a grupos de AD específicos",
       "responsavel": "Logistica",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-23",
       "fim": "2026-12-16",
       "anotacao": ""
@@ -692,7 +692,7 @@
       "numero": "5.7",
       "atividade": "Atualizar as bases autoritativas com todos os usuários ativos e comunicar  à equipe de Segurança da Informação",
       "responsavel": "Logistica",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-23",
       "fim": "2026-12-18",
       "anotacao": ""
@@ -701,7 +701,7 @@
       "numero": "5.8",
       "atividade": "Validar  critérios para atribuição de um ou mais perfis por usuário",
       "responsavel": "Logistica",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-23",
       "fim": "2026-12-25",
       "anotacao": ""
@@ -1296,7 +1296,7 @@
       "detalhe": "Necessidade de migração das solicitações de acessos realizados através do TMS para acesso a plataformas externas sejam realizadas diretamente nessas plataformas"
     }
   ],
-  "statusProjeto": "24/11/2026-*-Solicitações de acessos a platafomas externas da CATALDE feitas através do TMS, devem ser migradas para a própria platoforma- responsavel: Catalde; * Definir a quantidasde de perfis que os usuário poderão ter acessos -*Responsavel: Logistica: *- Definir  configuração dos Claims no PING Identity- responsavel: Catalde;* Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística.\n19/11/2026- Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística;* Criar de um grupo no Teams com a participação da Catalde ao chat para agilizar retornos com dúvidas refernte as configurações do IGA e do PING- Responsavél: Logistica\n09/11/2026- Definido 02 níveis para aprovações no IGA. Incilmente será realizado manulmente pela equipe GA até aumatização do IGA. Pendente envio do escopo técnico dos perfis no TMS \n05/10/2026- *Abertura chamados para Inclusão da aplicação no CMDB (inventário de ativos) da Claro: Resp- Wagner;* Mapeamento de Perfis x Owners- Responsável: Rogério e time Catalde;*Criação dos grupos de aprovadores;* Definições para o Ambiente de Homologação do PING",
+  "statusProjeto": "24/11/2026-*-Solicitações de acessos a platafomas externas da CATALDE feitas através do TMS, devem ser migradas para a própria platoforma- responsavel: Catalde; * Definir a quantidasde de perfis que os usuário poderão ter acessos -*Responsavel: Logistica: *- Definir  configuração dos Claims no PING Identity- responsavel: Catalde;* Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística.\n19/11/2026- Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística;* Criação de um grupo no Teams com a participação da Catalde ao chat para agilizar retornos com dúvidas refernte as configurações do IGA e do PING- Responsavél: Logistica\n09/11/2026- Definido 02 níveis para aprovações no IGA. Incilmente será realizado manulmente pela equipe GA até aumatização do IGA. Pendente envio do escopo técnico dos perfis no TMS \n05/10/2026- *Abertura chamados para Inclusão da aplicação no CMDB (inventário de ativos) da Claro: Resp- Wagner;* Mapeamento de Perfis x Owners- Responsável: Rogério e time Catalde;*Criação dos grupos de aprovadores;* Definições para o Ambiente de Homologação do PING",
   "financeiro": [
     {
       "id": "LOG-079",
@@ -3895,6 +3895,6 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-11-30T10:33:02-03:00"
+    "extraidoEm": "2026-11-30T10:46:17-03:00"
   }
 }
