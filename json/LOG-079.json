@@ -80,7 +80,7 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2026-12-30",
+      "fim": "2027-01-04",
       "anotacao": ""
     },
     {
@@ -631,16 +631,16 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2026-12-30",
+      "fim": "2027-01-04",
       "anotacao": ""
     },
     {
       "numero": "5.1",
       "atividade": "Criar Chat TEAMS para implementação do PING",
       "responsavel": "Logistisca",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2026-11-25",
+      "fim": "2026-12-09",
       "anotacao": ""
     },
     {
@@ -648,8 +648,8 @@
       "atividade": "Solicitar cadastratosr terceiros SGT3",
       "responsavel": "Logistisca",
       "status": 1,
-      "inicio": "2026-11-26",
-      "fim": "2026-12-09",
+      "inicio": "2026-12-10",
+      "fim": "2026-12-23",
       "anotacao": ""
     },
     {
@@ -657,8 +657,8 @@
       "atividade": "levantamento usuários ativos no TMS",
       "responsavel": "Logistisca",
       "status": 0,
-      "inicio": "2026-12-10",
-      "fim": "2026-12-16",
+      "inicio": "2026-12-24",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -666,8 +666,8 @@
       "atividade": "Definir quantidades de perfis por usuário",
       "responsavel": "Logistica",
       "status": 0,
-      "inicio": "2026-12-17",
-      "fim": "2026-12-21",
+      "inicio": "2026-12-31",
+      "fim": "2027-01-04",
       "anotacao": ""
     },
     {
@@ -3895,6 +3895,6 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-11-30T11:01:25-03:00"
+    "extraidoEm": "2026-11-30T11:18:50-03:00"
   }
 }
