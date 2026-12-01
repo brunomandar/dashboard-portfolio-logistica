@@ -659,7 +659,7 @@
       "status": 0,
       "inicio": "2027-01-05",
       "fim": "2027-01-06",
-      "anotacao": ""
+      "anotacao": "Próximo ao lançamento do produto encaminhar lista dos usuários ativos para a Gabriela, equipe AD"
     },
     {
       "numero": "5.4",
@@ -757,6 +757,24 @@
       "responsavel": "Arquitetura de segurança",
       "status": 0,
       "inicio": "2027-03-03",
+      "fim": "2027-03-31",
+      "anotacao": ""
+    },
+    {
+      "numero": "6.5",
+      "atividade": "Criação manual com orientações para solicitar cadastro TMS",
+      "responsavel": "Logistica",
+      "status": 0,
+      "inicio": "2027-03-01",
+      "fim": "2027-03-05",
+      "anotacao": ""
+    },
+    {
+      "numero": "6.6",
+      "atividade": "Comunicado da Implantação do projeto",
+      "responsavel": "Logistica",
+      "status": 0,
+      "inicio": "2027-03-31",
       "fim": "2027-03-31",
       "anotacao": ""
     },
@@ -1149,33 +1167,6 @@
     },
     {
       "numero": 48,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 49,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 50,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 51,
       "atividade": "",
       "responsavel": "",
       "status": "",
@@ -3895,7 +3886,7 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-12-01T09:32:51-03:00",
-    "excelModificadoEm": "2026-11-30T17:45:44-03:00"
+    "extraidoEm": "2026-12-01T15:17:29-03:00",
+    "excelModificadoEm": "2026-12-01T14:59:47-03:00"
   }
 }

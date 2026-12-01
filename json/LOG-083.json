@@ -63,11 +63,11 @@
     },
     {
       "numero": "04.",
-      "atividade": "Elaboração de cenários",
+      "atividade": "Elaboração e comparação de cenários Claro x Desktop",
       "responsavel": "",
       "status": 0,
       "inicio": "2026-12-29",
-      "fim": "2026-12-31",
+      "fim": "2027-02-09",
       "anotacao": ""
     },
     {
@@ -75,8 +75,8 @@
       "atividade": "Validação dos cenários",
       "responsavel": "",
       "status": 0,
-      "inicio": "2027-01-01",
-      "fim": "2027-01-07",
+      "inicio": "2027-02-10",
+      "fim": "2027-02-16",
       "anotacao": ""
     },
     {
@@ -84,8 +84,8 @@
       "atividade": "Elaborar Business Case (impactos financeiros)",
       "responsavel": "",
       "status": 0,
-      "inicio": "2027-01-08",
-      "fim": "2027-01-14",
+      "inicio": "2027-02-17",
+      "fim": "2027-02-23",
       "anotacao": ""
     },
     {
@@ -93,8 +93,8 @@
       "atividade": "Desenho da operação futura",
       "responsavel": "",
       "status": 0,
-      "inicio": "2027-01-15",
-      "fim": "2027-02-04",
+      "inicio": "2027-02-24",
+      "fim": "2027-03-16",
       "anotacao": ""
     },
     {
@@ -102,8 +102,8 @@
       "atividade": "Conclusão do processo de integração",
       "responsavel": "",
       "status": 0,
-      "inicio": "2027-02-05",
-      "fim": "2027-04-08",
+      "inicio": "2027-03-17",
+      "fim": "2027-05-18",
       "anotacao": ""
     },
     {
@@ -328,24 +328,15 @@
       "numero": "2.4",
       "atividade": "Mapeamento de impactos na operação de Transportes",
       "responsavel": "Tiago",
-      "status": 0,
-      "inicio": "2026-11-23",
-      "fim": "2026-11-23",
-      "anotacao": ""
-    },
-    {
-      "numero": "2.5",
-      "atividade": "Participação nos fóruns semanais de governança do PMO",
-      "responsavel": "Tiago",
-      "status": 0,
-      "inicio": "2026-11-23",
-      "fim": "2026-11-23",
+      "status": 1,
+      "inicio": "2026-12-01",
+      "fim": "2026-12-18",
       "anotacao": ""
     },
     {
       "numero": 3,
-      "atividade": "Elaborar matriz de sinergias e oportunidades",
-      "responsavel": "",
+      "atividade": "Consolidar matriz preliminar de sinergias",
+      "responsavel": "Tiago",
       "status": 0,
       "inicio": "2026-12-22",
       "fim": "2026-12-28",
@@ -353,10 +344,10 @@
     },
     {
       "numero": 4,
-      "atividade": "Elaboração de cenários",
-      "responsavel": "",
-      "status": 0,
-      "inicio": "2026-12-29",
+      "atividade": "Elaboração e comparação de cenários Claro x Desktop",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-11-19",
       "fim": "2026-12-31",
       "anotacao": ""
     },
@@ -367,6 +358,42 @@
       "status": 4,
       "inicio": "2026-11-19",
       "fim": "2026-11-27",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.2",
+      "atividade": "Preparação da base anual Claro e validação das distâncias",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-11-30",
+      "fim": "2026-12-18",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.3",
+      "atividade": "Validação de custos, capacidade e ociosidade da frota",
+      "responsavel": "Desktop",
+      "status": 0,
+      "inicio": "2026-12-01",
+      "fim": "2026-12-18",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.4",
+      "atividade": "Simulação inversa da operação Claro no modelo Desktop",
+      "responsavel": "Mckinsey",
+      "status": 0,
+      "inicio": "2026-12-21",
+      "fim": "2026-12-29",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.5",
+      "atividade": "Consolidação dos cenários e oportunidades de sinergia",
+      "responsavel": "McKinsey/Claro/Desktop",
+      "status": 0,
+      "inicio": "2026-12-30",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -404,6 +431,15 @@
       "inicio": "2027-02-05",
       "fim": "2027-04-08",
       "anotacao": ""
+    },
+    {
+      "numero": 9,
+      "atividade": "Participação nos fóruns semanais de governança do PMO",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-11-23",
+      "fim": "2027-04-08",
+      "anotacao": ""
     }
   ],
   "historico": [
@@ -426,9 +462,14 @@
       "data": "2026-05-27",
       "acoes": "Criar apresentação para Edgar com:\n1. Fluxo As/IS\n2. Comparação de custo unitário\n3. Sobreposição da Malha\n4. Produtividade\n5.",
       "detalhe": ""
+    },
+    {
+      "data": "2026-12-01",
+      "acoes": "Extrair base anual de abastecimentos de SP, exceto capital (Claro)\nValidar custos por km, capacidade e ociosidade da frota (Desktop)\nRevisar distâncias e preencher o comparativo operacional (McKinsey/Times)\nSimular o modelo Desktop e mapear rotas para consolidação/Milk Run",
+      "detalhe": "Realizada análise comparativa preliminar entre os modelos de transporte Claro e Desktop. A simulação considerou Campinas como origem de referência e indicou que o atendimento da demanda Desktop pela tabela Claro teria custo aproximadamente 54% superior ao modelo atual da Desktop. Os valores ainda dependem da validação das distâncias e da composição integral dos custos de R$ 3,15/km para frota própria e R$ 10,50/km para transporte terceirizado. Foi alinhada a realização do cenário inverso, avaliando o custo da operação Claro pelo modelo Desktop, considerando volumetria, capacidade e ociosidade da frota. A Claro disponibilizará a base anual de abastecimentos no estado de São Paulo, exceto a capital. Os times preencherão o template comparativo e mapearão cidades e rotas comuns com potencial de consolidação, compartilhamento de veículos e Milk Run. Os resultados são preliminares e não representam decisão ou saving aprovado."
     }
   ],
-  "statusProjeto": "27/11/26 - Finalizada a simulação de frete da operação Desktop: 486 embarques, 307,6 mil kg, R$ 619,1 mil de frete com ICMS e projeção de R$ 2,18 milhões em 12 meses. Análise considerou Campinas como origem de referência por indisponibilidade de tabelas para as origens atuais da Desktop.\n24/11/26 - Alinhamento Time Desconexão Claro e Desktop para entendimento de processos (As/Is)\n16/11/26 - Reunião de governança do Projeto Ruby (PMO/IMO): definidos fóruns semanais com lideranças a partir de 23/11. Apresentado o template de Business Case do PMO.\nPrazo do PMO: business cases das principais iniciativas até esta semana, plano de detalhamento da implementação na semana de 23/11. Transportes acompanha em paralelo para mapear impactos na operação.\n11/11/26 - Realizada agenda para elaboração dos cenários de transporte junto ao time McKinsey. Ficou pedente da Mckinsey enviar uma base dos fretes realizados dos últimos 3 meses para o opreação Desktop para o time de transportes Claro elaborarem uma simulação. Foco em entendermos as discrepancias de valores.\n10/11/26 - Visita do time Claro na Operação Desktop, Leandro e Ingrid representaram a área de transportes\n29/10/26 - Primeiro contato entre o time de logística transportes com a equip Desktop, colaboradores Thiago Morishita (Financeiro FP&A + Logística), Vinicius Jore Souza ( Ger. Loística e Frota) e o Mateus Henrique Stahanoy (torre de controle, Logística e frota) esses são os colaboradores Desktop que possuem sinergia com a nossa área",
+  "statusProjeto": "01/12/26 - Apresentada análise preliminar Claro x Desktop, com custo estimado 54% superior no modelo Claro. Alinhada simulação inversa da operação Claro pelo modelo Desktop, após validação dos custos, capacidade e ociosidade da frota. Próximos passos: disponibilizar base anual de SP, exceto a capital, preencher o template comparativo e identificar rotas comuns com potencial de consolidação e Milk Run.\n 27/11/26 - Finalizada a simulação de frete da operação Desktop: 486 embarques, 307,6 mil kg, R$ 619,1 mil de frete com ICMS e projeção de R$ 2,18 milhões em 12 meses. Análise considerou Campinas como origem de referência por indisponibilidade de tabelas para as origens atuais da Desktop.\n24/11/26 - Alinhamento Time Desconexão Claro e Desktop para entendimento de processos (As/Is)\n16/11/26 - Reunião de governança do Projeto Ruby (PMO/IMO): definidos fóruns semanais com lideranças a partir de 23/11. Apresentado o template de Business Case do PMO.\nPrazo do PMO: business cases das principais iniciativas até esta semana, plano de detalhamento da implementação na semana de 23/11. Transportes acompanha em paralelo para mapear impactos na operação.\n11/11/26 - Realizada agenda para elaboração dos cenários de transporte junto ao time McKinsey. Ficou pedente da Mckinsey enviar uma base dos fretes realizados dos últimos 3 meses para o opreação Desktop para o time de transportes Claro elaborarem uma simulação. Foco em entendermos as discrepancias de valores.\n10/11/26 - Visita do time Claro na Operação Desktop, Leandro e Ingrid representaram a área de transportes\n29/10/26 - Primeiro contato entre o time de logística transportes com a equip Desktop, colaboradores Thiago Morishita (Financeiro FP&A + Logística), Vinicius Jore Souza ( Ger. Loística e Frota) e o Mateus Henrique Stahanoy (torre de controle, Logística e frota) esses são os colaboradores Desktop que possuem sinergia com a nossa área",
   "financeiro": [
     {
       "id": "LOG-083",
@@ -3027,7 +3068,7 @@
   "fonte": {
     "arquivo": "LOG-083 - RUBY Absorção Operações Desktop.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-083%20-%20RUBY%20Absor%C3%A7%C3%A3o%20Opera%C3%A7%C3%B5es%20Desktop.xlsx?web=1",
-    "extraidoEm": "2026-11-30T11:34:03-03:00",
-    "excelModificadoEm": "2026-11-30T10:48:57-03:00"
+    "extraidoEm": "2026-12-01T18:01:48-03:00",
+    "excelModificadoEm": "2026-12-01T17:56:07-03:00"
   }
 }
