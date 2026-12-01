@@ -356,8 +356,8 @@
       "atividade": "Elaboração e comparação de cenários Claro x Desktop",
       "responsavel": "Tiago",
       "status": 1,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-11-19",
+      "fim": "2026-12-18",
       "anotacao": ""
     },
     {
@@ -366,7 +366,7 @@
       "responsavel": "Tiago",
       "status": 4,
       "inicio": "2026-11-19",
-      "fim": "2026-11-27",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -3068,7 +3068,7 @@
   "fonte": {
     "arquivo": "LOG-083 - RUBY Absorção Operações Desktop.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-083%20-%20RUBY%20Absor%C3%A7%C3%A3o%20Opera%C3%A7%C3%B5es%20Desktop.xlsx?web=1",
-    "extraidoEm": "2026-12-01T16:31:59-03:00",
-    "excelModificadoEm": "2026-12-01T16:25:11-03:00"
+    "extraidoEm": "2026-12-01T17:32:11-03:00",
+    "excelModificadoEm": "2026-12-01T17:19:30-03:00"
   }
 }
