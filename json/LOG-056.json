@@ -57,28 +57,28 @@
     {
       "numero": "3",
       "atividade": "Mapeamento dos transportadores que irão ou Não subcontratar",
-      "responsavel": "Bruno",
+      "responsavel": "Bruno/ Time Transportes",
       "status": 4,
-      "inicio": "2026-09-29",
+      "inicio": "2026-10-01",
       "fim": "2026-11-13",
       "anotacao": ""
     },
     {
       "numero": "4",
-      "atividade": "Desenvolvimento VPO e integrações API",
-      "responsavel": "Catalde",
+      "atividade": "Recebimento e envio do documento para adequação Transportadoras X TMS",
+      "responsavel": "Time Transportes / Catalde / Transportadores",
       "status": 1,
-      "inicio": "2026-09-30",
-      "fim": "2026-11-30",
+      "inicio": "2026-11-30",
+      "fim": "2026-12-04",
       "anotacao": ""
     },
     {
       "numero": "5",
-      "atividade": "Agenda para alinhamento Claro x Catalde x Aerotrafic",
-      "responsavel": "Time Transportes / Catalde / Transportadores",
+      "atividade": "Desenvolvimento VPO e integrações API",
+      "responsavel": "Catalde",
       "status": 1,
-      "inicio": "2026-11-26",
-      "fim": "2026-11-26",
+      "inicio": "2026-10-08",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -87,7 +87,7 @@
       "responsavel": "Compras",
       "status": 1,
       "inicio": "2026-08-31",
-      "fim": "2026-12-04",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -96,7 +96,7 @@
       "responsavel": "Time Transportes / Catalde / Transportadores",
       "status": 0,
       "inicio": "2026-12-01",
-      "fim": "2026-12-10",
+      "fim": "2027-01-10",
       "anotacao": ""
     },
     {
@@ -104,8 +104,8 @@
       "atividade": "Liberação para produção",
       "responsavel": "Claro",
       "status": 0,
-      "inicio": "2026-12-16",
-      "fim": "2026-12-21",
+      "inicio": "2027-01-11",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
@@ -403,8 +403,8 @@
       "atividade": "Desenvolvimentos / Adequação TMS",
       "responsavel": "Catalde",
       "status": 1,
-      "inicio": "2026-09-30",
-      "fim": "2026-11-30",
+      "inicio": "2026-10-08",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -412,7 +412,7 @@
       "atividade": "Desenvolver requisitos VPO e atender ao chamado",
       "responsavel": "Catalde",
       "status": 4,
-      "inicio": "2026-09-30",
+      "inicio": "2026-10-08",
       "fim": "2026-10-10",
       "anotacao": ""
     },
@@ -493,8 +493,8 @@
       "atividade": "Adequação dos transportadores",
       "responsavel": "Catalde / Transportadores",
       "status": 1,
-      "inicio": "2026-11-17",
-      "fim": "2026-11-30",
+      "inicio": "2026-11-20",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -503,7 +503,7 @@
       "responsavel": "Compras",
       "status": 1,
       "inicio": "2026-08-31",
-      "fim": "2026-12-04",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -548,7 +548,7 @@
       "responsavel": "Compras / Fornecedor",
       "status": 0,
       "inicio": "2026-11-23",
-      "fim": "2026-12-02",
+      "fim": "2026-12-22",
       "anotacao": ""
     },
     {
@@ -557,7 +557,7 @@
       "responsavel": "Compras / Fornecedor",
       "status": 0,
       "inicio": "2026-11-24",
-      "fim": "2026-12-03",
+      "fim": "2026-12-25",
       "anotacao": ""
     },
     {
@@ -566,7 +566,7 @@
       "responsavel": "Claro",
       "status": 0,
       "inicio": "2026-11-25",
-      "fim": "2026-12-04",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -575,7 +575,7 @@
       "responsavel": "Time Transportes / Catalde / Transportadores",
       "status": 0,
       "inicio": "2026-12-01",
-      "fim": "2026-12-17",
+      "fim": "2027-01-10",
       "anotacao": ""
     },
     {
@@ -583,8 +583,8 @@
       "atividade": "Realizar decisão sistêmica de GO/NO-GO",
       "responsavel": "Time Transportes",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-10",
+      "inicio": "2027-01-04",
+      "fim": "2027-01-08",
       "anotacao": ""
     },
     {
@@ -592,8 +592,8 @@
       "atividade": "Validar adequações no TMS",
       "responsavel": "Time Transportes / Catalde",
       "status": 0,
-      "inicio": "2026-12-11",
-      "fim": "2026-12-13",
+      "inicio": "2027-01-05",
+      "fim": "2027-01-09",
       "anotacao": ""
     },
     {
@@ -601,8 +601,8 @@
       "atividade": "Validar adequações dos transportadores",
       "responsavel": "Time Transportes / Catalde / Transportadores",
       "status": 0,
-      "inicio": "2026-12-14",
-      "fim": "2026-12-17",
+      "inicio": "2027-01-06",
+      "fim": "2027-01-10",
       "anotacao": ""
     },
     {
@@ -610,8 +610,8 @@
       "atividade": "Liberação para produção",
       "responsavel": "Claro",
       "status": 0,
-      "inicio": "2026-12-16",
-      "fim": "2026-12-31",
+      "inicio": "2027-01-11",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
@@ -619,8 +619,8 @@
       "atividade": "Comunicar entrada em produção ao público a definir",
       "responsavel": "Time Transportes",
       "status": 0,
-      "inicio": "2026-12-16",
-      "fim": "2026-12-21",
+      "inicio": "2027-01-11",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
@@ -628,8 +628,8 @@
       "atividade": "Liberar produção após contratação do fornecedor",
       "responsavel": "Claro",
       "status": 0,
-      "inicio": "2026-12-18",
-      "fim": "2026-12-31",
+      "inicio": "2027-01-11",
+      "fim": "2027-01-15",
       "anotacao": ""
     }
   ],
@@ -640,7 +640,7 @@
       "detalhe": "Principais discussões e alinhamentos:\n - VPO, CIOT e transportadores:\n    - A estratégia do VPO deverá considerar a integração de todos os transportadores, e não apenas os relacionados à operação mista ou própria.  \n    - Alex ficou de alinhar com Fabrício a definição do momento adequado para implementação do CIOT, considerando também a conclusão da etapa comercial com Compras. \n    - Bruno deverá registrar no projeto VPO a mudança de estratégia e os impactos correspondentes.\n\nDecisões e direcionamentos:\n - Alterar a estratégia do VPO para contemplar a integração de todos os transportadores. \n - Conduzir a esteira de pagamento de frete em paralelo ao VPO."
     }
   ],
-  "statusProjeto": "26/11/26 - Aguardando envio do documento pela Catalde, para replicar para as transportadoras com todas as diretrizes necessarias para regulamentação do VPO no TMS.\n24/11/26 - Alterado o formato que seguiremos para tratativa junto aos transportes, onde iremos desmembrar a frente de VPO com a do pagamento em até 30 dias úteis. Desta forma devemos voltar para o planejamento inicial, onde faremos as integrações com os transportadores que possuem frota própria ou mista.\n19/11/26 - Realizando o agendamento de reuniões para adequação dos transportadores.\n13/11/26 - Agenda com Catalde (TMS): Ficou definido um realinhamento de estratégia com Fabricio na proxima semana,  realizando o processo de adequação com todos os transportadores por conta da emissão do CIOT (prazo final 19/11).\n11/11/26 - Elberte comentou que o contrato seguiu para o Jurídico não vamos precisar do termo de fornecedor único, já que o valor ~R$ 29K ano, foi fechada em 0,79% do valor de frete.\n05/11/26 - Jaime concluiu a análise e o valor foi revisto de R$ 3,65MM para R$ 1,38MM, uma diferença de R$2,26MM\n30/10/26 - Fabricio pediu para rodarmos em IA uma simulação dos valores de pedágio, mais aderente com a realizadade\n30/10/26 - Data final para envio dos tipos de operação adotados por cada uma das transportadoras, para implementação do vale-pedagio.\n29/10/26 - Elberte de compras sinalizou que teremos que realizar a abertura de um formulário de fornecedor único para seguirmos com a demanda no valor de R$ 3,724MM\n26/10/26 - Resumo da solicitação: 100% frota própria - Aerotrafic, Liderfast e BR Logistica. 100% subcontratados - Celistics, Hexpress, Prestex e Aerosoft. Operação mista - Rhomega, Dslog, Mctech, Verko. Sem retorno -  IBR Logistica.  Tema escalado para apoio do time da operação, solicitando ajuda com as devolutivas em aberto. Data de termino 13/11.\n21/10/26 - Demanda TMS avançou para o gerente responsável em compras.\n20/10/26 - Repom recebeu proposta comercial, mas time de compras está buscando custo zero para operação. Repom ficou de realizar nova volta com a Claro.\n09/09/26 - Transportadores solicitaram alterações e atualizações de layout para dar continuidade.\n03/09/26 - Chamado 46665 aberto com a Catalde para customização dos novos EDIs e fluxo de dados Pré-MDF.\n03/09/26 - Novo módulo de VPO previsto com franquia e bilhetagem por transação com a REPOM.\n03/09/26 - Definido que o contrato da REPOM será com a Claro e a Catalde atuará como integradora.\n03/09/26 - Definido que o mesmo caminhão responsável pela coleta realizará a entrega.\n03/09/26 - Cícero ficou responsável por levantar a bilhetagem dos últimos 12 meses.\n03/09/26 - SR para contratação do fornecedor permaneceu com data a definir.\n01/09/26 - Requisitos da Catalde informados aos transportadores.\n21/08/26 - Endered apresentou seus serviços e foi iniciado estudo com a Catalde para adoção pela Claro.\n06/05/26 - Projeto mantido em backlog por baixo risco, com prazo previsto até 24/05.",
+  "statusProjeto": "30/11/26 - Recebimento do documento atualizado com as orientações referentes aos acessos para PRÉ-MDFe e CIOT. Foi enviado para algumas transportadoras em especial para a DSLOG que ja esta providenciando o que é necessario para a adequação de onde sera executado o nosso piloto do projeto.\n26/11/26 - Aguardando envio do documento pela Catalde, para replicar para as transportadoras com todas as diretrizes necessarias para regulamentação do VPO no TMS.\n24/11/26 - Alterado o formato que seguiremos para tratativa junto aos transportes, onde iremos desmembrar a frente de VPO com a do pagamento em até 30 dias úteis. Desta forma devemos voltar para o planejamento inicial, onde faremos as integrações com os transportadores que possuem frota própria ou mista.\n19/11/26 - Realizando o agendamento de reuniões para adequação dos transportadores.\n13/11/26 - Agenda com Catalde (TMS): Ficou definido um realinhamento de estratégia com Fabricio na proxima semana,  realizando o processo de adequação com todos os transportadores por conta da emissão do CIOT (prazo final 19/11).\n11/11/26 - Elberte comentou que o contrato seguiu para o Jurídico não vamos precisar do termo de fornecedor único, já que o valor ~R$ 29K ano, foi fechada em 0,79% do valor de frete.\n05/11/26 - Jaime concluiu a análise e o valor foi revisto de R$ 3,65MM para R$ 1,38MM, uma diferença de R$2,26MM\n30/10/26 - Fabricio pediu para rodarmos em IA uma simulação dos valores de pedágio, mais aderente com a realizadade\n30/10/26 - Data final para envio dos tipos de operação adotados por cada uma das transportadoras, para implementação do vale-pedagio.\n29/10/26 - Elberte de compras sinalizou que teremos que realizar a abertura de um formulário de fornecedor único para seguirmos com a demanda no valor de R$ 3,724MM\n26/10/26 - Resumo da solicitação: 100% frota própria - Aerotrafic, Liderfast e BR Logistica. 100% subcontratados - Celistics, Hexpress, Prestex e Aerosoft. Operação mista - Rhomega, Dslog, Mctech, Verko. Sem retorno -  IBR Logistica.  Tema escalado para apoio do time da operação, solicitando ajuda com as devolutivas em aberto. Data de termino 13/11.\n21/10/26 - Demanda TMS avançou para o gerente responsável em compras.\n20/10/26 - Repom recebeu proposta comercial, mas time de compras está buscando custo zero para operação. Repom ficou de realizar nova volta com a Claro.\n09/09/26 - Transportadores solicitaram alterações e atualizações de layout para dar continuidade.\n03/09/26 - Chamado 46665 aberto com a Catalde para customização dos novos EDIs e fluxo de dados Pré-MDF.\n03/09/26 - Novo módulo de VPO previsto com franquia e bilhetagem por transação com a REPOM.\n03/09/26 - Definido que o contrato da REPOM será com a Claro e a Catalde atuará como integradora.\n03/09/26 - Definido que o mesmo caminhão responsável pela coleta realizará a entrega.\n03/09/26 - Cícero ficou responsável por levantar a bilhetagem dos últimos 12 meses.\n03/09/26 - SR para contratação do fornecedor permaneceu com data a definir.\n01/09/26 - Requisitos da Catalde informados aos transportadores.\n21/08/26 - Endered apresentou seus serviços e foi iniciado estudo com a Catalde para adoção pela Claro.\n06/05/26 - Projeto mantido em backlog por baixo risco, com prazo previsto até 24/05.",
   "financeiro": [
     {
       "id": "LOG-056",
@@ -3239,7 +3239,7 @@
   "fonte": {
     "arquivo": "LOG-056 - Vale Pedagio.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-056%20-%20Vale%20Pedagio.xlsx?web=1",
-    "extraidoEm": "2026-12-01T09:32:51-03:00",
-    "excelModificadoEm": "2026-11-30T17:47:51-03:00"
+    "extraidoEm": "2026-12-01T10:29:30-03:00",
+    "excelModificadoEm": "2026-12-01T10:20:22-03:00"
   }
 }
