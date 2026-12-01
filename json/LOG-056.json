@@ -4,8 +4,8 @@
   "marcaDgpIcg": "",
   "area": "Transportes",
   "pontoFocal": "Alex Lencione",
-  "inicio": "2026-08-03",
-  "termino": "2026-12-31",
+  "inicio": "2026-08-06",
+  "termino": "2027-01-15",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
@@ -438,7 +438,7 @@
       "numero": "3.1.3",
       "atividade": "Executar testes integrados VPO",
       "responsavel": "Catalde",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-10-18",
       "fim": "2026-10-22",
       "anotacao": ""
@@ -448,8 +448,8 @@
       "atividade": "Realizar treinamento e implantação VPO",
       "responsavel": "Catalde",
       "status": 0,
-      "inicio": "2026-10-19",
-      "fim": "2026-10-23",
+      "inicio": "2026-11-10",
+      "fim": "2026-12-10",
       "anotacao": ""
     },
     {
@@ -465,7 +465,7 @@
       "numero": "3.2.1",
       "atividade": "Elaborar plano de manutenção",
       "responsavel": "Catalde",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-26",
       "fim": "2026-11-10",
       "anotacao": ""
@@ -474,7 +474,7 @@
       "numero": "3.2.2",
       "atividade": "Executar testes para validação do plano de manutenção",
       "responsavel": "Catalde",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-28",
       "fim": "2026-11-15",
       "anotacao": ""
@@ -484,8 +484,8 @@
       "atividade": "Validação Transportes: rotas, cadastro de veiculos, automação de TAG",
       "responsavel": "Catalde",
       "status": 1,
-      "inicio": "2026-10-30",
-      "fim": "2026-11-16",
+      "inicio": "2026-11-08",
+      "fim": "2026-12-10",
       "anotacao": ""
     },
     {
@@ -519,34 +519,34 @@
       "numero": "4.1.1",
       "atividade": "Aprovar proposta comercial REPOM / Catalde",
       "responsavel": "Compras",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-18",
-      "fim": "2026-11-25",
+      "fim": "2026-12-05",
       "anotacao": ""
     },
     {
       "numero": "4.1.2",
       "atividade": "Aprovar proposta técnica REPOM / Catalde",
       "responsavel": "Compras",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-20",
-      "fim": "2026-11-28",
+      "fim": "2026-12-07",
       "anotacao": ""
     },
     {
       "numero": "4.1.3",
       "atividade": "Aprovar REPOM / Catalde na Mesa de Compras",
       "responsavel": "Compras",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-22",
-      "fim": "2026-11-30",
+      "fim": "2026-12-10",
       "anotacao": ""
     },
     {
       "numero": "4.1.4",
       "atividade": "Aprovar PGR/DDR REPOM / Catalde",
       "responsavel": "Compras / Fornecedor",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-23",
       "fim": "2026-12-22",
       "anotacao": ""
@@ -556,7 +556,7 @@
       "atividade": "Aprovar minuta REPOM + aditivo Catalde",
       "responsavel": "Compras / Fornecedor",
       "status": 0,
-      "inicio": "2026-11-24",
+      "inicio": "2026-12-05",
       "fim": "2026-12-25",
       "anotacao": ""
     },
@@ -565,7 +565,7 @@
       "atividade": "Criar fornecedor REPOM no SAP",
       "responsavel": "Claro",
       "status": 0,
-      "inicio": "2026-11-25",
+      "inicio": "2026-12-10",
       "fim": "2026-12-31",
       "anotacao": ""
     },
@@ -3239,7 +3239,7 @@
   "fonte": {
     "arquivo": "LOG-056 - Vale Pedagio.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-056%20-%20Vale%20Pedagio.xlsx?web=1",
-    "extraidoEm": "2026-12-01T10:29:30-03:00",
-    "excelModificadoEm": "2026-12-01T10:20:22-03:00"
+    "extraidoEm": "2026-12-01T11:00:04-03:00",
+    "excelModificadoEm": "2026-12-01T10:42:21-03:00"
   }
 }
