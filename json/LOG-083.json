@@ -339,7 +339,7 @@
       "responsavel": "Tiago",
       "status": 0,
       "inicio": "2026-11-23",
-      "fim": "2026-11-23",
+      "fim": "2027-04-08",
       "anotacao": ""
     },
     {
@@ -353,11 +353,11 @@
     },
     {
       "numero": 4,
-      "atividade": "Elaboração de cenários",
-      "responsavel": "",
-      "status": 0,
-      "inicio": "2026-12-29",
-      "fim": "2026-12-31",
+      "atividade": "Elaboração e comparação de cenários Claro x Desktop",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-12-01",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -367,6 +367,42 @@
       "status": 4,
       "inicio": "2026-11-19",
       "fim": "2026-11-27",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.2",
+      "atividade": "Preparação da base anual Claro e validação das distâncias",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-12-01",
+      "fim": "2026-12-18",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.3",
+      "atividade": "Validação de custos, capacidade e ociosidade da frota",
+      "responsavel": "Desktop",
+      "status": 0,
+      "inicio": "2026-12-01",
+      "fim": "2026-12-18",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.4",
+      "atividade": "Simulação inversa da operação Claro no modelo Desktop",
+      "responsavel": "Mckinsey",
+      "status": 0,
+      "inicio": "2026-12-21",
+      "fim": "2026-12-29",
+      "anotacao": ""
+    },
+    {
+      "numero": "4.5",
+      "atividade": "Consolidação dos cenários e oportunidades de sinergia",
+      "responsavel": "McKinsey/Claro/Desktop",
+      "status": 0,
+      "inicio": "2026-12-30",
+      "fim": "2026-12-31",
       "anotacao": ""
     },
     {
@@ -3032,7 +3068,7 @@
   "fonte": {
     "arquivo": "LOG-083 - RUBY Absorção Operações Desktop.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-083%20-%20RUBY%20Absor%C3%A7%C3%A3o%20Opera%C3%A7%C3%B5es%20Desktop.xlsx?web=1",
-    "extraidoEm": "2026-12-01T16:16:36-03:00",
-    "excelModificadoEm": "2026-12-01T16:05:30-03:00"
+    "extraidoEm": "2026-12-01T16:31:59-03:00",
+    "excelModificadoEm": "2026-12-01T16:25:11-03:00"
   }
 }
