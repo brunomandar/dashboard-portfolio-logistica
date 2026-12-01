@@ -246,7 +246,7 @@ window.DASHBOARD_SHOW_META = true;
     });
   }
   // Filtros com checkbox (seleção múltipla): valores marcados ficam em select.dataset.multi
-  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp'];
+  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp', 'filterRisco'];
   const enabledOptionValues = select => select ? [...select.options].filter(option => !option.disabled).map(option => option.value).filter(Boolean) : [];
   // Anos marcados (sempre ao menos 1; padrão 2026) e meses marcados (índices 0-11; vazio = todos)
   function selectedYears() {
@@ -280,6 +280,7 @@ window.DASHBOARD_SHOW_META = true;
     const pontoFocalList = activeMultiValues('filterPontoFocal');
     const focalAcompList = activeMultiValues('filterFocalAcomp');
     const prioridadeList = activeMultiValues('filterPrioridade');
+    const riscoList = activeMultiValues('filterRisco');
     // Tipo de Agenda: seleção única (Todas / Estratégica / Geral)
     const agendaValue = $('#filterAgenda')?.value || '';
     const agendaList = agendaValue ? [agendaValue] : [];
@@ -295,7 +296,7 @@ window.DASHBOARD_SHOW_META = true;
       iniciativa: singleOf(iniciativaList),
       pontoFocal: singleOf(pontoFocalList),
       focalAcomp: singleOf(focalAcompList),
-      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList
+      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList, riscoList
     };
   }
 
@@ -367,6 +368,7 @@ window.DASHBOARD_SHOW_META = true;
       (!filters.gerenciaList.length || filters.gerenciaList.includes(clean(project.area))) &&
       (!filters.statusList.length || filters.statusList.includes(clean(project.status))) &&
       (!filters.prioridadeList.length || filters.prioridadeList.includes(roadmapKey(project))) &&
+      (!filters.riscoList.length || filters.riscoList.map(v => v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).includes(clean(project.risco).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())) &&
       (!filters.ganho || clean(project.ganhoProjeto) === filters.ganho) &&
       (!filters.tipo || arrayOf(project.tipos).map(clean).includes(filters.tipo)) &&
       (!filters.iniciativaList.length || filters.iniciativaList.includes(clean(first(project, ['iniciativa','forum','fórum'])))) &&
@@ -567,8 +569,7 @@ window.DASHBOARD_SHOW_META = true;
     const forums = Object.entries(countsBy(valid, forumOf))
       .filter(([key]) => key !== 'Não informado')
       .sort((a, b) => b[1] - a[1])
-      .slice(0, 3)
-      .map(([key]) => key);
+      .map(([key]) => key); // todas as iniciativas do recorte (antes: só as 3 maiores)
     const isConsultoria = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'consultoria';
     const consultoria = Object.keys(countsBy(valid, forumOf)).find(isConsultoria);
     if (consultoria && !forums.includes(consultoria)) forums.push(consultoria);
@@ -581,9 +582,10 @@ window.DASHBOARD_SHOW_META = true;
     const managers = Object.entries(countsBy(valid, groupOf))
       .sort((a, b) => b[1] - a[1])
       .map(([key]) => key);
-    const baseColors = ['#530b03', '#df3232', '#bfbfbf'];
+    const baseColors = ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
+    const isDgp = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'dgp';
     let colorIndex = 0;
-    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
+    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
     const listAttrMF = (title, list) => `data-list-title="${esc(title)}" data-list-tip="${esc(JSON.stringify(list.slice().sort((a, b) => idNumber(a.id) - idNumber(b.id)).map(project => `${project.id} · ${clean(project.projeto)}`)))}"`;
     const max = Math.max(1, ...managers.flatMap(manager => forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length)));
     const title = byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
