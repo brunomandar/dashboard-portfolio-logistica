@@ -302,23 +302,23 @@
       "numero": "1.2",
       "atividade": "Arquitetura da Solução",
       "responsavel": "Transportes",
-      "status": 1,
+      "status": 5,
       "inicio": "2026-11-05",
       "fim": "2026-12-02",
       "anotacao": ""
     },
     {
       "numero": "1.3",
-      "atividade": "Definição de Requisitos",
+      "atividade": "Aprovação do Gestor",
       "responsavel": "Transportes",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-12-03",
       "fim": "2027-01-13",
       "anotacao": ""
     },
     {
       "numero": "1.4",
-      "atividade": "Aprovação do Gestor",
+      "atividade": "Definição de Requisitos",
       "responsavel": "Transportes",
       "status": 0,
       "inicio": "2027-01-14",
@@ -417,9 +417,14 @@
       "data": "2026-11-06",
       "acoes": "Estruturação do Projeto",
       "detalhe": "Fluxograma desenhado e enviado ao gestor para aprovação"
+    },
+    {
+      "data": "2026-11-30",
+      "acoes": "Aprovação Projeto",
+      "detalhe": "Diante do chamado 47297 -"
     }
   ],
-  "statusProjeto": "Risco: \n06/11/2026 - Fluxograma enviado ao Fábio Costa para validação e aprovação.",
+  "statusProjeto": "Risco: \n30/11/2026 - Em processo de aprovação com o Fabrício.\n06/11/2026 - Fluxograma enviado ao Fábio Costa para validação e aprovação.",
   "financeiro": [
     {
       "id": "LOG-081",
@@ -3018,6 +3023,7 @@
   "fonte": {
     "arquivo": "LOG-081 - Claro Box no TMS.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-081%20-%20Claro%20Box%20no%20TMS.xlsx?web=1",
-    "extraidoEm": "2026-11-30T10:05:02-03:00"
+    "extraidoEm": "2026-11-30T11:33:53-03:00",
+    "excelModificadoEm": "2026-11-30T10:52:04-03:00"
   }
 }
