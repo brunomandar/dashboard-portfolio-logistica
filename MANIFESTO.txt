@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 97
-Dados atualizados em: 2026-11-30T17:37:17-03:00
+Projetos JSON: 98
+Dados atualizados em: 2026-12-01T09:46:20-03:00
 
 Projetos:
 - LOG-001.json
@@ -45,6 +45,7 @@ Projetos:
 - LOG-049.json
 - LOG-051.json
 - LOG-052.json
+- LOG-056.json
 - LOG-057.json
 - LOG-058.json
 - LOG-059.json
@@ -101,6 +102,3 @@ Projetos:
 - LOG-114.json
 - LOG-115.json
 - LOG-116.json
-
-Arquivos com erro (não publicados):
-- LOG-056 - Vale Pedagio.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-056 - Vale Pedagio.xlsx'
