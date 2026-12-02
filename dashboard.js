@@ -246,7 +246,7 @@ window.DASHBOARD_SHOW_META = true;
     });
   }
   // Filtros com checkbox (seleção múltipla): valores marcados ficam em select.dataset.multi
-  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp'];
+  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp', 'filterRisco'];
   const enabledOptionValues = select => select ? [...select.options].filter(option => !option.disabled).map(option => option.value).filter(Boolean) : [];
   // Anos marcados (sempre ao menos 1; padrão 2026) e meses marcados (índices 0-11; vazio = todos)
   function selectedYears() {
@@ -280,6 +280,7 @@ window.DASHBOARD_SHOW_META = true;
     const pontoFocalList = activeMultiValues('filterPontoFocal');
     const focalAcompList = activeMultiValues('filterFocalAcomp');
     const prioridadeList = activeMultiValues('filterPrioridade');
+    const riscoList = activeMultiValues('filterRisco');
     // Tipo de Agenda: seleção única (Todas / Estratégica / Geral)
     const agendaValue = $('#filterAgenda')?.value || '';
     const agendaList = agendaValue ? [agendaValue] : [];
@@ -295,7 +296,7 @@ window.DASHBOARD_SHOW_META = true;
       iniciativa: singleOf(iniciativaList),
       pontoFocal: singleOf(pontoFocalList),
       focalAcomp: singleOf(focalAcompList),
-      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList
+      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList, riscoList
     };
   }
 
@@ -367,6 +368,7 @@ window.DASHBOARD_SHOW_META = true;
       (!filters.gerenciaList.length || filters.gerenciaList.includes(clean(project.area))) &&
       (!filters.statusList.length || filters.statusList.includes(clean(project.status))) &&
       (!filters.prioridadeList.length || filters.prioridadeList.includes(roadmapKey(project))) &&
+      (!filters.riscoList.length || filters.riscoList.map(v => v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).includes(clean(project.risco).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())) &&
       (!filters.ganho || clean(project.ganhoProjeto) === filters.ganho) &&
       (!filters.tipo || arrayOf(project.tipos).map(clean).includes(filters.tipo)) &&
       (!filters.iniciativaList.length || filters.iniciativaList.includes(clean(first(project, ['iniciativa','forum','fórum'])))) &&
@@ -1030,8 +1032,10 @@ window.DASHBOARD_SHOW_META = true;
       const situation = situationOf(project);
       const stage = clean(project.status) || 'Não informado';
       const risk = clean(project.risco) || 'Não informado';
-      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td><td title="${esc(finance2026Label(project, 'Budget'))}">${esc(finance2026Label(project, 'Budget'))}</td><td title="${esc(finance2026Label(project, 'Fcst'))}">${esc(finance2026Label(project, 'Fcst'))}</td><td title="${esc(savingLabel(project))}">${esc(savingLabel(project))}</td><td title="${esc(saving2026Label(project))}">${esc(saving2026Label(project))}</td><td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
-    }).join('') || '<tr><td colspan="13" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
+      const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
+      const agenda = clean(project.tipoAgenda) || 'Não informado';
+      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td><td title="${esc(finance2026Label(project, 'Budget'))}">${esc(finance2026Label(project, 'Budget'))}</td><td title="${esc(finance2026Label(project, 'Fcst'))}">${esc(finance2026Label(project, 'Fcst'))}</td><td title="${esc(savingLabel(project))}">${esc(savingLabel(project))}</td><td title="${esc(saving2026Label(project))}">${esc(saving2026Label(project))}</td><td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
+    }).join('') || '<tr><td colspan="15" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
   }
 
   const SCHEDULE_STATUS = [

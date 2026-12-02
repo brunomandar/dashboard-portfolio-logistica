@@ -497,7 +497,7 @@ body.project-open .topbar{display:none!important}
   <link rel="icon" href="data:,">
 
 <style id="filtros-v2-layout">
-.global-filters{grid-template-columns:repeat(11,minmax(80px,1fr))!important}
+.global-filters{grid-template-columns:repeat(12,minmax(74px,1fr))!important}
 .update-stack{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;flex:0 0 auto!important}
 .update-stack .updated{display:block!important;max-width:210px!important;font-size:9px!important;line-height:1.15!important;text-align:center!important;color:#fff!important;white-space:normal!important}
 @media(max-width:1200px){.global-filters{grid-template-columns:repeat(3,minmax(140px,1fr))!important}.topbar{height:auto!important;min-height:64px!important}}
@@ -714,6 +714,23 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
 
 /* Financeiro: legenda da barra YTG (a realizar) */
 .fin-legend .lg-bar.ytg{background:linear-gradient(180deg,#b7bbc2,#7d828b)}
+
+/* Portfólio completo: colunas Iniciativa e Tipo de Agenda */
+#portfolio col:nth-child(1){width:17%!important}
+#portfolio col:nth-child(2){width:6%!important}
+#portfolio col:nth-child(3){width:6%!important}
+#portfolio col:nth-child(4){width:6%!important}
+#portfolio col:nth-child(5){width:7%!important}
+#portfolio col:nth-child(6){width:7%!important}
+#portfolio col:nth-child(7){width:6%!important}
+#portfolio col:nth-child(8){width:6%!important}
+#portfolio col:nth-child(9){width:4%!important}
+#portfolio col:nth-child(10){width:5%!important}
+#portfolio col:nth-child(11){width:5%!important}
+#portfolio col:nth-child(12){width:5%!important}
+#portfolio col:nth-child(13){width:6%!important}
+#portfolio col:nth-child(14){width:6%!important}
+#portfolio col:nth-child(15){width:8%!important}
 </style>
 </head>
 <body>
@@ -757,6 +774,7 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
         <div class="global-filter"><label for="filterGerencia">Gerência</label><select id="filterGerencia" onchange="applyGlobalFilters()"><option value="">Todas</option><option>CDs</option><option>Desconexão</option><option>Int. Logística</option><option>Estoques</option><option>Plan. Empresarial</option><option>Plan. Massivo</option><option>Reparo</option><option>Transportes</option></select></div>
         <div class="global-filter"><label for="filterStatus">Status</label><select id="filterStatus" onchange="applyGlobalFilters()"><option value="">Todos</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></div>
         <div class="global-filter"><label for="filterPrioridade">Prioridade</label><select id="filterPrioridade" onchange="applyGlobalFilters()"><option value="">Todas</option><option>P0</option><option>P1</option><option>P2</option><option>Congelado</option><option>Cancelado</option><option>Concluído</option></select></div>
+        <div class="global-filter"><label for="filterRisco">Risco</label><select id="filterRisco" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Alto</option><option>Médio</option><option>Baixo</option></select></div>
         <div class="global-filter"><label for="filterGanho">Ganho do Projeto</label><select id="filterGanho" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Qualitativo</option><option>Quantitativo</option></select></div>
         <div class="global-filter"><label for="filterTipo">Tipo</label><select id="filterTipo" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Capex</option><option>Opex</option></select></div>
         <div class="global-filter"><label for="filterIniciativa">Iniciativa</label><select id="filterIniciativa" onchange="applyGlobalFilters()"><option value="">Todas</option></select></div>
@@ -1148,7 +1166,7 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
             })();
           </script>
 
-            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término do projeto</th><th>Ponto focal</th><th>Gerência</th><th>Status</th><th>Stage</th><th>Risco</th><th>Meta</th><th>Forecast</th><th>Saving</th><th>Saving 2026</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
+            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término do projeto</th><th>Ponto focal</th><th>Gerência</th><th>Iniciativa</th><th>Tipo de Agenda</th><th>Status</th><th>Stage</th><th>Risco</th><th>Meta</th><th>Forecast</th><th>Saving</th><th>Saving 2026</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
           </article>
           <script>
           (() => {
@@ -2378,6 +2396,10 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
   const MODEL_URL = 'modelo/LOG-000%20-%20Modelo.xlsx';
   const GERENCIAS = ['CDs', 'Desconexão', 'Estoques', 'Int. Logística', 'Plan. Empresarial', 'Plan. Massivo', 'Reparo', 'Transportes'];
   const INICIATIVAS = ['Op. Logística', 'Op. Transporte', 'DGP', 'Consultoria'];
+  const RISCOS = ['Alto', 'Médio', 'Baixo'];
+  const STATUS_L = ['L0', 'L1', 'L2', 'L3', 'L4', 'L5'];
+  const GANHOS = ['Quantitativo', 'Qualitativo'];
+  const PRIORIDADES = ['P0', 'P1', 'P2', 'Cancelado', 'Congelado', 'Concluído'];
   const FOCAIS = ['Bruno', 'Clizia', 'Edinalva', 'Gustavo', 'Jaime', 'Mateus', 'Raquel', 'Rogerio', 'Tiago', 'Wagner'];
   const $ = (s, r = document) => r.querySelector(s);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -2476,6 +2498,17 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
     const attrs = m[1].replace(/\s+t="[^"]*"/, '');
     return xml.replace(m[0], `<c r="${ref}"${attrs} t="inlineStr">${value}</c>`);
   }
+  function setCellNumber(xml, ref, value) {
+    const re = new RegExp(`<c r="${ref}"((?:\\s+[a-zA-Z:]+="[^"]*")*)\\s*(?:/>|>[\\s\\S]*?</c>)`);
+    const m = xml.match(re);
+    if (!m) throw new Error(`Célula ${ref} não encontrada no modelo.`);
+    const attrs = m[1].replace(/\s+t="[^"]*"/, '');
+    return xml.replace(m[0], `<c r="${ref}"${attrs}><v>${value}</v></c>`);
+  }
+  // Data (AAAA-MM-DD) -> número de série do Excel
+  const excelSerial = iso => { const [y, mo, d] = iso.split('-').map(Number); return Math.round((Date.UTC(y, mo - 1, d) - Date.UTC(1899, 11, 30)) / 86400000); };
+  // Mês seguinte ao término (dia 1)
+  const nextMonthIso = iso => { const [y, mo] = iso.split('-').map(Number); const d = new Date(Date.UTC(y, mo, 1)); return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-01`; };
   async function onePageEntry(entries) {
     const wb = await entryText(entries.find(e => e.name === 'xl/workbook.xml'));
     const rels = await entryText(entries.find(e => e.name === 'xl/_rels/workbook.xml.rels'));
@@ -2494,6 +2527,15 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
     xml = setCell(xml, 'E5', data.gerencia);
     xml = setCell(xml, 'C9', data.iniciativa);
     xml = setCell(xml, 'E10', data.focal);
+    xml = setCellNumber(xml, 'C8', excelSerial(data.inicio));
+    xml = setCellNumber(xml, 'E8', excelSerial(data.termino));
+    xml = setCell(xml, 'G8', data.risco);
+    xml = setCell(xml, 'G9', data.status);
+    xml = setCell(xml, 'C10', data.ganho);
+    xml = setCell(xml, 'G10', data.prioridade);
+    // Início Capt.: Qualitativo = N/A | Quantitativo = mês seguinte ao término
+    if (data.ganho === 'Qualitativo') xml = setCell(xml, 'E9', 'N/A');
+    else xml = setCellNumber(xml, 'E9', excelSerial(nextMonthIso(data.termino)));
     await replaceEntry(sheet, xml);
     // Força o Excel a recalcular ao abrir
     const wbEntry = entries.find(e => e.name === 'xl/workbook.xml');
@@ -2563,6 +2605,9 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
 .nd-field input,.nd-field select{width:100%;height:38px;border:1px solid #d9d9d9;border-radius:10px;padding:0 11px;font-size:13px;background:#fff;color:#1f1f1f;outline:none;box-sizing:border-box}
 .nd-field input:focus,.nd-field select:focus{border-color:#df3232;box-shadow:0 0 0 3px rgba(223,50,50,.12)}
 .nd-row{display:grid;grid-template-columns:120px 1fr;gap:10px}
+.nd-row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nd-capt{font-size:11.5px;color:#4b5563;background:#fff7e6;border:1px solid #ffe2a8;border-radius:8px;padding:7px 10px}
+.nd-box{max-height:94vh;overflow-y:auto}
 .nd-log{display:flex;align-items:center;border:1px solid #d9d9d9;border-radius:10px;height:38px;overflow:hidden}
 .nd-log span{padding:0 4px 0 10px;font-weight:800;font-size:13px;color:#7f7f7f}
 .nd-log input{border:0!important;box-shadow:none!important;height:36px!important;padding:0 6px!important;font-weight:800}
@@ -2592,6 +2637,10 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
         <div class="nd-field"><label for="ndGer">Gerência</label><select id="ndGer">${options(GERENCIAS)}</select></div>
         <div class="nd-field"><label for="ndIni">Iniciativa</label><select id="ndIni">${options(INICIATIVAS)}</select></div>
         <div class="nd-field"><label for="ndFocal">Focal Acompanhamento</label><select id="ndFocal">${options(FOCAIS)}</select></div>
+        <div class="nd-row2"><div class="nd-field"><label for="ndInicio">Data início</label><input id="ndInicio" type="date"></div><div class="nd-field"><label for="ndTermino">Data término</label><input id="ndTermino" type="date"></div></div>
+        <div class="nd-row2"><div class="nd-field"><label for="ndStatus">Status</label><select id="ndStatus">${options(STATUS_L)}</select></div><div class="nd-field"><label for="ndPrio">Prioridade</label><select id="ndPrio">${options(PRIORIDADES)}</select></div></div>
+        <div class="nd-row2"><div class="nd-field"><label for="ndRisco">Risco</label><select id="ndRisco">${options(RISCOS)}</select></div><div class="nd-field"><label for="ndGanho">Ganho do projeto</label><select id="ndGanho">${options(GANHOS)}</select></div></div>
+        <div class="nd-capt" id="ndCapt">Início Capt.: preenchido automaticamente após escolher o ganho e a data de término.</div>
         <div class="nd-file" id="ndFile"></div>
         <div class="nd-msg" id="ndMsg"></div>
       </div>
@@ -2607,6 +2656,15 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
     };
     $('#ndLog', m).addEventListener('input', e => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 3); preview(); });
     $('#ndNome', m).addEventListener('input', preview);
+    const captPreview = () => {
+      const g = $('#ndGanho').value, t = $('#ndTermino').value;
+      const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+      let txt = 'Início Capt.: preenchido automaticamente após escolher o ganho e a data de término.';
+      if (g === 'Qualitativo') txt = 'Início Capt.: N/A (projeto qualitativo).';
+      else if (g === 'Quantitativo' && t) { const [y, mo] = t.split('-').map(Number); const d = new Date(y, mo, 1); txt = `Início Capt.: ${MES[d.getMonth()]}/${d.getFullYear()} (mês seguinte ao término).`; }
+      $('#ndCapt').textContent = txt;
+    };
+    ['#ndGanho', '#ndTermino'].forEach(sel => { $(sel, m).addEventListener('change', captPreview); $(sel, m).addEventListener('input', captPreview); });
     $('#ndCreate', m).addEventListener('click', create);
     $('#ndRecalc', m).addEventListener('click', () => {
       try { localStorage.removeItem(LOCAL_KEY); } catch (_) { /* sem armazenamento local */ }
@@ -2622,7 +2680,8 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
     injectStyles();
     const m = buildModal();
     $('#ndLog').value = pad(nextLog());
-    ['#ndNome', '#ndGer', '#ndIni', '#ndFocal'].forEach(s => { $(s).value = ''; });
+    ['#ndNome', '#ndGer', '#ndIni', '#ndFocal', '#ndInicio', '#ndTermino', '#ndRisco', '#ndStatus', '#ndGanho', '#ndPrio'].forEach(s => { $(s).value = ''; });
+    $('#ndCapt').textContent = 'Início Capt.: preenchido automaticamente após escolher o ganho e a data de término.';
     $('#ndMsg').textContent = ''; $('#ndMsg').className = 'nd-msg';
     $('#ndFile').textContent = `Arquivo: LOG-${$('#ndLog').value} - Nome do projeto.xlsx`;
     m.classList.add('show');
@@ -2631,13 +2690,17 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
   async function create() {
     const msg = $('#ndMsg'), btn = $('#ndCreate');
     const num = Number($('#ndLog').value);
-    const data = { log: `LOG-${pad(num)}`, nome: cleanName($('#ndNome').value), gerencia: $('#ndGer').value, iniciativa: $('#ndIni').value, focal: $('#ndFocal').value };
+    const data = { log: `LOG-${pad(num)}`, nome: cleanName($('#ndNome').value), gerencia: $('#ndGer').value, iniciativa: $('#ndIni').value, focal: $('#ndFocal').value ,
+      inicio: $('#ndInicio').value, termino: $('#ndTermino').value, risco: $('#ndRisco').value, status: $('#ndStatus').value, ganho: $('#ndGanho').value, prioridade: $('#ndPrio').value };
     const fail = t => { msg.textContent = t; msg.className = 'nd-msg err'; };
     if (!num) return fail('Informe o número do LOG.');
     if (existingNumbers().includes(num)) return fail(`${data.log} já existe no portfólio. Use outro número.`);
     if (localNumbers().includes(num)) return fail(`${data.log} já foi criado neste computador (ainda não aparece no dashboard porque o .bat não foi rodado). Use outro número.`);
     if (!data.nome) return fail('Informe o nome do projeto.');
     if (!data.gerencia || !data.iniciativa || !data.focal) return fail('Selecione Gerência, Iniciativa e Focal Acompanhamento.');
+    if (!data.inicio || !data.termino) return fail('Informe a data de início e a data de término.');
+    if (data.termino < data.inicio) return fail('A data de término não pode ser anterior à data de início.');
+    if (!data.status || !data.prioridade || !data.risco || !data.ganho) return fail('Selecione Status, Prioridade, Risco e Ganho do projeto.');
     if (typeof DecompressionStream === 'undefined' || typeof CompressionStream === 'undefined') return fail('Navegador sem suporte. Use o Microsoft Edge ou o Google Chrome atualizados.');
     // "Salvar como": abre a janela para escolher pasta e nome (Edge/Chrome). Precisa ser chamado no clique, antes de gerar.
     const fileName = `${data.log} - ${data.nome}.xlsx`;
