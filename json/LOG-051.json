@@ -5,7 +5,7 @@
   "area": "Transportes",
   "pontoFocal": "Nathan Rafael",
   "inicio": "2026-10-23",
-  "termino": "2027-01-06",
+  "termino": "2027-02-01",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
@@ -72,11 +72,11 @@
     },
     {
       "numero": "05.",
-      "atividade": "Testes ambiente Homol. relatório seg. fase",
+      "atividade": "Testes ambiente Homol. relatório segunda fase",
       "responsavel": "Nathan MkT",
       "status": 0,
-      "inicio": "2026-12-02",
-      "fim": "2026-12-22",
+      "inicio": "2026-12-07",
+      "fim": "2026-12-29",
       "anotacao": ""
     },
     {
@@ -84,9 +84,9 @@
       "atividade": "Garantir usabilidade do dashboard.",
       "responsavel": "GISLEI CRISTINA",
       "status": 0,
-      "inicio": "2026-12-22",
+      "inicio": "2026-12-29",
       "fim": "2027-02-01",
-      "anotacao": ""
+      "anotacao": "30/11/2026"
     },
     {
       "numero": "07.",
@@ -95,7 +95,7 @@
       "status": "",
       "inicio": "",
       "fim": "",
-      "anotacao": "30/11/2026"
+      "anotacao": ""
     },
     {
       "numero": "08.",
@@ -1192,7 +1192,7 @@
       "detalhe": "MKT ( Nathan) validandando informações do multi com previsão para 12.11"
     }
   ],
-  "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes indentificados na primeira bateria de testes na geração do relatório\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.\nn",
+  "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes indentificados na primeira bateria de testes na geração do relatório e a necessidade de uma segunda bateria de testes\n30/11- Finalização da primeira fase dos teste e apontamento de ajustes a serem realizados no dashbord\n17/11- Incio da primeira fase de teste\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.",
   "financeiro": [
     {
       "id": "LOG-051",
@@ -3791,7 +3791,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-12-02T09:57:16-03:00",
-    "excelModificadoEm": "2026-12-02T09:42:04-03:00"
+    "extraidoEm": "2026-12-02T10:02:49-03:00",
+    "excelModificadoEm": "2026-12-02T09:53:18-03:00"
   }
 }
