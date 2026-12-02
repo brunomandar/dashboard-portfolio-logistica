@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 97
-Dados atualizados em: 2026-12-02T16:07:19-03:00
+Projetos JSON: 90
+Dados atualizados em: 2026-12-02T16:33:08-03:00
 
 Projetos:
 - LOG-001.json
@@ -17,6 +17,7 @@ Projetos:
 - LOG-010.2.json
 - LOG-010.3.json
 - LOG-010.4.json
+- LOG-013.json
 - LOG-014.json
 - LOG-015.json
 - LOG-016.json
@@ -35,14 +36,6 @@ Projetos:
 - LOG-035.json
 - LOG-036.json
 - LOG-037.json
-- LOG-039.json
-- LOG-041.json
-- LOG-042.json
-- LOG-045.json
-- LOG-047.json
-- LOG-048.json
-- LOG-049.json
-- LOG-051.json
 - LOG-052.json
 - LOG-056.json
 - LOG-057.json
@@ -103,4 +96,11 @@ Projetos:
 - LOG-116.json
 
 Arquivos com erro (não publicados):
-- LOG-013 - Ciclo de Vida.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-013 - Ciclo de Vida.xlsx'
+- LOG-039 -Torre de controle.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-039 -Torre de controle.xlsx'
+- LOG-041 - Reyc Log-Estudo Claro Transportes.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-041 - Reyc Log-Estudo Claro Transportes.xlsx'
+- LOG-042 - Agentes de IA para Monitorar a Cadeia (Prospecção).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-042 - Agentes de IA para Monitorar a Cadeia (Prospecção).xlsx'
+- LOG-045 - DUIMP – COMEX (Acompanhamento RFP).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-045 - DUIMP – COMEX (Acompanhamento RFP).xlsx'
+- LOG-047 - 4PL Empresa de Valor (Sul).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-047 - 4PL Empresa de Valor (Sul).xlsx'
+- LOG-048 - Frete Mínimo (Deadline 24_05).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-048 - Frete Mínimo (Deadline 24_05).xlsx'
+- LOG-049 - Whatsapp Transportador.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-049 - Whatsapp Transportador.xlsx'
+- LOG-051 - Relatório ComboMulti.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-051 - Relatório ComboMulti.xlsx'
