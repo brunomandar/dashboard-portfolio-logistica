@@ -378,6 +378,11 @@ window.DASHBOARD_SHOW_META = true;
     );
   }
 
+  // Última atualização REAL dos dados: horário em que algum projeto mudou (gravado pelo gerar_jsons.py)
+  function dataUpdatedAt(projects) {
+    const times = arrayOf(projects).map(project => Date.parse(project?.fonte?.extraidoEm || '')).filter(Number.isFinite);
+    return times.length ? new Date(Math.max(...times)) : new Date();
+  }
   function renderHero(projects) {
     const topArea = topKey(countsBy(state.projects, project => project.area));
     const updateDate = state.updatedAt || new Date();
@@ -564,8 +569,7 @@ window.DASHBOARD_SHOW_META = true;
     const forums = Object.entries(countsBy(valid, forumOf))
       .filter(([key]) => key !== 'Não informado')
       .sort((a, b) => b[1] - a[1])
-      .slice(0, 3)
-      .map(([key]) => key);
+      .map(([key]) => key); // todas as iniciativas do recorte (antes: só as 3 maiores)
     const isConsultoria = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'consultoria';
     const consultoria = Object.keys(countsBy(valid, forumOf)).find(isConsultoria);
     if (consultoria && !forums.includes(consultoria)) forums.push(consultoria);
@@ -578,9 +582,10 @@ window.DASHBOARD_SHOW_META = true;
     const managers = Object.entries(countsBy(valid, groupOf))
       .sort((a, b) => b[1] - a[1])
       .map(([key]) => key);
-    const baseColors = ['#530b03', '#df3232', '#bfbfbf'];
+    const baseColors = ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
+    const isDgp = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'dgp';
     let colorIndex = 0;
-    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
+    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
     const listAttrMF = (title, list) => `data-list-title="${esc(title)}" data-list-tip="${esc(JSON.stringify(list.slice().sort((a, b) => idNumber(a.id) - idNumber(b.id)).map(project => `${project.id} · ${clean(project.projeto)}`)))}"`;
     const max = Math.max(1, ...managers.flatMap(manager => forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length)));
     const title = byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
@@ -1435,7 +1440,7 @@ window.DASHBOARD_SHOW_META = true;
       const projects = prepareProjects(await loadProjects({ force: true }));
       if (!projects.length) throw new Error('Nenhum projeto compatível foi carregado.');
       state.projects = projects;
-      state.updatedAt = new Date();
+      state.updatedAt = dataUpdatedAt(projects);
       renderDashboard();
       if (state.selectedId) {
         const selected = state.projects.find(project => project.id === state.selectedId);
@@ -1489,7 +1494,7 @@ window.DASHBOARD_SHOW_META = true;
       const projects = prepareProjects(await loadProjects());
       if (!projects.length) throw new Error('Nenhum projeto compatível foi carregado.');
       state.projects = projects;
-      state.updatedAt = new Date();
+      state.updatedAt = dataUpdatedAt(projects);
       setupMultiFilters();
       window.dashboardFilters = currentFilters();
       renderDashboard();
