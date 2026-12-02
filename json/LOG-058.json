@@ -1,25 +1,29 @@
 {
-  "id": "LOG-100",
-  "projeto": "8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos",
+  "id": "LOG-058",
+  "projeto": "Migração do Televendas de correios para Expressa",
   "marcaDgpIcg": "",
-  "area": "Desconexão",
-  "pontoFocal": "Bernardino Lagoa",
-  "inicio": "",
-  "termino": "",
+  "area": "Transportes",
+  "pontoFocal": "Fabio Costa",
+  "inicio": "2026-05-01",
+  "termino": "2026-07-29",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
-  "iniciativa": "Consultoria",
-  "pmo": "",
-  "risco": "",
-  "status": "L0",
-  "situacao": "Planejado",
-  "prioridade": "",
-  "tipoAgenda": "Estratégica",
-  "ganhoProjeto": "Quantitativo",
+  "iniciativa": "Op. Transporte",
+  "pmo": "Bruno",
+  "risco": "Baixo",
+  "status": "L5",
+  "situacao": "Concluído",
+  "prioridade": "Concluído",
+  "tipoAgenda": "Geral",
+  "ganhoProjeto": "Qualitativo",
   "tipos": [],
-  "escopo": "",
-  "entregaveis": [],
+  "escopo": "O projeto migra o atendimento do Televendas dos Correios para a modalidade Expressa, com avaliação de volumetria e custo por cidade (moto versus Correios) e prioridade para o Rio Grande do Sul, em atendimento a uma demanda originada por escalation da região Sul. A ampliação das áreas de atendimento no RS foi concluída e o projeto encerrado com a demanda atendida.",
+  "entregaveis": [
+    "Avaliação de volumetria e custo por cidade (moto x Correios) concluída.",
+    "Ampliação das áreas de atendimento Expressa implantada em 5 cidades do RS.",
+    "Migração do Televendas concluída no RS, com demanda atendida."
+  ],
   "saving": {
     "opex12M": 0.0,
     "capex12M": 0.0,
@@ -31,1155 +35,273 @@
   "macroAtividades": [
     {
       "numero": "01.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Registro e priorização da demanda no portfólio",
+      "responsavel": "Helder Silva / Bruno Mandar Silva",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-11",
       "anotacao": ""
     },
     {
       "numero": "02.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Avaliação de volumetria e custo por cidade (moto x Correios)",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-20",
       "anotacao": ""
     },
     {
       "numero": "03.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Captação de áreas e ajuste de estoque para ampliação no RS",
+      "responsavel": "Adriana / André",
+      "status": 4,
+      "inicio": "2026-05-20",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "04.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Ampliação do atendimento em 5 cidades do RS",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-15",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "05.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Avaliação e acompanhamento com maior frequência",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-23",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
       "numero": "06.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Conclusão da ampliação no RS",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-07-08",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
       "numero": "07.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Validação semanal da operação (sem previsão de outras áreas)",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-17",
+      "fim": "2026-07-29",
       "anotacao": ""
     },
     {
       "numero": "08.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "09.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "10.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "11.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "12.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "13.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "14.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "15.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "16.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "17.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "18.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "19.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "20.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "21.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "22.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "23.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "24.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "25.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "26.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "27.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Encerramento do projeto e atendimento da demanda",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-28",
+      "fim": "2026-07-29",
       "anotacao": ""
     }
   ],
   "cronogramaDetalhado": [
     {
-      "numero": 1,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "2026-08-13",
-      "fim": "2026-08-13",
+      "numero": "1",
+      "atividade": "Registro e priorização da demanda no portfólio",
+      "responsavel": "Helder Silva / Bruno Mandar Silva",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-11",
       "anotacao": ""
     },
     {
-      "numero": 2,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 3,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 4,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 5,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 6,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 7,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 8,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 9,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 10,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 11,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 12,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 13,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 14,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 15,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 16,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 17,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 18,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 19,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 20,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 21,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 22,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 23,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 24,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 25,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 26,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 27,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 28,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 29,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 30,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 31,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 32,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 33,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 34,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 35,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 36,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 37,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 38,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 39,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 40,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 41,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 42,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 43,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 44,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 45,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 46,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 47,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 48,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 49,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 50,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 51,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 52,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 53,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 54,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 55,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 56,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 57,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 58,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 59,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 60,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 61,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 62,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 63,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 64,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 65,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 66,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 67,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 68,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 69,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 70,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 71,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 72,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 73,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 74,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 75,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 76,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 77,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 78,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 79,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 80,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "1.1",
+      "atividade": "Solicitar inclusão do projeto na base do portfólio (escalation do Sul)",
+      "responsavel": "Helder Silva",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-11",
       "anotacao": ""
     },
     {
-      "numero": 81,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": 82,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "1.2",
+      "atividade": "Registrar o projeto na base e no controle do portfólio",
+      "responsavel": "Bruno Mandar Silva",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-11",
       "anotacao": ""
     },
     {
-      "numero": 83,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "2",
+      "atividade": "Avaliação de volumetria e custo por cidade (moto x Correios)",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-20",
       "anotacao": ""
     },
     {
-      "numero": 84,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "2.1",
+      "atividade": "Levantar a volumetria por cidade (prioridade RS)",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-20",
       "anotacao": ""
     },
     {
-      "numero": 85,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "2.2",
+      "atividade": "Comparar o custo de moto e Correios por cidade",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-05-11",
+      "fim": "2026-05-20",
       "anotacao": ""
     },
     {
-      "numero": 86,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "3",
+      "atividade": "Captação de áreas e ajuste de estoque para ampliação no RS",
+      "responsavel": "Adriana / André",
+      "status": 4,
+      "inicio": "2026-05-20",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
-      "numero": 87,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "3.1",
+      "atividade": "Captar áreas de atendimento no RS",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-05-20",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
-      "numero": 88,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
+      "numero": "3.2",
+      "atividade": "Informar o início da ampliação no RS (previsto para a 1ª semana de junho)",
+      "responsavel": "Adriana",
+      "status": 4,
+      "inicio": "2026-05-20",
       "fim": "",
       "anotacao": ""
     },
     {
-      "numero": 89,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
+      "numero": "3.3",
+      "atividade": "Ajustar o estoque para a ampliação (solicitação ao André)",
+      "responsavel": "André",
+      "status": 4,
+      "inicio": "2026-05-20",
       "fim": "",
       "anotacao": ""
     },
     {
-      "numero": 90,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "4",
+      "atividade": "Ampliação do atendimento em 5 cidades do RS",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-15",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
-      "numero": 91,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "5",
+      "atividade": "Avaliação e acompanhamento com maior frequência",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-23",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
-      "numero": 92,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "5.1",
+      "atividade": "Estruturar avaliação com maior frequência (ex.: unificar regiões)",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-23",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
-      "numero": 93,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "5.2",
+      "atividade": "Acompanhar a evolução da ampliação (acompanhamento solicitado pelo Fabrício)",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-06-23",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
-      "numero": 94,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "6",
+      "atividade": "Conclusão da ampliação no RS",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-07-08",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
-      "numero": 95,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "6.1",
+      "atividade": "Concluir a ampliação no RS (informada em 08/07; registrada em 17/07)",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-07-08",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
-      "numero": 96,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "6.2",
+      "atividade": "Informar que não há novas regiões previstas",
+      "responsavel": "Fabio Costa",
+      "status": 4,
+      "inicio": "2026-07-08",
+      "fim": "2026-07-08",
       "anotacao": ""
     },
     {
-      "numero": 97,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "7",
+      "atividade": "Validação semanal da operação (sem previsão de outras áreas)",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-17",
+      "fim": "2026-07-29",
       "anotacao": ""
     },
     {
-      "numero": 98,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "8",
+      "atividade": "Encerramento do projeto e atendimento da demanda",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-28",
+      "fim": "2026-07-29",
       "anotacao": ""
     },
     {
-      "numero": 99,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "8.1",
+      "atividade": "Atualizar o estágio do projeto para L5 no portfólio",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-28",
+      "fim": "2026-07-28",
       "anotacao": ""
     },
     {
-      "numero": 100,
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "numero": "8.2",
+      "atividade": "Registrar a conclusão do projeto e a demanda atendida",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-07-29",
+      "fim": "2026-07-29",
       "anotacao": ""
     }
   ],
   "historico": [],
-  "statusProjeto": "Origem: Planejamento Estratégico 2027 (McKinsey). Tipo de ganho: Opex. Observação: Sem valor.",
+  "statusProjeto": "29/07/26 - Projeto concluído e demanda atendida.\n17/07/26 - Ampliação concluída no RS; sem previsão de expansão para outras áreas no momento, com validação semanal.\n23/06/26 - Avaliação com maior frequência a ser estruturada (ex.: unificar regiões), com acompanhamento solicitado por Fabrício.\n15/06/26 - Ampliação do atendimento realizada em 5 cidades do RS.\n20/05/26 - Ampliação das áreas de atendimento no RS em captação, com início previsto para a primeira semana de junho e ajuste de estoque a solicitar.\n11/05/26 - Avaliação de volumetria e custo por cidade (moto x Correios) em andamento, com prioridade no RS.",
   "financeiro": [
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1191,7 +313,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1203,7 +325,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1215,7 +337,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1227,7 +349,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1239,7 +361,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1251,7 +373,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1263,7 +385,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1275,7 +397,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1287,7 +409,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1299,7 +421,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1311,7 +433,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1323,7 +445,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1335,7 +457,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1347,7 +469,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1359,7 +481,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1371,7 +493,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1383,7 +505,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1395,7 +517,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1407,7 +529,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1419,7 +541,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1431,7 +553,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1443,7 +565,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1455,7 +577,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1467,7 +589,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1479,7 +601,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1491,7 +613,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1503,7 +625,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1515,7 +637,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1527,7 +649,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1539,7 +661,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1551,7 +673,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1563,7 +685,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1575,7 +697,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1587,7 +709,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1599,7 +721,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1611,7 +733,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1623,7 +745,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1635,7 +757,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1647,7 +769,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1659,7 +781,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1671,7 +793,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1683,7 +805,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1695,7 +817,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1707,7 +829,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1719,7 +841,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1731,7 +853,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1743,7 +865,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1755,7 +877,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1767,7 +889,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1779,7 +901,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1791,7 +913,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1803,7 +925,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1815,7 +937,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1827,7 +949,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1839,7 +961,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1851,7 +973,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1863,7 +985,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1875,7 +997,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1887,7 +1009,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1899,7 +1021,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1911,7 +1033,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1923,7 +1045,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1935,7 +1057,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1947,7 +1069,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1959,7 +1081,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1971,7 +1093,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1983,7 +1105,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -1995,7 +1117,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2007,7 +1129,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2019,7 +1141,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2031,7 +1153,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2043,7 +1165,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2055,7 +1177,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2067,7 +1189,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2079,7 +1201,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2091,7 +1213,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2103,7 +1225,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2115,7 +1237,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2127,7 +1249,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2139,7 +1261,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2151,7 +1273,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2163,7 +1285,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2175,7 +1297,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2187,7 +1309,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2199,7 +1321,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2211,7 +1333,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2223,7 +1345,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2235,7 +1357,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2247,7 +1369,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2259,7 +1381,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2271,7 +1393,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2283,7 +1405,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2295,7 +1417,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2307,7 +1429,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2319,7 +1441,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2331,7 +1453,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2343,7 +1465,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2355,7 +1477,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2367,7 +1489,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2379,7 +1501,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2391,7 +1513,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2403,7 +1525,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2415,7 +1537,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2427,7 +1549,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2439,7 +1561,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2451,7 +1573,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2463,7 +1585,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2475,7 +1597,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2487,7 +1609,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2499,7 +1621,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2511,7 +1633,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2523,7 +1645,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2535,7 +1657,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2547,7 +1669,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2559,7 +1681,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2571,7 +1693,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2583,7 +1705,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2595,7 +1717,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2607,7 +1729,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2619,7 +1741,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2631,7 +1753,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2643,7 +1765,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2655,7 +1777,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2667,7 +1789,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2679,7 +1801,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2691,7 +1813,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2703,7 +1825,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2715,7 +1837,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2727,7 +1849,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2739,7 +1861,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2751,7 +1873,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2763,7 +1885,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2775,7 +1897,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2787,7 +1909,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2799,7 +1921,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2811,7 +1933,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2823,7 +1945,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2835,7 +1957,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2847,7 +1969,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2859,7 +1981,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2871,7 +1993,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2883,7 +2005,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2895,7 +2017,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2907,7 +2029,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2919,7 +2041,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2931,7 +2053,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2943,7 +2065,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2955,7 +2077,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2967,7 +2089,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2979,7 +2101,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -2991,7 +2113,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3003,7 +2125,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3015,7 +2137,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3027,7 +2149,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3039,7 +2161,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3051,7 +2173,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3063,7 +2185,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3075,7 +2197,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3087,7 +2209,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3099,7 +2221,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3111,7 +2233,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3123,7 +2245,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3135,7 +2257,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3147,7 +2269,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3159,7 +2281,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3171,7 +2293,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3183,7 +2305,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3195,7 +2317,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3207,7 +2329,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3219,7 +2341,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3231,7 +2353,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3243,7 +2365,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3255,7 +2377,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3267,7 +2389,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3279,7 +2401,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3291,7 +2413,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3303,7 +2425,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3315,7 +2437,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3327,7 +2449,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3339,7 +2461,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3351,7 +2473,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3363,7 +2485,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3375,7 +2497,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3387,7 +2509,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3399,7 +2521,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3411,7 +2533,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3423,7 +2545,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3435,7 +2557,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3447,7 +2569,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3459,7 +2581,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3471,7 +2593,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3483,7 +2605,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3495,7 +2617,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3507,7 +2629,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3519,7 +2641,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3531,7 +2653,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3543,7 +2665,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3555,7 +2677,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3567,7 +2689,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3579,7 +2701,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3591,7 +2713,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3603,7 +2725,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3615,7 +2737,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3627,7 +2749,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3639,7 +2761,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3651,7 +2773,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3663,7 +2785,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3675,7 +2797,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3687,7 +2809,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3699,7 +2821,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3711,7 +2833,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3723,7 +2845,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3735,7 +2857,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3747,7 +2869,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3759,7 +2881,7 @@
       "resultado": 0.0
     },
     {
-      "id": "LOG-100",
+      "id": "LOG-058",
       "iniciativa": "",
       "gerencia": "",
       "projeto": "",
@@ -3773,9 +2895,9 @@
   ],
   "fca": {},
   "fonte": {
-    "arquivo": "LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx",
-    "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-100%20-%208112%20-%20Ampliar%20a%20reten%C3%A7%C3%A3o%20em%20loja%20com%20preven%C3%A7%C3%A3o%20a%20churn%20nas%20devolu%C3%A7%C3%B5es%20e%20cancelamentos.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:32:18-03:00",
-    "excelModificadoEm": "2026-11-30T15:08:07-03:00"
+    "arquivo": "LOG-058 - Migração do TELEVENDAS de correios para Expressa.xlsx",
+    "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-058%20-%20Migra%C3%A7%C3%A3o%20do%20TELEVENDAS%20de%20correios%20para%20Expressa.xlsx?web=1",
+    "extraidoEm": "2026-12-02T17:08:11-03:00",
+    "excelModificadoEm": "2026-12-02T16:47:43-03:00"
   }
 }
