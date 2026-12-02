@@ -16,7 +16,7 @@
   "situacao": "Em risco",
   "prioridade": "P1",
   "tipoAgenda": "Estratégica",
-  "ganhoProjeto": "Qualitativo",
+  "ganhoProjeto": "Quantitativo",
   "tipos": [
     "Opex"
   ],
@@ -2947,7 +2947,7 @@
   "fonte": {
     "arquivo": "LOG-016 - Calendarização, Roteirização e Capilaridade.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-016%20-%20Calendariza%C3%A7%C3%A3o%2C%20Roteiriza%C3%A7%C3%A3o%20e%20Capilaridade.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:29:34-03:00",
-    "excelModificadoEm": "2026-11-23T13:34:31-03:00"
+    "extraidoEm": "2026-12-02T15:38:36-03:00",
+    "excelModificadoEm": "2026-12-02T15:27:13-03:00"
   }
 }
