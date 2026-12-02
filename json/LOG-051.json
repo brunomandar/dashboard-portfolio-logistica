@@ -5,7 +5,7 @@
   "area": "Transportes",
   "pontoFocal": "Nathan Rafael",
   "inicio": "2026-10-23",
-  "termino": "2026-11-30",
+  "termino": "2027-01-06",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
@@ -58,7 +58,7 @@
       "responsavel": "Nathan MkT",
       "status": 1,
       "inicio": "2026-11-06",
-      "fim": "2026-11-10",
+      "fim": "2026-12-17",
       "anotacao": ""
     },
     {
@@ -66,8 +66,8 @@
       "atividade": "Garantir usabilidade do dashboard.",
       "responsavel": "GISLEI CRISTINA",
       "status": 0,
-      "inicio": "2026-11-11",
-      "fim": "2026-11-16",
+      "inicio": "2026-12-18",
+      "fim": "2026-12-23",
       "anotacao": ""
     },
     {
@@ -75,9 +75,9 @@
       "atividade": "Entregar o restante do Data Request.",
       "responsavel": "Nathan MkT",
       "status": 0,
-      "inicio": "2026-11-17",
-      "fim": "2026-11-30",
-      "anotacao": ""
+      "inicio": "2026-12-24",
+      "fim": "2027-01-06",
+      "anotacao": "30/11/2026"
     },
     {
       "numero": "06.",
@@ -1192,7 +1192,7 @@
       "detalhe": "MKT ( Nathan) validandando informações do multi com previsão para 12.11"
     }
   ],
-  "statusProjeto": "16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.",
+  "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes indentificados na primeira bateria de testes na geração do relatório\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.\nn",
   "financeiro": [
     {
       "id": "LOG-051",
@@ -3791,7 +3791,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-11-30T11:31:58-03:00",
-    "excelModificadoEm": "2026-11-18T11:07:31-03:00"
+    "extraidoEm": "2026-12-02T09:33:06-03:00",
+    "excelModificadoEm": "2026-12-02T09:26:13-03:00"
   }
 }
