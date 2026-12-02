@@ -66,9 +66,9 @@
       "numero": "04.",
       "atividade": "MAPEAR FLUXO PME",
       "responsavel": "CD/Operações",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-08",
-      "fim": "2026-12-14",
+      "fim": "2026-11-17",
       "anotacao": "primeira data: 04/11/26"
     },
     {
@@ -76,8 +76,8 @@
       "atividade": "CONSTRUIR A MATRIZ DE ERROS E RESPONSABILIDADES",
       "responsavel": "CD/Transporte",
       "status": 1,
-      "inicio": "2026-10-19",
-      "fim": "2026-12-14",
+      "inicio": "2026-11-17",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -85,8 +85,8 @@
       "atividade": "DESENVOLVER TRANSFORMAÇÃO DIGITAL",
       "responsavel": "TI",
       "status": 0,
-      "inicio": "2026-12-14",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-30",
+      "fim": "2027-03-02",
       "anotacao": ""
     },
     {
@@ -94,8 +94,8 @@
       "atividade": "PADRONIZAR NACIONALMENTE O ATENDIMENTO PME",
       "responsavel": "CD",
       "status": 0,
-      "inicio": "2027-01-04",
-      "fim": "2027-01-22",
+      "inicio": "2027-03-02",
+      "fim": "2027-03-22",
       "anotacao": ""
     },
     {
@@ -340,7 +340,7 @@
       "responsavel": "CD/Operações",
       "status": 4,
       "inicio": "2026-10-08",
-      "fim": "2026-12-01",
+      "fim": "2026-11-17",
       "anotacao": ""
     },
     {
@@ -357,8 +357,8 @@
       "atividade": "Revisar de Fluxos tributários",
       "responsavel": "Tributário",
       "status": 4,
-      "inicio": "2026-11-06",
-      "fim": "2026-11-19",
+      "inicio": "2026-10-14",
+      "fim": "2026-10-27",
       "anotacao": ""
     },
     {
@@ -376,7 +376,7 @@
       "responsavel": "CD/Operações",
       "status": 4,
       "inicio": "2026-10-08",
-      "fim": "2026-10-14",
+      "fim": "2026-11-17",
       "anotacao": ""
     },
     {
@@ -384,8 +384,8 @@
       "atividade": "CONSTRUIR A MATRIZ DE ERROS E RESPONSABILIDADES",
       "responsavel": "CD/Transporte",
       "status": 1,
-      "inicio": "2026-10-19",
-      "fim": "2026-12-01",
+      "inicio": "2026-11-17",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -393,8 +393,8 @@
       "atividade": "Criar matriz de erros e causas",
       "responsavel": "CD/Transporte",
       "status": 1,
-      "inicio": "2026-10-19",
-      "fim": "2026-10-26",
+      "inicio": "2026-11-17",
+      "fim": "2026-12-14",
       "anotacao": ""
     },
     {
@@ -402,8 +402,8 @@
       "atividade": "Definir papéis e responsabilidades entre as áreas",
       "responsavel": "CD/Transporte",
       "status": 1,
-      "inicio": "2026-10-27",
-      "fim": "2026-11-25",
+      "inicio": "2026-12-15",
+      "fim": "2026-12-21",
       "anotacao": ""
     },
     {
@@ -411,8 +411,8 @@
       "atividade": "Analisar a volumetria dos erros",
       "responsavel": "CD/Transporte",
       "status": 0,
-      "inicio": "2026-11-26",
-      "fim": "2026-12-01",
+      "inicio": "2026-12-22",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -420,8 +420,8 @@
       "atividade": "DESENVOLVER TRANSFORMAÇÃO DIGITAL",
       "responsavel": "TI",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-30",
+      "fim": "2027-03-02",
       "anotacao": ""
     },
     {
@@ -429,8 +429,8 @@
       "atividade": "Implantar consulta dos pedidos no Portal PME",
       "responsavel": "TI",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-30",
+      "fim": "2027-03-02",
       "anotacao": ""
     },
     {
@@ -438,8 +438,8 @@
       "atividade": "Implantar consulta dos pedidos na Minha Claro",
       "responsavel": "TI",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-30",
+      "fim": "2027-03-02",
       "anotacao": ""
     },
     {
@@ -447,8 +447,8 @@
       "atividade": "Avaliar comunicação automatizada via WhatsApp",
       "responsavel": "TI",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-30",
+      "fim": "2027-03-02",
       "anotacao": ""
     },
     {
@@ -456,8 +456,8 @@
       "atividade": "PADRONIZAR NACIONALMENTE O ATENDIMENTO PME",
       "responsavel": "CD",
       "status": 0,
-      "inicio": "2027-01-04",
-      "fim": "2027-01-22",
+      "inicio": "2027-03-02",
+      "fim": "2027-03-22",
       "anotacao": ""
     },
     {
@@ -465,8 +465,8 @@
       "atividade": "Estruturar fluxo provisório para pedidos com inconsistências",
       "responsavel": "CD",
       "status": 0,
-      "inicio": "2027-01-04",
-      "fim": "2027-01-22",
+      "inicio": "2027-03-02",
+      "fim": "2027-03-19",
       "anotacao": ""
     },
     {
@@ -474,8 +474,8 @@
       "atividade": "Verificar a atualização dos dados e integração entre SAP, CPC, TMS e Power BI",
       "responsavel": "CD",
       "status": 0,
-      "inicio": "2027-01-04",
-      "fim": "2027-01-22",
+      "inicio": "2027-03-19",
+      "fim": "2027-03-22",
       "anotacao": ""
     },
     {
@@ -1263,7 +1263,7 @@
       "detalhe": "Foi identificado que o canal PME não possui uma régua padronizada de comunicação ativa com os clientes, sendo o vendedor o principal ponto de contato durante o acompanhamento dos pedidos. Também foi constatado que as regionais utilizam diferentes ferramentas para consulta e acompanhamento operacional, principalmente SAP e TMS. Foi apresentada uma iniciativa em estudo para ampliar a comunicação direta com os clientes por meio do WhatsApp, permitindo consulta de rastreabilidade e status dos pedidos sem necessidade de acionamento do vendedor ou dos canais tradicionais de atendimento."
     }
   ],
-  "statusProjeto": "27/11/2026: Incluído as ações de logística na matriz de erros, marcado uma agenda com time de OGS dia 02/12 para seguir com as tratativas das ocorrências por OGS e adicionar a matriz.\n17/11/2026: Definido o início da construção da matriz de erros PME para padronizar as tratativas operacionais e reduzir o retrabalho causado por erros genéricos do SAP e retornos insuficientes do OGS.\n11/11/2026: Identificada a necessidade de atuar na origem dos dados cadastrais, pois correções apenas no SAP não eliminam as recorrências de erros de Inscrição Estadual e emissão de NF.\n06/11/2026: Reuniao de alinhamento das ações de cada erro da matriz. Dia 11/11 teremos reunião com time da base BVC  para verificar possíveis inconsistências de cadastro e atualização de bases.\n27/10/2026: Reunião com o time de Cadastro, enviado Matriz de erro para validação\n26/10/2026: Reunião com Ivete para entender o fluxo PME pela Logistica\n19/10/2026: Criado procedimento pela equipe de Processos\n08/10/2026: Revisado os fluxos existentes e identificado que falta os procedimentos das etapas e os reponsáveis\n01/10/2026: Definidos pontos focais por parte de Logistica e PME. Inicio de mapeamento das atividades agendado para 08/10.\n17/09/2026: diagnóstico inicial e análise da volumetria concluídos. As rejeições SEFAZ representaram menos de 1% das vendas analisadas, não justificando naquele momento um desenvolvimento sistêmico específico. O projeto segue com o mapeamento dos fluxos, definição das responsabilidades e acompanhamento do card nº 1446811072.",
+  "statusProjeto": "02/12/2026: Incluído as ações do time de OGS na matriz, verificar com time de dúvidas possibilidade de ação direta de logistica com eles, sem necessidade de abrir chamado para OGS\n27/11/2026: Incluído as ações de logística na matriz de erros, marcado uma agenda com time de OGS dia 02/12 para seguir com as tratativas das ocorrências por OGS e adicionar a matriz.\n17/11/2026: Definido o início da construção da matriz de erros PME para padronizar as tratativas operacionais e reduzir o retrabalho causado por erros genéricos do SAP e retornos insuficientes do OGS.\n11/11/2026: Identificada a necessidade de atuar na origem dos dados cadastrais, pois correções apenas no SAP não eliminam as recorrências de erros de Inscrição Estadual e emissão de NF.\n06/11/2026: Reuniao de alinhamento das ações de cada erro da matriz. Dia 11/11 teremos reunião com time da base BVC  para verificar possíveis inconsistências de cadastro e atualização de bases.\n27/10/2026: Reunião com o time de Cadastro, enviado Matriz de erro para validação\n26/10/2026: Reunião com Ivete para entender o fluxo PME pela Logistica\n19/10/2026: Criado procedimento pela equipe de Processos\n08/10/2026: Revisado os fluxos existentes e identificado que falta os procedimentos das etapas e os reponsáveis\n01/10/2026: Definidos pontos focais por parte de Logistica e PME. Inicio de mapeamento das atividades agendado para 08/10.\n17/09/2026: diagnóstico inicial e análise da volumetria concluídos. As rejeições SEFAZ representaram menos de 1% das vendas analisadas, não justificando naquele momento um desenvolvimento sistêmico específico. O projeto segue com o mapeamento dos fluxos, definição das responsabilidades e acompanhamento do card nº 1446811072.",
   "financeiro": [
     {
       "id": "LOG-065",
@@ -3862,7 +3862,7 @@
   "fonte": {
     "arquivo": "LOG-065 - Imersão na Esteira PME.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-065%20-%20Imers%C3%A3o%20na%20Esteira%20PME.xlsx?web=1",
-    "extraidoEm": "2026-12-02T12:02:51-03:00",
-    "excelModificadoEm": "2026-12-02T11:09:27-03:00"
+    "extraidoEm": "2026-12-02T14:02:53-03:00",
+    "excelModificadoEm": "2026-12-02T13:42:09-03:00"
   }
 }
