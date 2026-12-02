@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 89
-Dados atualizados em: 2026-12-02T17:08:11-03:00
+Projetos JSON: 98
+Dados atualizados em: 2026-12-02T17:33:23-03:00
 
 Projetos:
 - LOG-001.json
@@ -77,6 +77,15 @@ Projetos:
 - LOG-089.json
 - LOG-090.json
 - LOG-091.json
+- LOG-092.json
+- LOG-093.json
+- LOG-094.json
+- LOG-095.json
+- LOG-096.json
+- LOG-097.json
+- LOG-098.json
+- LOG-099.json
+- LOG-100.json
 - LOG-101.json
 - LOG-102.json
 - LOG-103.json
@@ -93,14 +102,3 @@ Projetos:
 - LOG-114.json
 - LOG-115.json
 - LOG-116.json
-
-Arquivos com erro (não publicados):
-- LOG-092 - 8111 - Implantação do Ecobox na direta e na reversa.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-092 - 8111 - Implantação do Ecobox na direta e na reversa.xlsx'
-- LOG-093 - 8106 - Mudança de fornecedores para reversa (custo + receita).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-093 - 8106 - Mudança de fornecedores para reversa (custo + receita).xlsx'
-- LOG-094 - 7520 - Ajuste NETSMS - baixas indevidas.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-094 - 7520 - Ajuste NETSMS - baixas indevidas.xlsx'
-- LOG-095 - 8105 - Ship from store para rede móvel e e-commerce.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-095 - 8105 - Ship from store para rede móvel e e-commerce.xlsx'
-- LOG-096 - 6943 - Redução da quantidade de pedidos com simcards nos CDs.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-096 - 6943 - Redução da quantidade de pedidos com simcards nos CDs.xlsx'
-- LOG-097 - 8110 - Retirada inteligente (parceria com Mercado Livre, lockers).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-097 - 8110 - Retirada inteligente (parceria com Mercado Livre, lockers).xlsx'
-- LOG-098 - 8107 - Revisão da malha de transporte e trade-offs (CDs) - Reforma Tributária.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-098 - 8107 - Revisão da malha de transporte e trade-offs (CDs) - Reforma Tributária.xlsx'
-- LOG-099 - 8108 - Motor de decisão com IA para logística reversa e roteirização (regra dos 25 OSs por moto).xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-099 - 8108 - Motor de decisão com IA para logística reversa e roteirização (regra dos 25 OSs por moto).xlsx'
-- LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx'
