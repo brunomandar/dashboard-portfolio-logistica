@@ -338,7 +338,7 @@
       "numero": 4,
       "atividade": "MAPEAR FLUXO PME",
       "responsavel": "CD/Operações",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-08",
       "fim": "2026-12-01",
       "anotacao": ""
@@ -347,7 +347,7 @@
       "numero": "4.1",
       "atividade": "Revisar fluxo das Operação (CD, Transporte etc).",
       "responsavel": "CD/Operações",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-08",
       "fim": "2026-10-14",
       "anotacao": ""
@@ -356,7 +356,7 @@
       "numero": "4.2",
       "atividade": "Revisar de Fluxos tributários",
       "responsavel": "Tributário",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-11-06",
       "fim": "2026-11-19",
       "anotacao": ""
@@ -365,7 +365,7 @@
       "numero": "4.3",
       "atividade": "Revisao dos fluxos Cadastros",
       "responsavel": "Cadastro Cliente",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-27",
       "fim": "2026-11-06",
       "anotacao": ""
@@ -374,63 +374,9 @@
       "numero": "4.4",
       "atividade": "Priorizar as principais dores e oportunidades da jornada PME",
       "responsavel": "CD/Operações",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-10-08",
       "fim": "2026-10-14",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.5",
-      "atividade": "Estruturar fluxo de escalonamento para ocorrências",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-06",
-      "fim": "2026-11-19",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.6",
-      "atividade": "Padronizar a abertura e o tratamento de chamados",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-20",
-      "fim": "2026-11-26",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.7",
-      "atividade": "Revisar SLA e fluxo de devolução.",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-20",
-      "fim": "2026-11-26",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.8",
-      "atividade": "Avaliar alternativas regionais de distribuição. (triangulação)",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-20",
-      "fim": "2026-11-26",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.9",
-      "atividade": "Segmentar os fluxos de PME, GE e Consumo (TI e Cadastro)",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-20",
-      "fim": "2026-11-26",
-      "anotacao": ""
-    },
-    {
-      "numero": "4.10",
-      "atividade": "Verificar a atualização dos dados e integração entre SAP, CPC, TMS e Power BI",
-      "responsavel": "CD/Operações",
-      "status": 0,
-      "inicio": "2026-11-27",
-      "fim": "2026-12-01",
       "anotacao": ""
     },
     {
@@ -525,6 +471,60 @@
     },
     {
       "numero": "7.2",
+      "atividade": "Verificar a atualização dos dados e integração entre SAP, CPC, TMS e Power BI",
+      "responsavel": "CD",
+      "status": 0,
+      "inicio": "2027-01-04",
+      "fim": "2027-01-22",
+      "anotacao": ""
+    },
+    {
+      "numero": 23,
+      "atividade": "",
+      "responsavel": "",
+      "status": "",
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": 24,
+      "atividade": "",
+      "responsavel": "",
+      "status": "",
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": 25,
+      "atividade": "",
+      "responsavel": "",
+      "status": "",
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": 26,
+      "atividade": "",
+      "responsavel": "",
+      "status": "",
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": 27,
+      "atividade": "",
+      "responsavel": "",
+      "status": "",
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": 28,
       "atividade": "",
       "responsavel": "",
       "status": "",
@@ -3862,7 +3862,7 @@
   "fonte": {
     "arquivo": "LOG-065 - Imersão na Esteira PME.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-065%20-%20Imers%C3%A3o%20na%20Esteira%20PME.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:30:51-03:00",
-    "excelModificadoEm": "2026-11-27T16:39:46-03:00"
+    "extraidoEm": "2026-12-02T12:02:51-03:00",
+    "excelModificadoEm": "2026-12-02T11:09:27-03:00"
   }
 }
