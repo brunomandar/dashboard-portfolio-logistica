@@ -8,7 +8,7 @@
   "termino": "2026-11-30",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
-  "inicioCaptura": "2026-12-01",
+  "inicioCaptura": "2026-11-01",
   "iniciativa": "Op. Transporte",
   "pmo": "Bruno",
   "risco": "Médio",
@@ -31,9 +31,9 @@
     "Tabela de custos vigente validada, incl. 22 cidades de SPI, e saving consolidado revisado."
   ],
   "saving": {
-    "opex12M": 0.496,
+    "opex12M": 0.469,
     "capex12M": 0.0,
-    "total12M": 0.496,
+    "total12M": 0.469,
     "opex2026": 0.039,
     "capex2026": 0.0,
     "total2026": 0.039
@@ -489,7 +489,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -501,7 +501,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -777,7 +777,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -789,7 +789,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -921,7 +921,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -933,7 +933,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -1209,7 +1209,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -1221,7 +1221,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -1353,7 +1353,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -1365,7 +1365,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -1641,7 +1641,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0
+      "resultado": 0.00975
     },
     {
       "id": "LOG-068",
@@ -1653,7 +1653,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.039
+      "resultado": 0.02925
     },
     {
       "id": "LOG-068",
@@ -2956,7 +2956,7 @@
   "fonte": {
     "arquivo": "LOG-068 - Retornar Entrega de Simcard e ComboMulti para EPO.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-068%20-%20Retornar%20Entrega%20de%20Simcard%20e%20ComboMulti%20para%20EPO.xlsx?web=1",
-    "extraidoEm": "2026-12-03T14:12:25-03:00",
-    "excelModificadoEm": "2026-12-03T14:01:51-03:00"
+    "extraidoEm": "2026-12-03T15:26:00-03:00",
+    "excelModificadoEm": "2026-12-03T15:15:49-03:00"
   }
 }
