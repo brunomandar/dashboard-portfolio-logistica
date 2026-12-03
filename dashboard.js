@@ -1021,8 +1021,11 @@ window.DASHBOARD_SHOW_META = true;
     return clean(project.ganhoProjeto) || 'Não informado';
   }
   // Portfólio: célula de valor em R$ milhões, 3 casas (2,300 = R$ 2,3 milhões). data-num leva o número para o Exportar Excel.
-  function mmCell(label, value) {
-    if (!/^-?R\$/.test(label)) return `<td title="${esc(label)}">${esc(label)}</td>`;
+  function mmCell(label, value, project) {
+    // Qualitativo = valor zerado; sem informação = traço
+    const quali = project && clean(project.ganhoProjeto).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().startsWith('qualitativ');
+    if (!/^-?R\$/.test(label) && !quali) return `<td title="-">-</td>`;
+    if (quali && !/^-?R\$/.test(label)) value = 0;
     const num = Math.round(n(value) * 1000) / 1000;
     const text = num.toLocaleString('pt-BR', { minimumFractionDigits: 3, maximumFractionDigits: 3 });
     return `<td class="portfolio-num" data-num="${num}" title="${esc(text)}">${esc(text)}</td>`;
@@ -1045,15 +1048,18 @@ window.DASHBOARD_SHOW_META = true;
     body.innerHTML = rows.map(project => {
       const id = clean(project.id) || 'Sem ID';
       const name = clean(project.projeto) || 'Projeto sem nome';
-      const focal = clean(project.pontoFocal) || 'Não informado';
-      const management = clean(project.area) || 'Não informado';
+      const dash = value => clean(value) || '-'; // sem informação = traço
+      const focal = dash(project.pontoFocal);
+      const management = dash(project.area);
       const situation = situationOf(project);
-      const stage = clean(project.status) || 'Não informado';
-      const risk = clean(project.risco) || 'Não informado';
-      const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
-      const agenda = clean(project.tipoAgenda) || 'Não informado';
-      const year = clean(project.anoProjeto) || 'Não informado';
-      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(year)}">${esc(year)}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td>${mmCell(finance2026Label(project, 'Budget'), finance2026Value(project, 'Budget'))}${mmCell(finance2026Label(project, 'Fcst'), finance2026Value(project, 'Fcst'))}${mmCell(savingLabel(project), savingField(project, 'total12M'))}${mmCell(saving2026Label(project), saving2026Value(project))}<td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
+      const stage = dash(project.status);
+      const risk = dash(project.risco);
+      const initiative = dash(first(project, ['iniciativa','forum','fórum']));
+      const agenda = dash(project.tipoAgenda);
+      const year = dash(project.anoProjeto);
+      const capture = dash(project.ganhoProjeto);
+      const dateCell = iso => { const t = formatDate(iso); return t === 'Não informado' ? '-' : t; };
+      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(dateCell(project.inicio))}">${esc(dateCell(project.inicio))}</td><td class="portfolio-detail" title="${esc(dateCell(project.termino))}">${esc(dateCell(project.termino))}</td><td class="portfolio-detail" title="${esc(year)}">${esc(year)}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(capture)}">${esc(capture)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}">${risk === '-' ? '-' : `<span class="chip ${riskClass(risk)}">${esc(risk)}</span>`}</td>${mmCell(finance2026Label(project, 'Budget'), finance2026Value(project, 'Budget'), project)}${mmCell(finance2026Label(project, 'Fcst'), finance2026Value(project, 'Fcst'), project)}${mmCell(savingLabel(project), savingField(project, 'total12M'), project)}${mmCell(saving2026Label(project), saving2026Value(project), project)}<td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
     }).join('') || '<tr><td colspan="16" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
   }
 
