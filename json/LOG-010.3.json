@@ -16,6 +16,7 @@
   "situacao": "Atenção",
   "prioridade": "P0",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2026",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
     "Opex"
@@ -3778,7 +3779,7 @@
   "fonte": {
     "arquivo": "LOG-010.3 - BID Transportes - Móvel.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.3%20-%20BID%20Transportes%20-%20M%C3%B3vel.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:29:22-03:00",
-    "excelModificadoEm": "2026-11-30T17:11:00-03:00"
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
+    "excelModificadoEm": "2026-12-02T15:39:30-03:00"
   }
 }

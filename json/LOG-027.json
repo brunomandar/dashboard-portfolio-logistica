@@ -16,6 +16,7 @@
   "situacao": "Planejado",
   "prioridade": "P2",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
   "escopo": "O projeto visa automatizar o controle e o inventário de equipamentos para reduzir perdas, ampliar o controle operacional e evitar paralisações. A solução pressupõe validação técnica e uso contínuo de dados, com dependências de fornecedor (Motive) e desenvolvimento.",
@@ -2972,7 +2973,7 @@
   "fonte": {
     "arquivo": "LOG-027 - Inv. Automatizado e Inv. Equipamentos.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-027%20-%20Inv.%20Automatizado%20e%20Inv.%20Equipamentos.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:29:49-03:00",
-    "excelModificadoEm": "2026-11-23T11:44:13-03:00"
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
+    "excelModificadoEm": "2026-12-02T16:22:25-03:00"
   }
 }
