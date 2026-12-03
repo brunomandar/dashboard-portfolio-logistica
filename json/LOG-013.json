@@ -131,7 +131,7 @@
       "numero": "11.",
       "atividade": "Dahsboard IN para automatizar a Blacklist mensal",
       "responsavel": "Serviços Técnicos",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-10-01",
       "fim": "2027-03-30",
       "anotacao": ""
@@ -3189,7 +3189,7 @@
   "fonte": {
     "arquivo": "LOG-013 - Ciclo de Vida.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-013%20-%20Ciclo%20de%20Vida.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:18:19-03:00"
+    "extraidoEm": "2026-12-03T16:42:47-03:00",
+    "excelModificadoEm": "2026-12-03T16:30:43-03:00"
   }
 }
