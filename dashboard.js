@@ -1020,6 +1020,19 @@ window.DASHBOARD_SHOW_META = true;
     if (records.length || clean(project.ganhoProjeto).toLocaleLowerCase('pt-BR') === 'quantitativo') return moneyMM(total);
     return clean(project.ganhoProjeto) || 'Não informado';
   }
+  // Portfólio: célula de valor em R$ milhões, 3 casas (2,300 = R$ 2,3 milhões). data-num leva o número para o Exportar Excel.
+  function mmCell(label, value) {
+    if (!/^-?R\$/.test(label)) return `<td title="${esc(label)}">${esc(label)}</td>`;
+    const num = Math.round(n(value) * 1000) / 1000;
+    const text = num.toLocaleString('pt-BR', { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+    return `<td class="portfolio-num" data-num="${num}" title="${esc(text)}">${esc(text)}</td>`;
+  }
+  const finance2026Value = (project, icg) => arrayOf(project.financeiro).filter(record => clean(record?.icg) === icg && Number(record?.ano) === 2026 && clean(record?.tipoDespesa) === 'Total').reduce((sum, record) => sum + n(record.resultado), 0);
+  function saving2026Value(project) {
+    const records = arrayOf(project.financeiro).filter(record => clean(record?.icg) === 'Real' && Number(record?.ano) === 2026);
+    const split = records.filter(record => /^(opex|capex)$/i.test(clean(record?.tipoDespesa)));
+    return split.length ? split.reduce((sum, record) => sum + n(record.resultado), 0) : records.filter(record => clean(record?.tipoDespesa) === 'Total').reduce((sum, record) => sum + n(record.resultado), 0);
+  }
   function renderTable() {
     const query = clean($('#tableSearch')?.value).toLocaleLowerCase('pt-BR');
     const selectedSituation = $('#portfolioStatusFilter')?.value || '';
@@ -1039,8 +1052,9 @@ window.DASHBOARD_SHOW_META = true;
       const risk = clean(project.risco) || 'Não informado';
       const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
       const agenda = clean(project.tipoAgenda) || 'Não informado';
-      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td><td title="${esc(finance2026Label(project, 'Budget'))}">${esc(finance2026Label(project, 'Budget'))}</td><td title="${esc(finance2026Label(project, 'Fcst'))}">${esc(finance2026Label(project, 'Fcst'))}</td><td title="${esc(savingLabel(project))}">${esc(savingLabel(project))}</td><td title="${esc(saving2026Label(project))}">${esc(saving2026Label(project))}</td><td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
-    }).join('') || '<tr><td colspan="15" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
+      const year = clean(project.anoProjeto) || 'Não informado';
+      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(year)}">${esc(year)}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td>${mmCell(finance2026Label(project, 'Budget'), finance2026Value(project, 'Budget'))}${mmCell(finance2026Label(project, 'Fcst'), finance2026Value(project, 'Fcst'))}${mmCell(savingLabel(project), savingField(project, 'total12M'))}${mmCell(saving2026Label(project), saving2026Value(project))}<td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
+    }).join('') || '<tr><td colspan="16" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
   }
 
   const SCHEDULE_STATUS = [

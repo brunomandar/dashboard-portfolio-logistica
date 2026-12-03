@@ -731,6 +731,25 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
 #portfolio col:nth-child(13){width:6%!important}
 #portfolio col:nth-child(14){width:6%!important}
 #portfolio col:nth-child(15){width:8%!important}
+
+/* Portfólio completo: coluna Ano e valores em R$MM */
+body #portfolio col:nth-child(1){width:16%!important}
+body #portfolio col:nth-child(2){width:6%!important}
+body #portfolio col:nth-child(3){width:6%!important}
+body #portfolio col:nth-child(4){width:4%!important}
+body #portfolio col:nth-child(5){width:6%!important}
+body #portfolio col:nth-child(6){width:6%!important}
+body #portfolio col:nth-child(7){width:6%!important}
+body #portfolio col:nth-child(8){width:6%!important}
+body #portfolio col:nth-child(9){width:6%!important}
+body #portfolio col:nth-child(10){width:4%!important}
+body #portfolio col:nth-child(11){width:5%!important}
+body #portfolio col:nth-child(12){width:5%!important}
+body #portfolio col:nth-child(13){width:5%!important}
+body #portfolio col:nth-child(14){width:5%!important}
+body #portfolio col:nth-child(15){width:6%!important}
+body #portfolio col:nth-child(16){width:8%!important}
+#portfolio td.portfolio-num{text-align:right;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -1143,15 +1162,15 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
                 const headers = [...table.querySelectorAll('thead th')].map(th => th.textContent.trim()).filter(Boolean);
                 const rows = [...table.querySelectorAll('tbody tr')]
                   .filter(row => row.style.display !== 'none' && !row.querySelector('.empty-state'))
-                  .map(row => [...row.children].slice(0, headers.length).map(cellText));
-                const sheetRows = [headers, ...rows].map((values, rowIndex) => `<row r="${rowIndex + 1}">${values.map((value, colIndex) => `<c r="${colName(colIndex)}${rowIndex + 1}" t="inlineStr"${rowIndex === 0 ? ' s="1"' : ''}><is><t xml:space="preserve">${xml(value)}</t></is></c>`).join('')}</row>`).join('');
+                  .map(row => [...row.children].slice(0, headers.length).map(cell => (cell.dataset.num !== undefined && cell.dataset.num !== '' ? { num: Number(cell.dataset.num) } : cellText(cell))));
+                const sheetRows = [headers, ...rows].map((values, rowIndex) => `<row r="${rowIndex + 1}">${values.map((value, colIndex) => (value && typeof value === 'object' && Number.isFinite(value.num)) ? `<c r="${colName(colIndex)}${rowIndex + 1}" s="2"><v>${value.num}</v></c>` : `<c r="${colName(colIndex)}${rowIndex + 1}" t="inlineStr"${rowIndex === 0 ? ' s="1"' : ''}><is><t xml:space="preserve">${xml(value)}</t></is></c>`).join('')}</row>`).join('');
                 const widths = headers.map((header, index) => `<col min="${index + 1}" max="${index + 1}" width="${index === 0 ? 60 : 18}" customWidth="1"/>`).join('');
                 const files = [
                   { name: '[Content_Types].xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
                   { name: '_rels/.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
                   { name: 'xl/workbook.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Portfolio" sheetId="1" r:id="rId1"/></sheets></workbook>' },
                   { name: 'xl/_rels/workbook.xml.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
-                  { name: 'xl/styles.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDA291C"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>' },
+                  { name: 'xl/styles.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="164" formatCode="0.000&quot;MM&quot;"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDA291C"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>' },
                   { name: 'xl/worksheets/sheet1.xml', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${widths}</cols><sheetData>${sheetRows}</sheetData><autoFilter ref="A1:${colName(Math.max(0, headers.length - 1))}${rows.length + 1}"/></worksheet>` }
                 ];
                 const now = new Date();
@@ -1166,7 +1185,7 @@ body #dgpView .dgp-scope:has(input:checked) input{accent-color:#fff}
             })();
           </script>
 
-            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término do projeto</th><th>Ponto focal</th><th>Gerência</th><th>Iniciativa</th><th>Tipo de Agenda</th><th>Status</th><th>Stage</th><th>Risco</th><th>Meta</th><th>Forecast</th><th>Saving</th><th>Saving 2026</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
+            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término do projeto</th><th>Ano</th><th>Ponto focal</th><th>Gerência</th><th>Iniciativa</th><th>Tipo de Agenda</th><th>Status</th><th>Stage</th><th>Risco</th><th>Meta (R$MM)</th><th>Forecast (R$MM)</th><th>Saving (R$MM)</th><th>Saving 2026 (R$MM)</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
           </article>
           <script>
           (() => {

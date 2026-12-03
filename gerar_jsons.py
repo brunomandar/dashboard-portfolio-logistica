@@ -284,6 +284,16 @@ def ler_status_projeto(ws):
     return "\n".join(linhas).strip()
 
 
+def ano_projeto(valor):
+    """Ano do projeto (One_Page G4): aceita 2026, 2026.0, "2026" ou uma data."""
+    if valor is None or valor == "":
+        return ""
+    if hasattr(valor, "year"):
+        return str(valor.year)
+    m = re.search(r"(19|20)\d{2}", str(valor))
+    return m.group(0) if m else str(valor).strip()
+
+
 def ler_one_page(ws):
     rot = mapa_rotulos(ws)
     dados = {
@@ -301,6 +311,7 @@ def ler_one_page(ws):
         "status": valor_ao_lado(ws, rot, "Status:"),
         "prioridade": valor_ao_lado(ws, rot, "Prioridade:"),
         "tipoAgenda": valor_ao_lado(ws, rot, "Tipo de Agenda:"),
+        "anoProjeto": ano_projeto(ws["G4"].value),
         "ganhoProjeto": valor_ao_lado(ws, rot, "Ganho Projeto:"),
         "escopo": valor_abaixo(ws, rot, "Escopo:"),
         "entregaveisLista": ler_entregaveis(ws, rot),
@@ -534,6 +545,7 @@ def processar(caminho):
         "situacao": situacao_de(one["status"], one["risco"]),
         "prioridade": one["prioridade"],
         "tipoAgenda": one["tipoAgenda"],
+        "anoProjeto": one["anoProjeto"],
         "ganhoProjeto": one["ganhoProjeto"],
         "tipos": tipos,
         "escopo": one["escopo"],
