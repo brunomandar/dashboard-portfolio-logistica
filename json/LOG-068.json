@@ -97,7 +97,7 @@
       "numero": "7",
       "atividade": "Implantação da Migração da Esteira",
       "responsavel": "Transportes",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-30",
       "fim": "2026-11-25",
       "anotacao": "10/11/2026"
@@ -106,9 +106,9 @@
       "numero": "8",
       "atividade": "Conclusão e Aceite Operacional do Projeto",
       "responsavel": "Transportes",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-11",
-      "fim": "2026-11-30",
+      "fim": "2026-12-07",
       "anotacao": ""
     }
   ],
@@ -288,7 +288,7 @@
       "numero": "7",
       "atividade": "Implantação da Migração da Esteira",
       "responsavel": "Transportes",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-30",
       "fim": "2026-11-25",
       "anotacao": ""
@@ -297,7 +297,7 @@
       "numero": "7.1",
       "atividade": "Migração da esteira",
       "responsavel": "Transportes",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-10-30",
       "fim": "2026-11-23",
       "anotacao": ""
@@ -306,7 +306,7 @@
       "numero": "7.2",
       "atividade": "Acompanhar estabilização após a implantação",
       "responsavel": "Transportes",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-11-06",
       "fim": "2026-11-25",
       "anotacao": ""
@@ -315,18 +315,18 @@
       "numero": "8",
       "atividade": "Conclusão e Aceite Operacional do Projeto",
       "responsavel": "Transportes",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-11",
-      "fim": "2026-11-30",
+      "fim": "2026-12-07",
       "anotacao": ""
     },
     {
       "numero": "8.1",
       "atividade": "Validar a implantação e iniciar captura financeira a partir de novembro",
       "responsavel": "Transportes",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-11",
-      "fim": "2026-11-30",
+      "fim": "2026-12-07",
       "anotacao": ""
     }
   ],
@@ -2956,7 +2956,7 @@
   "fonte": {
     "arquivo": "LOG-068 - Retornar Entrega de Simcard e ComboMulti para EPO.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-068%20-%20Retornar%20Entrega%20de%20Simcard%20e%20ComboMulti%20para%20EPO.xlsx?web=1",
-    "extraidoEm": "2026-12-03T15:26:00-03:00",
-    "excelModificadoEm": "2026-12-03T15:15:49-03:00"
+    "extraidoEm": "2026-12-03T16:26:16-03:00",
+    "excelModificadoEm": "2026-12-03T16:11:57-03:00"
   }
 }
