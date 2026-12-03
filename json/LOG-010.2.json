@@ -1148,6 +1148,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-02",
+      "acoes": "Compras : Compartilhar documentação e também vai convida-los para os dois BID, ecommerce e expressa",
+      "detalhe": "Reunião com a Lalamove\nA reunião de 02/12 com a Lalamove teve como objetivo apresentar os escopos dos BIDs de Expressa/SIM Cards e E-commerce, esclarecendo requisitos operacionais, sistêmicos e de gerenciamento de riscos. Foram discutidos os modelos de atendimento.\nA Lalamove destacou algumas limitações para atuar no modelo atual de entrega expressa de SIM Cards:\nA operação atual não prevê estoque de clientes, e os motoristas realizam apenas coletas e entregas. Portanto, manter os chips da Claro com os entregadores por períodos prolongados exigiria uma estrutura operacional específica.\n Porém o Igor   demonstrou muito mais aderência ao segundo modelo."
+    },
+    {
       "data": "2026-12-01",
       "acoes": "Logística: Compartilhar volumetria detalhada da operação Expressa e Ecommerce, incluindo entregas por moto e Correios",
       "detalhe": "Reunião com a Loggi\nA reunião de 01/12 com a Loggi teve como objetivo apresentar os escopos dos BIDs de Expressa/SIM Cards e E-commerce, esclarecendo requisitos operacionais, sistêmicos e de gerenciamento de riscos. Foram discutidos os modelos de atendimento em até 4 horas, D+1 e motofretista dedicado, além das oportunidades de ampliação de cobertura e redução da dependência dos Correios"
@@ -1208,7 +1213,7 @@
       "detalhe": "1-Reinião com gestão de riscos \n2- Primeira revisão do Sow e da RFP\n3 - Fechamento da lista de fornecedores"
     }
   ],
-  "statusProjeto": "01/12/2026: Alinhamento técnico-comercial com a Loggi para preparação das propostas.\n06/11/2026 -  Logistica/Mck/Compras :Pipeline de iniciativas logísticas - Compras Informou que foram mapeados 138 fornecedores, incluindo operadores de entregas rápidas, aplicativos e empresas especializadas.\nA RFI foi enviada aos 138 fornecedores, com prazo de retorno até a sexta-feira seguinte.\nO processo seguirá uma dinâmica semelhante à utilizada no BID de Engenharia:\n26/10/2026:  Concluído a revisão do SOW de transportes\n23/10/2026: Envio da RFI para o mercado\n21/10/2026: Chegamos a conclusão que o BID da Expressa deverá ser segmentado em 2 dois documentos em processos distintos, para não termos impactos nas despesas.\n12/10/2026: Elaboração do SOW preliminar para contratação\n10/09/2026: Envio do baseline da expressa para o time McKinsey",
+  "statusProjeto": "02/12/2026: Alinhamento técnico-comercial com a Lalamove para preparação das propostas.\n01/12/2026: Alinhamento técnico-comercial com a Loggi para preparação das propostas.\n06/11/2026 -  Logistica/Mck/Compras :Pipeline de iniciativas logísticas - Compras Informou que foram mapeados 138 fornecedores, incluindo operadores de entregas rápidas, aplicativos e empresas especializadas.\nA RFI foi enviada aos 138 fornecedores, com prazo de retorno até a sexta-feira seguinte.\nO processo seguirá uma dinâmica semelhante à utilizada no BID de Engenharia:\n26/10/2026:  Concluído a revisão do SOW de transportes\n23/10/2026: Envio da RFI para o mercado\n21/10/2026: Chegamos a conclusão que o BID da Expressa deverá ser segmentado em 2 dois documentos em processos distintos, para não termos impactos nas despesas.\n12/10/2026: Elaboração do SOW preliminar para contratação\n10/09/2026: Envio do baseline da expressa para o time McKinsey",
   "financeiro": [
     {
       "id": "LOG-010.2",
@@ -3807,7 +3812,7 @@
   "fonte": {
     "arquivo": "LOG-010.2 - BID Transportes - Expressa.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.2%20-%20BID%20Transportes%20-%20Expressa.xlsx?web=1",
-    "extraidoEm": "2026-12-02T18:03:49-03:00",
-    "excelModificadoEm": "2026-12-02T15:39:26-03:00"
+    "extraidoEm": "2026-12-03T10:51:33-03:00",
+    "excelModificadoEm": "2026-12-03T09:27:40-03:00"
   }
 }
