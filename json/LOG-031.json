@@ -86,7 +86,7 @@
       "numero": "6",
       "atividade": "Decisão e Contratação",
       "responsavel": "Compras / Reparo",
-      "status": 0,
+      "status": 1,
       "inicio": "2026-11-16",
       "fim": "2027-01-04",
       "anotacao": ""
@@ -3162,7 +3162,7 @@
   "fonte": {
     "arquivo": "LOG-031 - Ampliação da Ecobox.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-031%20-%20Amplia%C3%A7%C3%A3o%20da%20Ecobox.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:25:20-03:00"
+    "extraidoEm": "2026-12-03T17:26:45-03:00",
+    "excelModificadoEm": "2026-12-03T17:11:20-03:00"
   }
 }
