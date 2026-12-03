@@ -772,6 +772,13 @@ body #portfolio .toolbar .pf-multi .mf-opt span{flex:1;text-align:left}
 body #portfolio .toolbar .pf-multi .mf-trigger{font-weight:400!important;color:var(--ink,#1f1f1f)}
 body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
 #portfolio .toolbar,#portfolio .card,#portfolio article{overflow:visible}
+
+/* Portfólio: Estágio e valores centralizados sob o título */
+body #portfolio table th:nth-child(10),body #portfolio table td:nth-child(10),
+body #portfolio table th:nth-child(12),body #portfolio table td:nth-child(12),
+body #portfolio table th:nth-child(13),body #portfolio table td:nth-child(13),
+body #portfolio table th:nth-child(14),body #portfolio table td:nth-child(14),
+body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){text-align:center!important}
 </style>
 </head>
 <body>
@@ -813,7 +820,7 @@ body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
         <div class="global-filter"><label for="filterAno">Ano</label><select id="filterAno" onchange="applyGlobalFilters()" data-multi='["2026"]' data-multi-required="2026"><option disabled>Todos</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026" selected>2026</option><option value="2027">2027</option></select></div>
         <div class="global-filter"><label for="filterMes">Mês</label><select id="filterMes" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Jan</option><option>Fev</option><option>Mar</option><option>Abr</option><option>Mai</option><option>Jun</option><option>Jul</option><option>Ago</option><option>Set</option><option>Out</option><option>Nov</option><option>Dez</option></select></div>
         <div class="global-filter"><label for="filterGerencia">Gerência</label><select id="filterGerencia" onchange="applyGlobalFilters()"><option value="">Todas</option><option>CDs</option><option>Desconexão</option><option>Int. Logística</option><option>Estoques</option><option>Plan. Empresarial</option><option>Plan. Massivo</option><option>Reparo</option><option>Transportes</option></select></div>
-        <div class="global-filter"><label for="filterStatus">Status</label><select id="filterStatus" onchange="applyGlobalFilters()"><option value="">Todos</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></div>
+        <div class="global-filter"><label for="filterStatus">Estágio</label><select id="filterStatus" onchange="applyGlobalFilters()"><option value="">Todos</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></div>
         <div class="global-filter"><label for="filterPrioridade">Prioridade</label><select id="filterPrioridade" onchange="applyGlobalFilters()"><option value="">Todas</option><option>P0</option><option>P1</option><option>P2</option><option>Congelado</option><option>Cancelado</option><option>Concluído</option></select></div>
         <div class="global-filter"><label for="filterRisco">Risco</label><select id="filterRisco" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Alto</option><option>Médio</option><option>Baixo</option></select></div>
         <div class="global-filter"><label for="filterGanho">Ganho do Projeto</label><select id="filterGanho" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Qualitativo</option><option>Quantitativo</option></select></div>
@@ -938,7 +945,7 @@ body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
           <div class="section-head"><div><h2>Saúde do Portfólio</h2><p>Distribuição dos projetos por situação e estágio.</p></div></div>
           <div class="charts">
             <article class="card chart-card"><div class="chart-title">Projetos por status</div><div class="chart-sub">Composição do portfólio por estágio</div><div class="donut-wrap"><div class="donut"></div><div class="legend"><div><i style="background:var(--green)"></i>Em execução <b>21</b></div><div><i style="background:var(--blue)"></i>Planejado <b>12</b></div><div><i style="background:var(--yellow)"></i>Atenção <b>8</b></div><div><i style="background:var(--claro)"></i>Em risco <b>6</b></div></div></div></article>
-            <article class="card chart-card"><div class="chart-title">Distribuição por stage</div><div class="chart-sub">Evolução no ciclo de projetos</div><div class="bars"><div class="bar-group"><div class="vbar" style="--h:27%" data-v="4"></div><span>L0</span></div><div class="bar-group"><div class="vbar" style="--h:47%" data-v="7"></div><span>L1</span></div><div class="bar-group"><div class="vbar" style="--h:67%" data-v="10"></div><span>L2</span></div><div class="bar-group"><div class="vbar" style="--h:87%" data-v="13"></div><span>L3</span></div><div class="bar-group"><div class="vbar" style="--h:100%" data-v="15"></div><span>L4</span></div><div class="bar-group"><div class="vbar" style="--h:40%" data-v="6"></div><span>L5</span></div></div></article>
+            <article class="card chart-card"><div class="chart-title">Distribuição por estágio</div><div class="chart-sub">Evolução no ciclo de projetos</div><div class="bars"><div class="bar-group"><div class="vbar" style="--h:27%" data-v="4"></div><span>L0</span></div><div class="bar-group"><div class="vbar" style="--h:47%" data-v="7"></div><span>L1</span></div><div class="bar-group"><div class="vbar" style="--h:67%" data-v="10"></div><span>L2</span></div><div class="bar-group"><div class="vbar" style="--h:87%" data-v="13"></div><span>L3</span></div><div class="bar-group"><div class="vbar" style="--h:100%" data-v="15"></div><span>L4</span></div><div class="bar-group"><div class="vbar" style="--h:40%" data-v="6"></div><span>L5</span></div></div></article>
           </div>
         </section>
 
@@ -1149,7 +1156,7 @@ body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
           </style>
           <div class="section-head"><div><h2>Portfólio Completo</h2><p>Consulta rápida da carteira · 5 projetos visíveis; role para consultar todo o portfólio.</p></div><button class="link-btn" type="button" onclick="document.querySelector('#portfolio .table-wrap')?.scrollBy({top:220,behavior:'smooth'})">Ver próximos projetos ↓</button></div>
           <article class="card portfolio">
-            <div class="toolbar"><input id="tableSearch" placeholder="Buscar por projeto ou ID..." oninput="filterPortfolioTable()"><select id="pfStage" onchange="filterPortfolioTable()" title="Stage"><option value="">Todos os stages</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select><select id="pfGerencia" onchange="filterPortfolioTable()" title="Gerência"><option value="">Todas as gerências</option></select><select id="pfIniciativa" onchange="filterPortfolioTable()" title="Iniciativa"><option value="">Todas as iniciativas</option></select><select id="pfAgenda" onchange="filterPortfolioTable()" title="Tipo de Agenda"><option value="">Todos os tipos de agenda</option><option>Estratégica</option><option>Geral</option></select><select id="pfCaptura" onchange="filterPortfolioTable()" title="Tipo de Captura"><option value="">Todos os tipos de captura</option><option>Quantitativo</option><option>Qualitativo</option></select><button type="button" class="export-excel" onclick="exportPortfolioExcel()" title="Exportar a lista filtrada para Excel">⤓ Exportar Excel</button></div>
+            <div class="toolbar"><input id="tableSearch" placeholder="Buscar por projeto ou ID..." oninput="filterPortfolioTable()"><select id="pfStage" onchange="filterPortfolioTable()" title="Estágio"><option value="">Todos os estágios</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select><select id="pfGerencia" onchange="filterPortfolioTable()" title="Gerência"><option value="">Todas as gerências</option></select><select id="pfIniciativa" onchange="filterPortfolioTable()" title="Iniciativa"><option value="">Todas as iniciativas</option></select><select id="pfAgenda" onchange="filterPortfolioTable()" title="Tipo de Agenda"><option value="">Todos os tipos de agenda</option><option>Estratégica</option><option>Geral</option></select><select id="pfCaptura" onchange="filterPortfolioTable()" title="Tipo de Captura"><option value="">Todos os tipos de captura</option><option>Quantitativo</option><option>Qualitativo</option></select><button type="button" class="export-excel" onclick="exportPortfolioExcel()" title="Exportar a lista filtrada para Excel">⤓ Exportar Excel</button></div>
           <script>
             (() => {
               const crcTable = (() => { const table = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; table[n] = c >>> 0; } return table; })();
@@ -1255,7 +1262,7 @@ body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
             })();
           </script>
 
-            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término do projeto</th><th>Ano</th><th>Ponto focal</th><th>Gerência</th><th>Iniciativa</th><th>Tipo de Agenda</th><th>Tipo de Captura</th><th>Stage</th><th>Risco</th><th>Meta (R$MM)</th><th>Forecast (R$MM)</th><th>Saving (R$MM)</th><th>Saving 2026 (R$MM)</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
+            <div class="table-wrap"><table><colgroup><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col><col></colgroup><thead><tr><th>Projeto</th><th>Início</th><th>Término</th><th>Ano</th><th>Ponto focal</th><th>Gerência</th><th>Iniciativa</th><th>Tipo de Agenda</th><th>Tipo de Captura</th><th>Estágio</th><th>Risco</th><th>Meta (R$MM)</th><th>Forecast (R$MM)</th><th>Saving (R$MM)</th><th>Saving 2026 (R$MM)</th><th></th></tr></thead><tbody id="portfolioRows"><tr><td colspan="10" class="empty-state">Carregando portfólio…</td></tr></tbody></table></div>
           </article>
           <script>
           (() => {
@@ -1564,7 +1571,7 @@ body #portfolio .toolbar .pf-multi .mf-opt input{accent-color:#df3232}
     year:    { label: 'Ano',     all: 'Todos os anos',     many: n => `${n} anos selecionados`,     tags: false },
     month:   { label: 'Mês',     all: 'Todos os meses',    many: n => `${n} meses selecionados`,    tags: true  },
     area:    { label: 'Área',    all: 'Todas as áreas',    many: n => `${n} áreas selecionadas`,    tags: false },
-    phase:   { label: 'Fase',    all: 'Todas as fases',    many: n => `${n} fases selecionadas`,    tags: false },
+    phase:   { label: 'Estágio',    all: 'Todos os estágios',    many: n => `${n} estágios selecionados`,    tags: false },
     project: { label: 'Projeto', all: 'Todos os projetos', many: n => `${n} projetos selecionados`, tags: false, countOnly: true }
   };
 
@@ -2022,7 +2029,7 @@ body.dgp-open #projectView{display:none!important}
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
   const csvEsc = v => '"' + String(v ?? '').replaceAll('"', '""') + '"';
-  const BASE_HEADS = ['ID', 'Iniciativa', 'Área', 'Projetos', 'Status', 'Item', 'Tipo Despesa', 'Ano', 'Mês', 'Resultado', 'Fase'];
+  const BASE_HEADS = ['ID', 'Iniciativa', 'Área', 'Projetos', 'Status', 'Item', 'Tipo Despesa', 'Ano', 'Mês', 'Resultado', 'Estágio'];
   const baseRow = r => [r.id, r.iniciativa, r.area, r.projeto, r.status, r.item, r.tipo, r.ano, r.mes, fmt(r.resultado), r.fase];
   function exportBaseCsv() { download([BASE_HEADS, ...filtered().map(baseRow)].map(r => r.map(csvEsc).join(';')).join('\n'), 'Base_Projetos_DGP_Filtrada.csv', 'text/csv;charset=utf-8'); }
   function exportBaseExcel() {
@@ -2031,7 +2038,7 @@ body.dgp-open #projectView{display:none!important}
     download(html, 'Base_Projetos_DGP_Filtrada.xls', 'application/vnd.ms-excel;charset=utf-8');
   }
   function exportDetailCsv() {
-    const head = ['ID', 'Área', 'Projeto', 'Fase', 'Tipo Despesa', 'Meta', 'FCST', 'Realizado', 'Desvio vs Meta', '% Atingimento'];
+    const head = ['ID', 'Área', 'Projeto', 'Estágio', 'Tipo Despesa', 'Meta', 'FCST', 'Realizado', 'Desvio vs Meta', '% Atingimento'];
     download([head, ...currentDetails.map(x => [x.id, x.area, x.projeto, x.fase, x.tipo, fmt(x.budget), fmt(x.fcst), fmt(x.real), fmt(x.delta), pct(x.ating)])].map(r => r.map(csvEsc).join(';')).join('\n'), 'detalhamento_projetos.csv', 'text/csv;charset=utf-8');
   }
 
@@ -2085,8 +2092,8 @@ body.dgp-open #projectView{display:none!important}
       <div class="x-section">Rankings de projetos</div>
       <section class="x-row3"><div class="x-card rank-card"><div class="rank-title pos">▲ Top 5 acima da meta</div><div id="dgpRankAbove"></div></div><div class="x-card rank-card"><div class="rank-title neg">▼ Top 5 abaixo da meta</div><div id="dgpRankBelow"></div></div><div class="x-card rank-card rank-fin"><div class="rank-title">★ Top 5 por resultado financeiro</div><div id="dgpRankResult"></div></div></section>
       <div class="x-section">Detalhamento analítico</div>
-      <section class="x-card rank-card"><div class="detail-tools"><input id="dgpSearch" type="search" placeholder="Pesquisar projeto, área, fase ou ID..." autocomplete="off"><button type="button" class="dgp-btn red" id="dgpExportDetail">Exportar CSV</button></div>
-        <div class="tbl-wrap" style="max-height:680px"><table id="dgpDetailTable"><thead><tr><th class="sort" data-key="id">ID</th><th class="sort" data-key="area">Área</th><th class="sort" data-key="projeto">Projeto</th><th class="sort" data-key="fase">Fase</th><th class="sort" data-key="tipo">Tipo Despesa</th><th class="sort" data-key="budget">Meta (${rl})</th><th class="sort" data-key="fcst">FCST (${rl})</th><th class="sort" data-key="real">Realizado</th><th class="sort" data-key="delta">Desvio vs Meta</th><th class="sort" data-key="ating">% Atingimento</th><th aria-label="FCA">📋</th></tr></thead><tbody id="dgpDetailBody"></tbody><tfoot id="dgpDetailFoot"></tfoot></table></div>
+      <section class="x-card rank-card"><div class="detail-tools"><input id="dgpSearch" type="search" placeholder="Pesquisar projeto, área, estágio ou ID..." autocomplete="off"><button type="button" class="dgp-btn red" id="dgpExportDetail">Exportar CSV</button></div>
+        <div class="tbl-wrap" style="max-height:680px"><table id="dgpDetailTable"><thead><tr><th class="sort" data-key="id">ID</th><th class="sort" data-key="area">Área</th><th class="sort" data-key="projeto">Projeto</th><th class="sort" data-key="fase">Estágio</th><th class="sort" data-key="tipo">Tipo Despesa</th><th class="sort" data-key="budget">Meta (${rl})</th><th class="sort" data-key="fcst">FCST (${rl})</th><th class="sort" data-key="real">Realizado</th><th class="sort" data-key="delta">Desvio vs Meta</th><th class="sort" data-key="ating">% Atingimento</th><th aria-label="FCA">📋</th></tr></thead><tbody id="dgpDetailBody"></tbody><tfoot id="dgpDetailFoot"></tfoot></table></div>
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-top:12px;gap:8px"><div id="dgpPageInfo" style="color:#777;font-size:12px"></div><div class="pager" id="dgpPager"></div></div>
       </section>
       <div class="footer-note">Fonte: JSONs do portfólio (aba Base_Financ. de cada projeto). Indicadores calculados dinamicamente conforme os filtros selecionados.</div>
@@ -2729,7 +2736,7 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
         <div class="nd-field"><label for="ndIni">Iniciativa</label><select id="ndIni">${options(INICIATIVAS)}</select></div>
         <div class="nd-field"><label for="ndFocal">Focal Acompanhamento (opcional)</label><select id="ndFocal">${options(FOCAIS)}</select></div>
         <div class="nd-row2"><div class="nd-field"><label for="ndInicio">Data início (opcional)</label><input id="ndInicio" type="date"></div><div class="nd-field"><label for="ndTermino">Data término (opcional)</label><input id="ndTermino" type="date"></div></div>
-        <div class="nd-row2"><div class="nd-field"><label for="ndStatus">Status</label><select id="ndStatus" disabled title="Nova demanda sempre nasce em L0"><option value="L0" selected>L0</option></select></div><div class="nd-field"><label for="ndPrio">Prioridade</label><select id="ndPrio">${options(PRIORIDADES)}</select></div></div>
+        <div class="nd-row2"><div class="nd-field"><label for="ndStatus">Estágio</label><select id="ndStatus" disabled title="Nova demanda sempre nasce em L0"><option value="L0" selected>L0</option></select></div><div class="nd-field"><label for="ndPrio">Prioridade</label><select id="ndPrio">${options(PRIORIDADES)}</select></div></div>
         <div class="nd-row2"><div class="nd-field"><label for="ndRisco">Risco</label><select id="ndRisco" disabled title="Nova demanda sempre nasce com risco Baixo"><option value="Baixo" selected>Baixo</option></select></div><div class="nd-field"><label for="ndGanho">Ganho do projeto</label><select id="ndGanho">${options(GANHOS)}</select></div></div>
         <div class="nd-capt" id="ndCapt">Início Capt.: preenchido automaticamente após escolher o ganho e a data de término.</div>
         <div class="nd-file" id="ndFile"></div>
