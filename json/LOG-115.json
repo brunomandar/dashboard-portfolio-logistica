@@ -16,6 +16,7 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
   "escopo": "",
@@ -3775,7 +3776,7 @@
   "fonte": {
     "arquivo": "LOG-115 - 8319 - Estoque no fornecedor - não ter estoque na Claro para itens recorrentes de alto volume.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-115%20-%208319%20-%20Estoque%20no%20fornecedor%20-%20n%C3%A3o%20ter%20estoque%20na%20Claro%20para%20itens%20recorrentes%20de%20alto%20volume.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:33:00-03:00",
-    "excelModificadoEm": "2026-11-30T15:08:01-03:00"
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
+    "excelModificadoEm": "2026-12-02T17:18:23-03:00"
   }
 }

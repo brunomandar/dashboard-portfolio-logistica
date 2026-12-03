@@ -16,6 +16,7 @@
   "situacao": "Atenção",
   "prioridade": "P1",
   "tipoAgenda": "Geral",
+  "anoProjeto": "2026",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
     "Opex"
@@ -3853,7 +3854,7 @@
   "fonte": {
     "arquivo": "LOG-063 - S&OP Móvel (Consolidação de OV).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-063%20-%20S%26OP%20M%C3%B3vel%20%28Consolida%C3%A7%C3%A3o%20de%20OV%29.xlsx?web=1",
-    "extraidoEm": "2026-12-02T17:08:11-03:00",
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
     "excelModificadoEm": "2026-12-02T16:48:03-03:00"
   }
 }

@@ -16,6 +16,7 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
     "Capex"
@@ -3777,7 +3778,7 @@
   "fonte": {
     "arquivo": "LOG-090 - 8109 - Aumento do % de retorno de equipamentos (cobrança de clientes).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-090%20-%208109%20-%20Aumento%20do%20%25%20de%20retorno%20de%20equipamentos%20%28cobran%C3%A7a%20de%20clientes%29.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:31:50-03:00",
-    "excelModificadoEm": "2026-11-30T15:08:04-03:00"
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
+    "excelModificadoEm": "2026-12-02T17:00:58-03:00"
   }
 }

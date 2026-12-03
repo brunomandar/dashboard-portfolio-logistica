@@ -16,6 +16,7 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
   "escopo": "",
@@ -3775,7 +3776,7 @@
   "fonte": {
     "arquivo": "LOG-095 - 8105 - Ship from store para rede móvel e e-commerce.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-095%20-%208105%20-%20Ship%20from%20store%20para%20rede%20m%C3%B3vel%20e%20e-commerce.xlsx?web=1",
-    "extraidoEm": "2026-12-02T17:23:52-03:00",
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
     "excelModificadoEm": "2026-12-02T17:09:30-03:00"
   }
 }

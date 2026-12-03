@@ -16,6 +16,7 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
   "escopo": "",
@@ -3775,7 +3776,7 @@
   "fonte": {
     "arquivo": "LOG-103 - 8116 - Evoluir processo de S&OP Chip GEs.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-103%20-%208116%20-%20Evoluir%20processo%20de%20S%26OP%20Chip%20GEs.xlsx?web=1",
-    "extraidoEm": "2026-12-02T11:32:26-03:00",
-    "excelModificadoEm": "2026-11-30T15:08:08-03:00"
+    "extraidoEm": "2026-12-03T11:12:02-03:00",
+    "excelModificadoEm": "2026-12-02T17:13:31-03:00"
   }
 }
