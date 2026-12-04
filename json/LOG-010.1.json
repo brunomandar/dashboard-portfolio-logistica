@@ -1187,6 +1187,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-03",
+      "acoes": "Logistica Iniciativas TMS - Priorizar atendimento do chamado 47305 aberto para parametrização do novo fluxo de cotação mais tabela expressa/CV.",
+      "detalhe": "Logistica: A catalde orçou o chamado em 79 horas. \nAgora precisa definir a priorização de atendiento, e rever o prazo inicial  de entrega do dia 09/12"
+    },
+    {
       "data": "2026-12-02",
       "acoes": "Compras: E-mail  conclusão BID",
       "detalhe": "Compras:A equipe concluiu as negociações do Bid Nacional – Malha Engenharia e aguarda uma nova análise da Gestão de Terceiros sobre a empresa Cabral.\nParalelamente, iniciará a comunicação com os demais vencedores para obtenção do “de acordo”, permitindo antecipar a migração das tabelas no TMS e a captura dos ganhos enquanto avança com a formalização jurídica.\nA antecipação será aplicada apenas às transportadoras incumbentes. Para a Integra, nova entrante, a atualização da tabela ocorrerá somente após a assinatura do contrato.\nLogistica: Deverá informar à equipe de Compras a estimativa de prazo necessária para realizar as parametrizações e efetivar a atualização das tabelas no TMS"
@@ -3966,7 +3971,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-03T09:16:33-03:00"
+    "extraidoEm": "2026-12-04T10:04:30-03:00",
+    "excelModificadoEm": "2026-12-04T08:03:26-03:00"
   }
 }
