@@ -220,14 +220,17 @@ window.DASHBOARD_SHOW_META = true;
   }
 
   function syncPortfolioStatusOptions() {
-    const select = $('#portfolioStatusFilter');
-    if (!select) return;
-    const selected = select.value;
-    const situations = [...new Set(filteredProjects().map(situationOf))]
-      .filter(Boolean)
-      .sort((a, b) => a.localeCompare(b, 'pt-BR'));
-    select.innerHTML = '<option value="">Todos os status</option>' + situations.map(value => `<option value="${esc(value)}">${esc(value)}</option>`).join('');
-    if (situations.includes(selected)) select.value = selected;
+    // Filtros da tabela do Portfólio: Gerência e Iniciativa vêm dos projetos do recorte; Stage, Agenda e Captura são fixos
+    const fill = (selector, label, values) => {
+      const select = $(selector);
+      if (!select) return;
+      const selected = select.value;
+      select.innerHTML = `<option value="">${label}</option>` + values.map(value => `<option value="${esc(value)}">${esc(value)}</option>`).join('');
+      if (values.includes(selected)) select.value = selected;
+    };
+    const uniqueOf = getter => [...new Set(filteredProjects().map(getter).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    fill('#pfGerencia', 'Todas as gerências', uniqueOf(project => clean(project.area)));
+    fill('#pfIniciativa', 'Todas as iniciativas', uniqueOf(project => clean(first(project, ['iniciativa','forum','fórum']))));
   }
 
   function syncAdditionalFilterOptions() {
@@ -300,6 +303,45 @@ window.DASHBOARD_SHOW_META = true;
     };
   }
 
+  // Filtros da tabela do Portfólio com checkbox (Stage, Gerência, Iniciativa)
+  const PF_MULTI_IDS = ['pfStage', 'pfGerencia', 'pfIniciativa'];
+  const pfValues = id => { const select = document.getElementById(id); const options = select ? [...select.options].map(o => o.value).filter(Boolean) : []; const chosen = multiValues(id).filter(v => options.includes(v)); return chosen.length === options.length ? [] : chosen; };
+  function setupPortfolioMultiFilters() {
+    PF_MULTI_IDS.forEach(id => {
+      const select = document.getElementById(id);
+      if (!select || select.dataset.multiReady) return;
+      select.dataset.multiReady = '1';
+      select.dataset.multi = '[]';
+      select.style.display = 'none';
+      const box = document.createElement('div');
+      box.className = 'mf-box pf-multi';
+      box.title = select.title || '';
+      box.innerHTML = `<button type="button" class="mf-trigger"></button><div class="mf-menu"><div class="mf-acts"><button type="button" class="mf-act" data-act="all">Selecionar todos</button><button type="button" class="mf-act" data-act="none">Limpar</button></div><div class="mf-opts"></div></div>`;
+      select.insertAdjacentElement('afterend', box);
+      const trigger = box.querySelector('.mf-trigger');
+      const opts = box.querySelector('.mf-opts');
+      const values = () => [...select.options].map(o => o.value).filter(Boolean);
+      const emptyLabel = () => select.options[0]?.textContent || 'Todos';
+      const updateLabel = () => {
+        const chosen = multiValues(id).filter(v => values().includes(v));
+        trigger.textContent = !chosen.length || chosen.length === values().length ? emptyLabel() : chosen.length === 1 ? chosen[0] : `${chosen.length} selecionados`;
+        trigger.title = chosen.length ? chosen.join(', ') : emptyLabel();
+      };
+      const save = list => { select.dataset.multi = JSON.stringify(list); updateLabel(); renderTable(); };
+      const build = () => {
+        const chosen = multiValues(id);
+        opts.innerHTML = values().map(v => `<label class="mf-opt"><input type="checkbox" value="${esc(v)}" ${chosen.includes(v) ? 'checked' : ''}><span>${esc(v)}</span></label>`).join('') || '<div class="mf-empty">Sem opções</div>';
+        opts.querySelectorAll('input').forEach(input => input.addEventListener('change', () => save([...opts.querySelectorAll('input:checked')].map(i => i.value))));
+      };
+      trigger.addEventListener('click', event => { event.stopPropagation(); const open = box.classList.contains('open'); document.querySelectorAll('.mf-box.open').forEach(i => i.classList.remove('open')); if (!open) { build(); box.classList.add('open'); } });
+      box.querySelector('.mf-menu').addEventListener('click', event => event.stopPropagation());
+      box.querySelector('[data-act="all"]').addEventListener('click', () => { save(values()); build(); });
+      box.querySelector('[data-act="none"]').addEventListener('click', () => { save([]); build(); });
+      new MutationObserver(updateLabel).observe(select, { childList: true });
+      updateLabel();
+    });
+    document.addEventListener('click', () => document.querySelectorAll('.pf-multi.open').forEach(i => i.classList.remove('open')));
+  }
   function setupMultiFilters() {
     MULTI_FILTER_IDS.forEach(id => {
       const select = document.getElementById(id);
@@ -1020,11 +1062,32 @@ window.DASHBOARD_SHOW_META = true;
     if (records.length || clean(project.ganhoProjeto).toLocaleLowerCase('pt-BR') === 'quantitativo') return moneyMM(total);
     return clean(project.ganhoProjeto) || 'Não informado';
   }
+  // Portfólio: célula de valor em R$ milhões, 3 casas (2,300 = R$ 2,3 milhões). data-num leva o número para o Exportar Excel.
+  function mmCell(label, value, project) {
+    // Qualitativo = valor zerado; sem informação = traço
+    const quali = project && clean(project.ganhoProjeto).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().startsWith('qualitativ');
+    if (!/^-?R\$/.test(label) && !quali) return `<td title="-">-</td>`;
+    if (quali && !/^-?R\$/.test(label)) value = 0;
+    const num = Math.round(n(value) * 100) / 100;
+    const text = `${num < 0 ? '-' : ''}R$ ${Math.abs(num).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    return `<td class="portfolio-num" data-num="${num}" title="${esc(text)}">${esc(text)}</td>`;
+  }
+  const finance2026Value = (project, icg) => arrayOf(project.financeiro).filter(record => clean(record?.icg) === icg && Number(record?.ano) === 2026 && clean(record?.tipoDespesa) === 'Total').reduce((sum, record) => sum + n(record.resultado), 0);
+  function saving2026Value(project) {
+    const records = arrayOf(project.financeiro).filter(record => clean(record?.icg) === 'Real' && Number(record?.ano) === 2026);
+    const split = records.filter(record => /^(opex|capex)$/i.test(clean(record?.tipoDespesa)));
+    return split.length ? split.reduce((sum, record) => sum + n(record.resultado), 0) : records.filter(record => clean(record?.tipoDespesa) === 'Total').reduce((sum, record) => sum + n(record.resultado), 0);
+  }
   function renderTable() {
     const query = clean($('#tableSearch')?.value).toLocaleLowerCase('pt-BR');
-    const selectedSituation = $('#portfolioStatusFilter')?.value || '';
+    const plain = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const pf = { stage: pfValues('pfStage'), gerencia: pfValues('pfGerencia'), iniciativa: pfValues('pfIniciativa'), agenda: $('#pfAgenda')?.value || '', captura: $('#pfCaptura')?.value || '' };
     const rows = filteredProjects()
-      .filter(project => !selectedSituation || situationOf(project) === selectedSituation)
+      .filter(project => !pf.stage.length || pf.stage.includes(clean(project.status).toUpperCase()))
+      .filter(project => !pf.gerencia.length || pf.gerencia.includes(clean(project.area)))
+      .filter(project => !pf.iniciativa.length || pf.iniciativa.includes(clean(first(project, ['iniciativa','forum','fórum']))))
+      .filter(project => !pf.agenda || plain(project.tipoAgenda) === plain(pf.agenda))
+      .filter(project => !pf.captura || plain(project.ganhoProjeto).startsWith(plain(pf.captura).slice(0, 9)))
       .filter(project => !query || `${project.id} ${project.projeto} ${project.pontoFocal} ${project.area} ${situationOf(project)} ${project.status}`.toLocaleLowerCase('pt-BR').includes(query))
       .sort(byPriority);
     const body = $('#portfolioRows');
@@ -1032,15 +1095,19 @@ window.DASHBOARD_SHOW_META = true;
     body.innerHTML = rows.map(project => {
       const id = clean(project.id) || 'Sem ID';
       const name = clean(project.projeto) || 'Projeto sem nome';
-      const focal = clean(project.pontoFocal) || 'Não informado';
-      const management = clean(project.area) || 'Não informado';
+      const dash = value => clean(value) || '-'; // sem informação = traço
+      const focal = dash(project.pontoFocal);
+      const management = dash(project.area);
       const situation = situationOf(project);
-      const stage = clean(project.status) || 'Não informado';
-      const risk = clean(project.risco) || 'Não informado';
-      const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
-      const agenda = clean(project.tipoAgenda) || 'Não informado';
-      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(formatDate(project.inicio))}">${esc(formatDate(project.inicio))}</td><td class="portfolio-detail" title="${esc(formatDate(project.termino))}">${esc(formatDate(project.termino))}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(situation)}">${esc(situation)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}"><span class="chip ${riskClass(risk)}">${esc(risk)}</span></td><td title="${esc(finance2026Label(project, 'Budget'))}">${esc(finance2026Label(project, 'Budget'))}</td><td title="${esc(finance2026Label(project, 'Fcst'))}">${esc(finance2026Label(project, 'Fcst'))}</td><td title="${esc(savingLabel(project))}">${esc(savingLabel(project))}</td><td title="${esc(saving2026Label(project))}">${esc(saving2026Label(project))}</td><td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
-    }).join('') || '<tr><td colspan="15" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
+      const stage = dash(project.status);
+      const risk = dash(project.risco);
+      const initiative = dash(first(project, ['iniciativa','forum','fórum']));
+      const agenda = dash(project.tipoAgenda);
+      const year = dash(project.anoProjeto);
+      const capture = dash(project.ganhoProjeto);
+      const dateCell = iso => { const t = formatDate(iso); return t === 'Não informado' ? '-' : t.replace(/^(\d{2}\/\d{2}\/)\d{2}(\d{2})$/, '$1$2'); };
+      return `<tr data-status="${esc(situation)}"><td title="${esc(`${id} · ${name}`)}"><span class="portfolio-project"><b>${esc(id)}</b> · ${esc(name)}</span></td><td class="portfolio-detail" title="${esc(dateCell(project.inicio))}">${esc(dateCell(project.inicio))}</td><td class="portfolio-detail" title="${esc(dateCell(project.termino))}">${esc(dateCell(project.termino))}</td><td class="portfolio-detail" title="${esc(year)}">${esc(year)}</td><td class="portfolio-detail" title="${esc(focal)}">${esc(focal)}</td><td class="portfolio-detail" title="${esc(management)}">${esc(management)}</td><td class="portfolio-detail" title="${esc(initiative)}">${esc(initiative)}</td><td class="portfolio-detail" title="${esc(agenda)}">${esc(agenda)}</td><td title="${esc(capture)}">${esc(capture)}</td><td title="${esc(stage)}">${esc(stage)}</td><td title="${esc(risk)}">${risk === '-' ? '-' : `<span class="chip ${riskClass(risk)}">${esc(risk)}</span>`}</td>${mmCell(finance2026Label(project, 'Budget'), finance2026Value(project, 'Budget'), project)}${mmCell(finance2026Label(project, 'Fcst'), finance2026Value(project, 'Fcst'), project)}${mmCell(savingLabel(project), savingField(project, 'total12M'), project)}${mmCell(saving2026Label(project), saving2026Value(project), project)}<td><button class="open-project" type="button" data-project-id="${esc(id)}" onclick="if(typeof openProject==='function')openProject(this.dataset.projectId)">Abrir visão</button></td></tr>`;
+    }).join('') || '<tr><td colspan="16" class="empty-state">Nenhum projeto corresponde aos filtros.</td></tr>';
   }
 
   const SCHEDULE_STATUS = [
@@ -1340,7 +1407,7 @@ window.DASHBOARD_SHOW_META = true;
     const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Iniciativa não informada';
     view.innerHTML = `
       <div class="project-topbar"><button class="back" type="button" onclick="closeProject()">← Voltar ao portfólio</button><select class="project-selector" onchange="openProject(this.value)">${state.projects.map(item => `<option value="${esc(item.id)}" ${item.id === project.id ? 'selected' : ''}>${esc(item.id)} · ${esc(item.projeto)}</option>`).join('')}</select><div class="project-search"><input type="search" id="projectSearch" placeholder="Buscar projeto por nome ou LOG..." autocomplete="off" oninput="searchProjects(this.value)" onkeydown="if(event.key==='Enter'){const f=document.querySelector('#projectSearchResults [data-id]');if(f)openProject(f.dataset.id);}"><div id="projectSearchResults" class="project-search-results"></div></div></div>
-      <section class="project-hero hero-v9"><div class="hero-main"><div class="pid">${esc(project.id)} · ${esc(project.area || 'Não informado')} · ${esc(initiative)}</div><h1>${esc(project.projeto || 'Projeto sem nome')}</h1><div class="hero-tags-row"><div class="meta-row"><span class="chip">${esc(project.status || 'Sem stage')}</span><span class="chip">${esc(project.prioridade || 'S/P')}</span><span class="chip green">${esc(project.ganhoProjeto || 'Não informado')}</span><span class="chip risk-tag risk-${clean(project.risco || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '') || 'na'}">Risco - ${esc(project.risco || 'Não informado')}</span></div></div></div></section>
+      <section class="project-hero hero-v9"><div class="hero-main"><div class="pid">${esc(project.id)} · ${esc(project.area || 'Não informado')} · ${esc(initiative)}</div><h1>${esc(project.projeto || 'Projeto sem nome')}</h1><div class="hero-tags-row"><div class="meta-row"><span class="chip">${esc(project.status || 'Sem estágio')}</span><span class="chip">${esc(project.prioridade || 'S/P')}</span><span class="chip green">${esc(project.ganhoProjeto || 'Não informado')}</span><span class="chip risk-tag risk-${clean(project.risco || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '') || 'na'}">Risco - ${esc(project.risco || 'Não informado')}</span></div></div></div></section>
       <section class="detail-grid">${dateCard('Início', project.inicio, project.inicioAnotacao)}${dateCard('Término', project.termino, project.terminoAnotacao)}<article class="card detail"><small>Ponto focal</small><b title="${esc(project.pontoFocal)}">${esc(compact(project.pontoFocal || 'Não informado', 25))}</b></article><article class="card detail"><small>Focal Acompanhamento</small><b title="${esc(project.pmo)}">${esc(compact(project.pmo || 'Não informado', 25))}</b></article></section>
       <section class="detail-grid"><article class="card detail"><small>Saving Opex 12M</small><b>${cardMM(savingField(project, 'opex12M'))}</b></article><article class="card detail"><small>Saving Capex 12M</small><b>${cardMM(savingField(project, 'capex12M'))}</b></article><article class="card detail"><small>Saving total 12M</small><b>${cardMM(savingField(project, 'total12M'))}</b></article><article class="card detail"><small>Saving 2026</small><b>${cardMM(savingField(project, 'total2026'))}</b></article></section>
       <section class="section two-col"><article class="card text-card scroll-card"><div class="chart-title">Escopo do projeto</div><p class="scroll-content">${esc(project.escopo || 'Escopo não preenchido no arquivo de origem.')}</p></article><article class="card text-card scroll-card"><div class="chart-title">Principais entregáveis</div><ul class="checklist scroll-content">${deliverables.length ? deliverables.map(item => `<li>${esc(item)}</li>`).join('') : '<li>Entregáveis não preenchidos no arquivo de origem.</li>'}</ul></article></section>
@@ -1496,6 +1563,7 @@ window.DASHBOARD_SHOW_META = true;
       state.projects = projects;
       state.updatedAt = dataUpdatedAt(projects);
       setupMultiFilters();
+      setupPortfolioMultiFilters();
       window.dashboardFilters = currentFilters();
       renderDashboard();
       bindEvents();
