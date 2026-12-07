@@ -283,7 +283,7 @@
     {
       "numero": 1,
       "atividade": "REVISÃO REGRAS CRO",
-      "responsavel": "",
+      "responsavel": "Wagner/karolina",
       "status": 4,
       "inicio": "2026-07-06",
       "fim": "2026-07-30",
@@ -687,47 +687,74 @@
     },
     {
       "numero": 9,
-      "atividade": "BACK LOG",
+      "atividade": "TRATATIVA SINISTRO CRO",
       "responsavel": "",
-      "status": 0,
-      "inicio": "",
-      "fim": "",
+      "status": 2,
+      "inicio": "2026-09-10",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
       "numero": "9.1",
-      "atividade": "Novo módulo para tratativa apartada processo de sinistro",
-      "responsavel": "TCIA",
-      "status": 0,
-      "inicio": "2026-10-01",
-      "fim": "2026-10-30",
+      "atividade": "Descrito das regras do sinistro no CRO",
+      "responsavel": "Haekel",
+      "status": 5,
+      "inicio": "2026-11-19",
+      "fim": "2026-11-26",
       "anotacao": ""
     },
     {
       "numero": "9.2",
-      "atividade": "Novo módulo para tratativa das devoluções",
-      "responsavel": "TCIA",
+      "atividade": "Validação da regras com a área de  transportes",
+      "responsavel": "Camila",
       "status": 0,
-      "inicio": "2026-10-01",
-      "fim": "2026-10-30",
+      "inicio": "2026-12-09",
+      "fim": "2026-12-11",
       "anotacao": ""
     },
     {
       "numero": "9.3",
-      "atividade": "Novo módulo para tratativa das antecipações",
-      "responsavel": "TCIA",
+      "atividade": "Desevnvolvimento TCIA",
+      "responsavel": "",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-14",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
-      "numero": "9.4",
+      "numero": 10,
+      "atividade": "BACKLOG",
+      "responsavel": "",
+      "status": 0,
+      "inicio": "2026-11-19",
+      "fim": "2026-11-26",
+      "anotacao": ""
+    },
+    {
+      "numero": "10.1",
+      "atividade": "Novo módulo para tratativa das devoluções",
+      "responsavel": "TCIA",
+      "status": 0,
+      "inicio": "2027-01-15",
+      "fim": "2027-02-28",
+      "anotacao": ""
+    },
+    {
+      "numero": "10.2",
+      "atividade": "Novo módulo para tratativa das antecipações",
+      "responsavel": "TCIA",
+      "status": 0,
+      "inicio": "2027-03-01",
+      "fim": "2027-03-30",
+      "anotacao": ""
+    },
+    {
+      "numero": "10.3",
       "atividade": "Estudo Aplicação IA nos processo de transportes",
       "responsavel": "Equipe transportes",
       "status": 0,
-      "inicio": "2026-12-01",
-      "fim": "2026-12-30",
+      "inicio": "2027-04-01",
+      "fim": "2027-07-30",
       "anotacao": ""
     }
   ],
@@ -3592,7 +3619,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-07T16:31:40-03:00",
-    "excelModificadoEm": "2026-12-07T16:25:32-03:00"
+    "extraidoEm": "2026-12-07T16:43:23-03:00",
+    "excelModificadoEm": "2026-12-07T16:38:49-03:00"
   }
 }
