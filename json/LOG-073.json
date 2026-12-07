@@ -1181,7 +1181,7 @@
     }
   ],
   "historico": [],
-  "statusProjeto": "data -",
+  "statusProjeto": "07/12/2026  - Projeto com desempenho de +0,38 frente à meta.",
   "financeiro": [
     {
       "id": "LOG-073",
@@ -1313,7 +1313,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0286
+      "resultado": 0.037782
     },
     {
       "id": "LOG-073",
@@ -1601,7 +1601,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.0286
+      "resultado": 0.037782
     },
     {
       "id": "LOG-073",
@@ -3780,7 +3780,7 @@
   "fonte": {
     "arquivo": "LOG-073 - Saving Compras  Bid Mctech - SP.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-073%20-%20Saving%20Compras%20%20Bid%20Mctech%20-%20SP.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:55:12-03:00"
+    "extraidoEm": "2026-12-07T15:02:22-03:00",
+    "excelModificadoEm": "2026-12-07T14:44:37-03:00"
   }
 }

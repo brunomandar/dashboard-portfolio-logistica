@@ -68,7 +68,7 @@
       "numero": "4",
       "atividade": "Recebimento e envio do documento para adequação Transportadoras X TMS",
       "responsavel": "Time Transportes / Catalde / Transportadores",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-11-30",
       "fim": "2026-12-04",
       "anotacao": ""
@@ -635,6 +635,11 @@
     }
   ],
   "historico": [
+    {
+      "data": "2026-11-26",
+      "acoes": "Agenda 26/11 - VPO x Aerotrafic",
+      "detalhe": "Principais discussões e alinhamentos:\n - Contexto regulatório e escopo:\n    - A Claro informou que está tratando a nova regulamentação do VPO e que será necessária a integração com todas as transportadoras.\n    - O embarcador efetuará o pagamento do vale-pedágio na tag; em operações subcontratadas, parte das responsabilidades permanece com a transportadora, conforme o enquadramento da operação.\n    - O projeto não se limita ao VPO: a integração também permitirá maior controle de MDF-e e CIOT por meio de uma nova interface.\n - Modelo operacional da Aerotrafic:\n    - Trabalha majoritariamente com frota própria, com uso esporádico de parceiros; rotas regulares realizadas em sua maioria por frota própria.\n    - A frota utiliza tag Sem Parar.\n - Integração técnica e pré-MDF-e:\n    - A transportadora deverá enviar previamente os dados da operação (transportador, motorista e veículo) - processo denominado pré-MDF-e.\n    - Nos casos com vale-pedágio, a integração devolverá o protocolo para inclusão na documentação fiscal e operacional.\n    - O documento técnico preliminar (set/26) será substituído por versão final atualizada, incluindo alterações do CIOT; será compartilhado também um fluxo funcional em PowerPoint.\n - Gestão das tags:\n    - A Claro contratou uma integradora multitag, que identificará automaticamente a tag vinculada à placa e fará o crédito conforme a operadora (inclusive Sem Parar).\n - Urgência e riscos:\n    - Tema regulatório e prioritário; o descumprimento pode gerar multas. Solicitada agilidade da Aerotrafic nas respostas e providências.\n\nDecisões e direcionamentos:\n - A integração será necessária mesmo em situações fora do VPO, pois o projeto contempla controles de MDF-e e CIOT.\n - A Catalde enviará a documentação técnica e o fluxo funcional à Claro; após validação, a Claro encaminhará à Aerotrafic.\n - Dúvidas técnicas serão consolidadas após a leitura da documentação e, se necessário, tratadas em agenda específica com a Catalde.\n - Avaliar e formalizar a possibilidade de emissão conjunta do documento citado como \"Notifis\" com o CT-e (nomenclatura a confirmar).\n\nPróximos passos:\n - Catalde / TMS: enviar à Claro a documentação técnica atualizada (com alterações do CIOT) - até 27/11/2026.\n - Catalde / Claro: anexar o fluxo funcional em PowerPoint junto à documentação.\n - Claro: validar o material e encaminhar à Aerotrafic logo após o recebimento.\n - Aerotrafic: analisar a documentação e retornar dúvidas, requisitos e informações - com prioridade (prazo a confirmar).\n - Claro, Aerotrafic e Catalde: reunião técnica, se necessário.\n - Pendências: confirmar participantes, nomenclatura do \"Notifiz\", cronograma de desenvolvimento/testes/homologação/produção e dados, layouts, endpoints e credenciais exigidos."
+    },
     {
       "data": "2026-11-13",
       "acoes": "Agenda 13/11 - VPO (Catalde)",
@@ -3240,7 +3245,7 @@
   "fonte": {
     "arquivo": "LOG-056 - Vale Pedagio.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-056%20-%20Vale%20Pedagio.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:47:25-03:00"
+    "extraidoEm": "2026-12-07T15:02:22-03:00",
+    "excelModificadoEm": "2026-12-07T14:47:21-03:00"
   }
 }
