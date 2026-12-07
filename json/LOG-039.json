@@ -500,9 +500,9 @@
       "numero": 5,
       "atividade": "DESENVOLVIMENTOS PENDENTES CRO",
       "responsavel": "",
-      "status": 0,
+      "status": 2,
       "inicio": "2026-07-06",
-      "fim": "2026-11-20",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -518,7 +518,7 @@
       "numero": "5.2",
       "atividade": "Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "TCIA",
-      "status": 0,
+      "status": 2,
       "inicio": "2026-10-08",
       "fim": "2026-10-30",
       "anotacao": ""
@@ -527,9 +527,9 @@
       "numero": 6,
       "atividade": "INTEGRAÇÃO WHATSAPP C/ CRO",
       "responsavel": "",
-      "status": 2,
-      "inicio": "",
-      "fim": "",
+      "status": 5,
+      "inicio": "2026-07-06",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -572,9 +572,9 @@
       "numero": 7,
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "",
-      "status": 2,
+      "status": 5,
       "inicio": "2026-08-03",
-      "fim": "2026-10-30",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -618,8 +618,8 @@
       "atividade": "MELHORIAS WHATSAPP",
       "responsavel": "",
       "status": 2,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-09-01",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
@@ -671,18 +671,18 @@
       "numero": "8.6",
       "atividade": "Validação da revisão requisito Whatsapp",
       "responsavel": "TCIA/ALINE/HAEKEL",
-      "status": 4,
+      "status": 2,
       "inicio": "2026-09-21",
-      "fim": "2026-09-30",
+      "fim": "2026-12-15",
       "anotacao": ""
     },
     {
       "numero": "8.7",
       "atividade": "Desenvolvimento novo layout whatsapp",
       "responsavel": "TCIA",
-      "status": 2,
-      "inicio": "2026-10-01",
-      "fim": "2026-10-30",
+      "status": 0,
+      "inicio": "2026-12-15",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
@@ -690,8 +690,8 @@
       "atividade": "BACK LOG",
       "responsavel": "",
       "status": 0,
-      "inicio": "2026-10-01",
-      "fim": "2026-12-30",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -3592,7 +3592,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-07T16:13:39-03:00",
-    "excelModificadoEm": "2026-12-07T16:08:01-03:00"
+    "extraidoEm": "2026-12-07T16:31:40-03:00",
+    "excelModificadoEm": "2026-12-07T16:25:32-03:00"
   }
 }
