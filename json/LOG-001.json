@@ -1187,7 +1187,7 @@
       "detalhe": "Objetivo reduzir de 50 para 35 (15) , porém estamos reduzindo de 50 para 27( redução de 23PAs)"
     }
   ],
-  "statusProjeto": "Sem atividades sob gestão desta frente. Realizado acompanhamento mensal dos resultados e reporte executivo no ICG.",
+  "statusProjeto": "07/12/2026 - Projeto com desempenho de +0,35 frente à meta, demonstrando resultado acima do esperado.\nSem atividades sob gestão desta frente. Realizado acompanhamento mensal dos resultados e reporte executivo no ICG.",
   "financeiro": [
     {
       "id": "LOG-001",
@@ -1319,7 +1319,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.25508919984065964
+      "resultado": 0.21530041280070353
     },
     {
       "id": "LOG-001",
@@ -1607,7 +1607,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.25508919984065964
+      "resultado": 0.21530041280070353
     },
     {
       "id": "LOG-001",
@@ -3786,7 +3786,7 @@
   "fonte": {
     "arquivo": "LOG-001 - Eficiência Desconexão - RPA Terminais Presos.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-001%20-%20Efici%C3%AAncia%20Desconex%C3%A3o%20-%20RPA%20Terminais%20Presos.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:26:46-03:00",
-    "excelModificadoEm": "2026-12-03T10:27:33-03:00"
+    "extraidoEm": "2026-12-07T10:13:01-03:00",
+    "excelModificadoEm": "2026-12-07T09:47:18-03:00"
   }
 }
