@@ -19,7 +19,7 @@
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
-  "escopo": "desenvolver o Relatório Funil de Vendas e Ativação de Chips, com o objetivo de acompanhar, comparar e analisar o desempenho entre os chips vendidos e os chips efetivamente ativados, permitindo identificar perdas no processo comercial, oportunidades de melhoria e apoiar a tomada de decisão das áreas de Vendas, Operações e Planejamento. O Nathan Malandrini da área de MKT ficará como lider do projeto  para desenvolver o indicador  po",
+  "escopo": "Desenvolver o Relatório de Funil de Vendas e Ativação de Chips, com o objetivo de proporcionar visibilidade da conversão entre chips vendidos e chips ativados, permitindo identificar perdas no processo comercial, oportunidades de melhoria e apoiar a tomada de decisão das áreas de Vendas, Operações, Planejamento e Marketing. O indicador permitirá acompanhar a eficiência do processo de vendas e ativação, contribuindo para o aumento da conversão e otimização dos resultados do negócio. Nathan Malandrini atuará como líder do projeto pela área de Marketing, sendo o responsável pela coordenação das atividades necessárias para o desenvolvimento e implementação do indicador junto às áreas envolvidas.",
   "entregaveis": [
     "Quantidade de chips vendidos.",
     "Quantidade de chips ativados.",
@@ -3792,7 +3792,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-12-07T15:33:06-03:00",
-    "excelModificadoEm": "2026-12-07T15:20:52-03:00"
+    "extraidoEm": "2026-12-07T15:47:37-03:00",
+    "excelModificadoEm": "2026-12-07T15:29:30-03:00"
   }
 }
