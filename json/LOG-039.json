@@ -4,7 +4,7 @@
   "marcaDgpIcg": "",
   "area": "Transportes",
   "pontoFocal": "Ingrid Alcici",
-  "inicio": "2026-01-05",
+  "inicio": "2026-07-06",
   "termino": "2026-10-30",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
@@ -285,8 +285,8 @@
       "atividade": "REVISÃO REGRAS CRO",
       "responsavel": "",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-07-06",
+      "fim": "2026-07-30",
       "anotacao": ""
     },
     {
@@ -311,9 +311,9 @@
       "numero": 2,
       "atividade": "MELHORIAS CRO",
       "responsavel": "",
-      "status": 2,
-      "inicio": "",
-      "fim": "",
+      "status": 5,
+      "inicio": "2026-07-30",
+      "fim": "2026-10-30",
       "anotacao": ""
     },
     {
@@ -365,7 +365,7 @@
       "numero": "2.6",
       "atividade": "Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "TCIA",
-      "status": 0,
+      "status": 5,
       "inicio": "2026-10-15",
       "fim": "2026-10-30",
       "anotacao": ""
@@ -374,9 +374,9 @@
       "numero": 3,
       "atividade": "REQUISITOS MELHORIAS CRO",
       "responsavel": "",
-      "status": 2,
-      "inicio": "",
-      "fim": "",
+      "status": 5,
+      "inicio": "2026-07-06",
+      "fim": "2026-10-15",
       "anotacao": ""
     },
     {
@@ -438,8 +438,8 @@
       "atividade": "HOMOLOGAÇÕES CRO",
       "responsavel": "",
       "status": 2,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-07-15",
+      "fim": "2026-11-05",
       "anotacao": ""
     },
     {
@@ -501,8 +501,8 @@
       "atividade": "DESENVOLVIMENTOS PENDENTES CRO",
       "responsavel": "",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-07-06",
+      "fim": "2026-11-20",
       "anotacao": ""
     },
     {
@@ -573,8 +573,8 @@
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "",
       "status": 2,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-03",
+      "fim": "2026-10-30",
       "anotacao": ""
     },
     {
@@ -690,8 +690,8 @@
       "atividade": "BACK LOG",
       "responsavel": "",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-10-01",
+      "fim": "2026-12-30",
       "anotacao": ""
     },
     {
@@ -3592,7 +3592,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:41:20-03:00"
+    "extraidoEm": "2026-12-07T16:13:39-03:00",
+    "excelModificadoEm": "2026-12-07T16:08:01-03:00"
   }
 }

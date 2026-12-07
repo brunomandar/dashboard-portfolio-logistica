@@ -92,18 +92,18 @@
       "numero": "07.",
       "atividade": "Elaboração do BPLAN tributário",
       "responsavel": "Transportes / Tributario",
-      "status": 4,
-      "inicio": "2026-08-17",
-      "fim": "2026-08-24",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
       "numero": "08.",
       "atividade": "Benchmarking com Magazine Luiza/Magalog, Samsung e Bombril",
       "responsavel": "Transportes",
-      "status": 4,
-      "inicio": "2026-08-25",
-      "fim": "2026-09-03",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -111,8 +111,8 @@
       "atividade": "Desenho do modelo de negócio e modelo operacional (Fase 1 interna / Fase 2 mercado)",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-04",
-      "fim": "2026-09-10",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -120,8 +120,8 @@
       "atividade": "Definição do modelo de contratação/subcontratação (CNPJ subcontratado / autônomos)",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-11",
-      "fim": "2026-09-19",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -129,8 +129,8 @@
       "atividade": "Dimensionamento da estrutura operacional",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-20",
-      "fim": "2026-09-28",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -138,8 +138,8 @@
       "atividade": "Desenho TO BE do processo de emissão de CT-e e pagamento de fretes",
       "responsavel": "Transportes / Catalde",
       "status": 0,
-      "inicio": "2026-10-01",
-      "fim": "2026-10-16",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -147,8 +147,8 @@
       "atividade": "Avaliação da solução TMS e requisitos de integração TMS / SAP / SEFAZ",
       "responsavel": "Transportes / Catalde",
       "status": 0,
-      "inicio": "2026-10-17",
-      "fim": "2026-11-01",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -156,8 +156,8 @@
       "atividade": "Análise econômico-financeira (Business Case), riscos e premissas",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-11-05",
-      "fim": "2026-11-22",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -165,8 +165,8 @@
       "atividade": "Consolidação do estudo de viabilidade e recomendação executiva de continuidade",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-11-23",
-      "fim": "2026-12-15",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -337,18 +337,18 @@
       "numero": 7,
       "atividade": "Elaboração do BPLAN tributário",
       "responsavel": "Transportes / Tributario",
-      "status": 4,
-      "inicio": "2026-08-17",
-      "fim": "2026-08-24",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
       "numero": 8,
       "atividade": "Benchmarking com Magazine Luiza/Magalog, Samsung e Bombril",
       "responsavel": "Transportes",
-      "status": 4,
-      "inicio": "2026-08-25",
-      "fim": "2026-09-03",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -356,8 +356,8 @@
       "atividade": "Desenho do modelo de negócio e modelo operacional (Fase 1 interna / Fase 2 mercado)",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-04",
-      "fim": "2026-09-10",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -365,8 +365,8 @@
       "atividade": "Definição do modelo de contratação/subcontratação (CNPJ subcontratado / autônomos)",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-11",
-      "fim": "2026-09-19",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -374,8 +374,8 @@
       "atividade": "Dimensionamento da estrutura operacional",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-09-20",
-      "fim": "2026-09-28",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -383,8 +383,8 @@
       "atividade": "Desenho TO BE do processo de emissão de CT-e e pagamento de fretes",
       "responsavel": "Transportes / Catalde",
       "status": 0,
-      "inicio": "2026-10-01",
-      "fim": "2026-10-16",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -392,8 +392,8 @@
       "atividade": "Avaliação da solução TMS e requisitos de integração TMS / SAP / SEFAZ",
       "responsavel": "Transportes / Catalde",
       "status": 0,
-      "inicio": "2026-10-17",
-      "fim": "2026-11-01",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -401,8 +401,8 @@
       "atividade": "Análise econômico-financeira (Business Case), riscos e premissas",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-11-05",
-      "fim": "2026-11-22",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -410,8 +410,8 @@
       "atividade": "Consolidação do estudo de viabilidade e recomendação executiva de continuidade",
       "responsavel": "Transportes",
       "status": 0,
-      "inicio": "2026-11-23",
-      "fim": "2026-12-15",
+      "inicio": "",
+      "fim": "",
       "anotacao": ""
     },
     {
@@ -3780,7 +3780,7 @@
   "fonte": {
     "arquivo": "LOG-041 - Reyc Log-Estudo Claro Transportes.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-041%20-%20Reyc%20Log-Estudo%20Claro%20Transportes.xlsx?web=1",
-    "extraidoEm": "2026-12-07T15:47:37-03:00",
-    "excelModificadoEm": "2026-12-07T15:30:42-03:00"
+    "extraidoEm": "2026-12-07T16:13:39-03:00",
+    "excelModificadoEm": "2026-12-07T15:58:00-03:00"
   }
 }
