@@ -21,7 +21,7 @@
   "tipos": [
     "Capex"
   ],
-  "escopo": "O projeto busca aumentar o percentual de retorno de acessórios, partes e peças na logística reversa por meio da implantação de controles sistêmicos, melhoria da rastreabilidade dos itens e atuação conjunta com parceiros, regionais e equipes técnicas, visando reduzir perdas, ampliar a visibilidade dos estoques de reversa e aumentar a eficiência operacional do processo.",
+  "escopo": "07/12/2026 -  Projeto apresenta desvio de -0,48 em relação à meta.\nO projeto busca aumentar o percentual de retorno de acessórios, partes e peças na logística reversa por meio da implantação de controles sistêmicos, melhoria da rastreabilidade dos itens e atuação conjunta com parceiros, regionais e equipes técnicas, visando reduzir perdas, ampliar a visibilidade dos estoques de reversa e aumentar a eficiência operacional do processo.",
   "entregaveis": [
     "Estrutura de acompanhamento e gestão do retorno de acessórios implantada.",
     "Sistema de controle da reversa e de estoque desenvolvido e disponibilizado para operação.",
@@ -1186,7 +1186,7 @@
     }
   ],
   "historico": [],
-  "statusProjeto": "11/11/26 - Reuniões com regionais implementadas estão gerando impactos positivos, com iniciativas nos parceiros promovendo campanhas de premiação aos melhores técnicos a exemplo da DANLEX e MAIKA \n15/11/26 - Projeto Lean Six Sigma – definido a implementação de melhoria no processo de reuso de acessórios de Fontes e Controles, a ser detalhada na frente LEAN.\n26/10/26 - Piloto TOA - Retirada de acessórios: iniciada em 26/10 a expansão do piloto para toda a região de SPI\n16/10/26 - Reunião com time técnico para virada do piloto para toda regional de SPI\n13/10/26 - Acompanhamento da evolução das devoluções nas regionais do piloto: MOGI - GUARULHOS - BAIXADA\n22/09/26 - Solicitada atualização formal do projeto para revisão das próximas etapas.\n14/08/26 - Registrado avanço nas melhorias do SIAKI Reversa e nas integrações associadas ao processo.\n20/07/26 - Apresentação do piloto e visita aos parceiros para implantação do novo sistema.\n03/06/26 - Realizada apresentação e implantação inicial do novo sistema com treinamento presencial em parceiro piloto.\n26/05/26 - Concluída apresentação do sistema e definição da parceira piloto para implantação.\n22/05/26 - Apresentação completa da solução e definição da estratégia de piloto.\n15/05/26 - Reunião com a TCIA para apresentação do sistema de controle da reversa.\n13/05/26 - Atualização do projeto com apresentação dos avanços do sistema desenvolvido pela TCIA.\n06/05/26 - Iniciado acompanhamento semanal dos indicadores de retorno de acessórios para apoio às regionais e parceiros.",
+  "statusProjeto": "07/12/2026 - Projeto apresenta desvio de -0,48 em relação à meta.\n11/11/26 - Reuniões com regionais implementadas estão gerando impactos positivos, com iniciativas nos parceiros promovendo campanhas de premiação aos melhores técnicos a exemplo da DANLEX e MAIKA \n15/11/26 - Projeto Lean Six Sigma – definido a implementação de melhoria no processo de reuso de acessórios de Fontes e Controles, a ser detalhada na frente LEAN.\n26/10/26 - Piloto TOA - Retirada de acessórios: iniciada em 26/10 a expansão do piloto para toda a região de SPI\n16/10/26 - Reunião com time técnico para virada do piloto para toda regional de SPI\n13/10/26 - Acompanhamento da evolução das devoluções nas regionais do piloto: MOGI - GUARULHOS - BAIXADA\n22/09/26 - Solicitada atualização formal do projeto para revisão das próximas etapas.\n14/08/26 - Registrado avanço nas melhorias do SIAKI Reversa e nas integrações associadas ao processo.\n20/07/26 - Apresentação do piloto e visita aos parceiros para implantação do novo sistema.\n03/06/26 - Realizada apresentação e implantação inicial do novo sistema com treinamento presencial em parceiro piloto.\n26/05/26 - Concluída apresentação do sistema e definição da parceira piloto para implantação.\n22/05/26 - Apresentação completa da solução e definição da estratégia de piloto.\n15/05/26 - Reunião com a TCIA para apresentação do sistema de controle da reversa.\n13/05/26 - Atualização do projeto com apresentação dos avanços do sistema desenvolvido pela TCIA.\n06/05/26 - Iniciado acompanhamento semanal dos indicadores de retorno de acessórios para apoio às regionais e parceiros.",
   "financeiro": [
     {
       "id": "LOG-035",
@@ -1450,7 +1450,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.8765
+      "resultado": 0.876
     },
     {
       "id": "LOG-035",
@@ -1462,7 +1462,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.8699
+      "resultado": 0.867
     },
     {
       "id": "LOG-035",
@@ -1594,7 +1594,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.8765
+      "resultado": 0.876
     },
     {
       "id": "LOG-035",
@@ -1606,7 +1606,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.8699
+      "resultado": 0.867
     },
     {
       "id": "LOG-035",
@@ -3785,7 +3785,7 @@
   "fonte": {
     "arquivo": "LOG-035 - Retorno de Acessórios  Partes e Peças.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-035%20-%20Retorno%20de%20Acess%C3%B3rios%20%20Partes%20e%20Pe%C3%A7as.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:25:42-03:00"
+    "extraidoEm": "2026-12-07T14:01:32-03:00",
+    "excelModificadoEm": "2026-12-07T13:51:46-03:00"
   }
 }
