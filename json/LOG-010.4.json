@@ -1194,7 +1194,7 @@
       "detalhe": "O desvio acumulado de set/26 e out/26  do projeto foi realocado para os últimos meses, visando à compensação do resultado previsto."
     }
   ],
-  "statusProjeto": "08/09/2026: Concluído o complemento de rotas enviadas pela McTech (em captura de ganhos)\n30/08/2026: Identificada inconsistência em 10 rotas do material, as quais irão ser implementadas após revisão da McTech\n27/08/2026: Realizada subida e testes das tabelas McTech no sistema TMS",
+  "statusProjeto": "07/12/2026 - O projeto apresenta resultado negativo pelo terceiro mês consecutivo, com desvio de  0,133 em relação à meta, dos quais 0,100  estão relacionados a OPEX. Necessário rever projeção\n 08/09/2026: Concluído o complemento de rotas enviadas pela McTech (em captura de ganhos)\n30/08/2026: Identificada inconsistência em 10 rotas do material, as quais irão ser implementadas após revisão da McTech\n27/08/2026: Realizada subida e testes das tabelas McTech no sistema TMS",
   "financeiro": [
     {
       "id": "LOG-010.4",
@@ -1326,7 +1326,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.045
+      "resultado": 0.018020869999999998
     },
     {
       "id": "LOG-010.4",
@@ -1614,7 +1614,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.30804353999999995
+      "resultado": 0.28106441
     },
     {
       "id": "LOG-010.4",
@@ -3793,7 +3793,7 @@
   "fonte": {
     "arquivo": "LOG-010.4 - Top Rotas  - Mctech.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.4%20-%20Top%20Rotas%20%20-%20Mctech.xlsx?web=1",
-    "extraidoEm": "2026-12-07T14:16:59-03:00",
-    "excelModificadoEm": "2026-12-07T14:04:18-03:00"
+    "extraidoEm": "2026-12-07T14:32:47-03:00",
+    "excelModificadoEm": "2026-12-07T14:17:44-03:00"
   }
 }
