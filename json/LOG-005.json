@@ -1186,9 +1186,14 @@
       "data": "2026-11-11",
       "acoes": "Ajuste de FCST",
       "detalhe": "FCST atualizado conforme previsão reportada pelo gestor do projeto"
+    },
+    {
+      "data": "2026-12-07",
+      "acoes": "Ajuste de FCST",
+      "detalhe": "Previsto de dezembro alterado de 0,72 para 0,44"
     }
   ],
-  "statusProjeto": "01/12/2026 - Meta utltrapassada.  Buscando previsão da receita 17MM até Dez/2026\t\t\n2026: Acompanhamento da venda de ativos (Ano 2), com operação em regime contínuo (ongoing). \n2025: Consolidação do processo, incluindo a condução das negociações e a redução do comissionamento. \t\t\t\t\t\n2024: Piloto do processo, com contratação e implantação do broker.",
+  "statusProjeto": "07/12/2026 -  Ajuste de FCST para dezembro com previsto de 0,72 para 0,44\n01/12/2026 - Meta utltrapassada.  Buscando previsão da receita 17MM até Dez/2026\t\t\n2026: Acompanhamento da venda de ativos (Ano 2), com operação em regime contínuo (ongoing). \n2025: Consolidação do processo, incluindo a condução das negociações e a redução do comissionamento. \t\t\t\t\t\n2024: Piloto do processo, com contratação e implantação do broker.",
   "financeiro": [
     {
       "id": "LOG-005",
@@ -1464,7 +1469,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 1.3665336617405581
+      "resultado": 1.36
     },
     {
       "id": "LOG-005",
@@ -1608,7 +1613,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 1.3665336617405581
+      "resultado": 1.36
     },
     {
       "id": "LOG-005",
@@ -3787,7 +3792,7 @@
   "fonte": {
     "arquivo": "LOG-005 - Venda de Ativo.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-005%20-%20Venda%20de%20Ativo.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T15:37:09-03:00"
+    "extraidoEm": "2026-12-07T09:33:12-03:00",
+    "excelModificadoEm": "2026-12-07T09:08:03-03:00"
   }
 }
