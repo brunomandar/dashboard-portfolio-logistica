@@ -1187,6 +1187,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-07",
+      "acoes": "Compras : Atender solicitação Edgar Ribeiro (e-mail)",
+      "detalhe": "Diretoria : \"Após reunião com o Rolando, foi orientado não seguir com a MC Tech/Cabral, devido ao elevado risco identificado. Adicionalmente, foi solicitada uma simulação sem a IBL, considerando as dificuldades financeiras apresentadas pela transportadora neste final de ano\""
+    },
+    {
       "data": "2026-12-03",
       "acoes": "Logistica Iniciativas TMS - Priorizar atendimento do chamado 47305 aberto para parametrização do novo fluxo de cotação mais tabela expressa/CV.",
       "detalhe": "Logistica: A catalde orçou o chamado em 79 horas. \nAgora precisa definir a priorização de atendiento, e rever o prazo inicial  de entrega do dia 09/12"
@@ -3971,7 +3976,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-12-07T09:33:12-03:00",
-    "excelModificadoEm": "2026-12-07T09:09:15-03:00"
+    "extraidoEm": "2026-12-07T10:48:29-03:00",
+    "excelModificadoEm": "2026-12-07T10:34:20-03:00"
   }
 }
