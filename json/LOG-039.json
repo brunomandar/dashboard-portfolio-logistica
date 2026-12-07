@@ -49,26 +49,26 @@
       "atividade": "MELHORIAS CRO",
       "responsavel": "TCIA",
       "status": 5,
-      "inicio": "2026-07-30",
-      "fim": "2026-10-30",
+      "inicio": "2026-07-24",
+      "fim": "2026-12-03",
       "anotacao": ""
     },
     {
       "numero": "03.",
       "atividade": "REQUISITOS MELHORIAS CRO",
       "responsavel": "Wagner/karolina",
-      "status": 137,
+      "status": 54,
       "inicio": "2026-06-01",
-      "fim": "2026-10-15",
+      "fim": "2026-07-24",
       "anotacao": ""
     },
     {
       "numero": "04.",
       "atividade": "HOMOLOGAÇÕES CRO",
-      "responsavel": "Wagner",
-      "status": 2,
-      "inicio": "2026-08-15",
-      "fim": "2026-08-31",
+      "responsavel": "Wagner/karolina",
+      "status": 5,
+      "inicio": "2026-07-15",
+      "fim": "2026-11-05",
       "anotacao": ""
     },
     {
@@ -312,8 +312,8 @@
       "atividade": "MELHORIAS CRO",
       "responsavel": "TCIA",
       "status": 5,
-      "inicio": "2026-07-30",
-      "fim": "2026-10-30",
+      "inicio": "2026-07-24",
+      "fim": "2026-12-03",
       "anotacao": ""
     },
     {
@@ -321,8 +321,8 @@
       "atividade": "API para consumo dos registros TMS de 30 em 30 min",
       "responsavel": "TCIA",
       "status": 4,
-      "inicio": "2026-09-14",
-      "fim": "2026-10-05",
+      "inicio": "2026-07-24",
+      "fim": "2026-09-03",
       "anotacao": ""
     },
     {
@@ -330,8 +330,8 @@
       "atividade": "Aplicação regras última ocorrência registrada no CRO",
       "responsavel": "TCIA",
       "status": 4,
-      "inicio": "2026-09-15",
-      "fim": "2026-10-06",
+      "inicio": "2026-09-04",
+      "fim": "2026-09-24",
       "anotacao": ""
     },
     {
@@ -339,8 +339,8 @@
       "atividade": "Inclusão de filtros",
       "responsavel": "TCIA",
       "status": 4,
-      "inicio": "2026-07-30",
-      "fim": "2026-08-30",
+      "inicio": "2026-09-25",
+      "fim": "2026-10-08",
       "anotacao": ""
     },
     {
@@ -348,8 +348,8 @@
       "atividade": "Criação perfil analista transportes",
       "responsavel": "TCIA",
       "status": 4,
-      "inicio": "2026-08-03",
-      "fim": "2026-09-15",
+      "inicio": "2026-10-09",
+      "fim": "2026-10-15",
       "anotacao": ""
     },
     {
@@ -357,8 +357,8 @@
       "atividade": "Novo escalonamento etapa transportes",
       "responsavel": "TCIA",
       "status": 4,
-      "inicio": "2026-08-17",
-      "fim": "2026-08-30",
+      "inicio": "2026-10-16",
+      "fim": "2026-10-22",
       "anotacao": ""
     },
     {
@@ -366,8 +366,8 @@
       "atividade": "Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "TCIA",
       "status": 5,
-      "inicio": "2026-10-15",
-      "fim": "2026-10-30",
+      "inicio": "2026-10-23",
+      "fim": "2026-12-03",
       "anotacao": ""
     },
     {
@@ -376,7 +376,7 @@
       "responsavel": "Wagner/karolina",
       "status": 5,
       "inicio": "2026-06-01",
-      "fim": "2026-10-15",
+      "fim": "2026-07-24",
       "anotacao": ""
     },
     {
@@ -385,7 +385,7 @@
       "responsavel": "Wagner/karolina",
       "status": 4,
       "inicio": "2026-06-01",
-      "fim": "2026-06-05",
+      "fim": "2026-06-12",
       "anotacao": ""
     },
     {
@@ -393,8 +393,8 @@
       "atividade": "Requisito inclusão de filtros",
       "responsavel": "Wagner/karolina",
       "status": 4,
-      "inicio": "2026-06-08",
-      "fim": "2026-06-12",
+      "inicio": "2026-06-15",
+      "fim": "2026-06-26",
       "anotacao": ""
     },
     {
@@ -402,8 +402,8 @@
       "atividade": "Requisito criação perfil analista transportes",
       "responsavel": "Wagner/karolina/Fabiana",
       "status": 4,
-      "inicio": "2026-06-12",
-      "fim": "2026-06-16",
+      "inicio": "2026-06-29",
+      "fim": "2026-07-03",
       "anotacao": ""
     },
     {
@@ -411,8 +411,8 @@
       "atividade": "Requisito novo escalonamento etapa transportes",
       "responsavel": "Wagner/karolina/Fabiana",
       "status": 4,
-      "inicio": "2026-06-19",
-      "fim": "2026-06-23",
+      "inicio": "2026-07-06",
+      "fim": "2026-07-10",
       "anotacao": ""
     },
     {
@@ -420,8 +420,8 @@
       "atividade": "Requisito aplicação regras última ocorrência registrada no CRO",
       "responsavel": "Wagner/karolina/Fabiana",
       "status": 4,
-      "inicio": "2026-06-23",
-      "fim": "2026-10-10",
+      "inicio": "2026-07-13",
+      "fim": "2026-07-17",
       "anotacao": ""
     },
     {
@@ -429,15 +429,15 @@
       "atividade": "Requisito Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "Wagner/karolina",
       "status": 5,
-      "inicio": "2026-10-12",
-      "fim": "2026-10-15",
+      "inicio": "2026-07-20",
+      "fim": "2026-07-24",
       "anotacao": ""
     },
     {
       "numero": 4,
       "atividade": "HOMOLOGAÇÕES CRO",
-      "responsavel": "",
-      "status": 2,
+      "responsavel": "Wagner/karolina",
+      "status": 4,
       "inicio": "2026-07-15",
       "fim": "2026-11-05",
       "anotacao": ""
@@ -499,7 +499,7 @@
     {
       "numero": 5,
       "atividade": "DESENVOLVIMENTOS PENDENTES CRO",
-      "responsavel": "",
+      "responsavel": "TCIA",
       "status": 2,
       "inicio": "2026-07-06",
       "fim": "2026-12-15",
@@ -3619,7 +3619,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-07T16:58:15-03:00",
-    "excelModificadoEm": "2026-12-07T16:54:07-03:00"
+    "extraidoEm": "2026-12-07T17:16:27-03:00",
+    "excelModificadoEm": "2026-12-07T17:07:26-03:00"
   }
 }
