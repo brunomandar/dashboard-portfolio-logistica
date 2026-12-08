@@ -5,7 +5,7 @@
   "area": "Transportes",
   "pontoFocal": "Ingrid Alcici",
   "inicio": "2026-07-06",
-  "termino": "2026-10-30",
+  "termino": "2027-06-07",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
@@ -94,35 +94,35 @@
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "Wagner/karolina",
       "status": 5,
-      "inicio": "2026-08-15",
-      "fim": "2026-10-19",
+      "inicio": "2026-08-04",
+      "fim": "2026-09-02",
       "anotacao": ""
     },
     {
       "numero": "08.",
       "atividade": "MELHORIAS WHATSAPP",
-      "responsavel": "TCIA",
-      "status": 0,
-      "inicio": "2026-08-15",
-      "fim": "2026-10-19",
+      "responsavel": "TCIA/ALINE/HAEKEL",
+      "status": 2,
+      "inicio": "2026-09-01",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
       "numero": "09.",
-      "atividade": "BACK LOG",
-      "responsavel": "TCIA",
-      "status": 0,
+      "atividade": "TRATATIVA SINISTRO CRO",
+      "responsavel": "Aline/Haekel/Camila",
+      "status": 2,
       "inicio": "2026-10-14",
       "fim": "2026-11-02",
       "anotacao": ""
     },
     {
       "numero": "10.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "BACKLOG",
+      "responsavel": "Analytics/TCIA",
+      "status": 0,
+      "inicio": "2027-02-02",
+      "fim": "2027-06-07",
       "anotacao": ""
     },
     {
@@ -573,8 +573,8 @@
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "Wagner/karolina",
       "status": 5,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-04",
+      "fim": "2026-09-02",
       "anotacao": ""
     },
     {
@@ -582,8 +582,8 @@
       "atividade": "Criação de cenários para testes",
       "responsavel": "Wagner/karolina",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-04",
+      "fim": "2026-08-05",
       "anotacao": ""
     },
     {
@@ -591,8 +591,8 @@
       "atividade": "Apontamento de ajustes sem necessidade de um requisito",
       "responsavel": "Wagner/karolina",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-06",
+      "fim": "2026-08-12",
       "anotacao": ""
     },
     {
@@ -600,8 +600,8 @@
       "atividade": "Apontamento de inconsistências",
       "responsavel": "Wagner/karolina",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-13",
+      "fim": "2026-08-19",
       "anotacao": ""
     },
     {
@@ -609,17 +609,17 @@
       "atividade": "Testes das melhorias whatsapp ambiente produção",
       "responsavel": "Wagner/karolina",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-20",
+      "fim": "2026-09-02",
       "anotacao": ""
     },
     {
       "numero": 8,
       "atividade": "MELHORIAS WHATSAPP",
-      "responsavel": "",
+      "responsavel": "TCIA/ALINE/HAEKEL",
       "status": 2,
       "inicio": "2026-09-01",
-      "fim": "2026-12-15",
+      "fim": "2027-01-15",
       "anotacao": ""
     },
     {
@@ -688,10 +688,10 @@
     {
       "numero": 9,
       "atividade": "TRATATIVA SINISTRO CRO",
-      "responsavel": "",
+      "responsavel": "Aline/Haekel/Camila",
       "status": 2,
-      "inicio": "2026-09-10",
-      "fim": "2026-12-15",
+      "inicio": "2026-11-19",
+      "fim": "2027-02-01",
       "anotacao": ""
     },
     {
@@ -715,46 +715,46 @@
     {
       "numero": "9.3",
       "atividade": "Desevnvolvimento TCIA",
-      "responsavel": "",
+      "responsavel": "TCIA",
       "status": 0,
       "inicio": "2026-12-14",
-      "fim": "2027-01-15",
+      "fim": "2027-02-01",
       "anotacao": ""
     },
     {
       "numero": 10,
       "atividade": "BACKLOG",
-      "responsavel": "",
+      "responsavel": "Analytics/TCIA",
       "status": 0,
-      "inicio": "2026-11-19",
-      "fim": "2026-11-26",
+      "inicio": "2027-02-02",
+      "fim": "2027-06-07",
       "anotacao": ""
     },
     {
       "numero": "10.1",
       "atividade": "Novo módulo para tratativa das devoluções",
-      "responsavel": "TCIA",
+      "responsavel": "Analytics/TCIA",
       "status": 0,
-      "inicio": "2027-01-15",
-      "fim": "2027-02-28",
+      "inicio": "2027-02-02",
+      "fim": "2027-03-15",
       "anotacao": ""
     },
     {
       "numero": "10.2",
       "atividade": "Novo módulo para tratativa das antecipações",
-      "responsavel": "TCIA",
+      "responsavel": "Analytics/TCIA",
       "status": 0,
-      "inicio": "2027-03-01",
-      "fim": "2027-03-30",
+      "inicio": "2027-03-16",
+      "fim": "2027-04-26",
       "anotacao": ""
     },
     {
       "numero": "10.3",
       "atividade": "Estudo Aplicação IA nos processo de transportes",
-      "responsavel": "Equipe transportes",
+      "responsavel": "Analytics/TCIA",
       "status": 0,
-      "inicio": "2027-04-01",
-      "fim": "2027-07-30",
+      "inicio": "2027-04-27",
+      "fim": "2027-06-07",
       "anotacao": ""
     }
   ],
@@ -3619,7 +3619,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-07T17:43:30-03:00",
-    "excelModificadoEm": "2026-12-07T17:32:04-03:00"
+    "extraidoEm": "2026-12-08T08:10:45-03:00",
+    "excelModificadoEm": "2026-12-07T18:07:58-03:00"
   }
 }
