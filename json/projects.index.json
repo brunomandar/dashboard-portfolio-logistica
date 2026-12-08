@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "geradoEm": "2026-12-08T10:28:39-03:00",
-  "totalProjetos": 97,
+  "geradoEm": "2026-12-08T10:41:35-03:00",
+  "totalProjetos": 96,
   "arquivos": [
     "LOG-001.json",
     "LOG-002.json",
@@ -52,8 +52,7 @@
     "LOG-063.json",
     "LOG-064.json",
     "LOG-065.json",
-    "LOG-066.json",
-    "LOG-069.json",
+    "LOG-068.json",
     "LOG-070.json",
     "LOG-071.json",
     "LOG-072.json",

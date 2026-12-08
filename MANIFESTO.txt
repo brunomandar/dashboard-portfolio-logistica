@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 97
-Dados atualizados em: 2026-12-08T10:28:39-03:00
+Projetos JSON: 96
+Dados atualizados em: 2026-12-08T10:41:35-03:00
 
 Projetos:
 - LOG-001.json
@@ -53,8 +53,7 @@ Projetos:
 - LOG-063.json
 - LOG-064.json
 - LOG-065.json
-- LOG-066.json
-- LOG-069.json
+- LOG-068.json
 - LOG-070.json
 - LOG-071.json
 - LOG-072.json
@@ -103,4 +102,5 @@ Projetos:
 - LOG-116.json
 
 Arquivos com erro (não publicados):
-- LOG-068 - Retornar Entrega de Simcard e ComboMulti para EPO.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-068 - Retornar Entrega de Simcard e ComboMulti para EPO.xlsx'
+- LOG-066 - App Minha Claro.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-066 - App Minha Claro.xlsx'
+- LOG-069 - Reforma Tributária.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-069 - Reforma Tributária.xlsx'
