@@ -367,25 +367,25 @@
       "numero": "3",
       "atividade": "Aprovação da SD e cronograma de implantação (Tributário)",
       "responsavel": "Planejamento Tributário",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-04-27",
-      "fim": "2026-05-04",
+      "fim": "2026-07-16",
       "anotacao": ""
     },
     {
       "numero": "3.1",
       "atividade": "Aprovação da SD pelo Planejamento Tributário",
       "responsavel": "Planejamento Tributário",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-04-27",
-      "fim": "",
+      "fim": "2026-07-16",
       "anotacao": ""
     },
     {
       "numero": "3.2",
       "atividade": "Elaborar e enviar o cronograma formal de implantação",
       "responsavel": "Planejamento Tributário",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-04-27",
       "fim": "2026-05-04",
       "anotacao": ""
@@ -3783,7 +3783,7 @@
   "fonte": {
     "arquivo": "LOG-057 - Incorporação TELMEX_AMERICEL.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-057%20-%20Incorpora%C3%A7%C3%A3o%20TELMEX_AMERICEL.xlsx?web=1",
-    "extraidoEm": "2026-12-08T09:00:41-03:00",
-    "excelModificadoEm": "2026-12-08T08:45:37-03:00"
+    "extraidoEm": "2026-12-08T09:42:49-03:00",
+    "excelModificadoEm": "2026-12-08T09:22:53-03:00"
   }
 }
