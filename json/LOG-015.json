@@ -67,7 +67,7 @@
       "numero": "04.",
       "atividade": "Abrir e acompanhar processo em Compras",
       "responsavel": "",
-      "status": 1,
+      "status": 0,
       "inicio": "2026-08-01",
       "fim": "2026-10-31",
       "anotacao": ""
@@ -76,7 +76,7 @@
       "numero": "05.",
       "atividade": "Formalizar contrato",
       "responsavel": "",
-      "status": 1,
+      "status": 0,
       "inicio": "2026-10-20",
       "fim": "2026-11-25",
       "anotacao": ""
@@ -85,7 +85,7 @@
       "numero": "06.",
       "atividade": "Configurar e homologar o TMS",
       "responsavel": "",
-      "status": 1,
+      "status": 0,
       "inicio": "2026-09-10",
       "fim": "",
       "anotacao": ""
@@ -94,7 +94,7 @@
       "numero": "07.",
       "atividade": "Comunicar e preparar empreiteiras",
       "responsavel": "",
-      "status": 1,
+      "status": 0,
       "inicio": "2026-09-16",
       "fim": "2026-09-30",
       "anotacao": ""
@@ -3206,7 +3206,7 @@
   "fonte": {
     "arquivo": "LOG-015 - Milk Run.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-015%20-%20Milk%20Run.xlsx?web=1",
-    "extraidoEm": "2026-12-08T08:24:20-03:00",
-    "excelModificadoEm": "2026-12-08T08:08:31-03:00"
+    "extraidoEm": "2026-12-08T09:14:33-03:00",
+    "excelModificadoEm": "2026-12-08T08:48:41-03:00"
   }
 }

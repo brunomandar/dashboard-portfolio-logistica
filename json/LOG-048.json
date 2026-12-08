@@ -40,7 +40,7 @@
     {
       "numero": "01.",
       "atividade": "Entendimento e alinhamento regulatório do frete mínimo",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-04-14",
       "fim": "2026-04-23",
@@ -52,7 +52,7 @@
       "responsavel": "Catalde",
       "status": 4,
       "inicio": "2026-04-14",
-      "fim": "2026-04-14",
+      "fim": "2026-05-01",
       "anotacao": ""
     },
     {
@@ -77,34 +77,34 @@
       "numero": "05.",
       "atividade": "Adequação e comunicação com transportadores",
       "responsavel": "Transportes",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-05-18",
-      "fim": "2026-06-30",
+      "fim": "2026-06-02",
       "anotacao": ""
     },
     {
       "numero": "06.",
       "atividade": "Formalização da minuta contratual com a TEX",
       "responsavel": "Compras / PGR / Jurídico",
-      "status": 0,
-      "inicio": "2026-06-11",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-06-03",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "07.",
       "atividade": "Análise comparativa Frete Mínimo x Fracionado",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-06-18",
-      "fim": "2026-06-19",
+      "fim": "2026-07-20",
       "anotacao": ""
     },
     {
       "numero": "08.",
       "atividade": "Relatório final da Catalde e avaliação da efetividade",
       "responsavel": "Catalde",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-07-29",
       "fim": "2026-08-28",
       "anotacao": ""
@@ -112,7 +112,7 @@
     {
       "numero": "09.",
       "atividade": "Encerramento do projeto",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 5,
       "inicio": "2026-08-28",
       "fim": "2026-08-28",
@@ -285,7 +285,7 @@
     {
       "numero": "1",
       "atividade": "Entendimento e alinhamento regulatório do frete mínimo",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-04-14",
       "fim": "2026-04-23",
@@ -303,7 +303,7 @@
     {
       "numero": "1.2",
       "atividade": "Revisar base de frete e estudar impacto (sem retorno do vazio)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-04-20",
       "fim": "2026-04-23",
@@ -312,7 +312,7 @@
     {
       "numero": "1.3",
       "atividade": "Alinhar visão fiscal/regulatória com Jurídico e Operação",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-04-22",
       "fim": "2026-04-22",
@@ -324,7 +324,7 @@
       "responsavel": "Catalde",
       "status": 4,
       "inicio": "2026-04-14",
-      "fim": "2026-04-14",
+      "fim": "2026-05-01",
       "anotacao": ""
     },
     {
@@ -333,16 +333,16 @@
       "responsavel": "Catalde",
       "status": 4,
       "inicio": "2026-04-14",
-      "fim": "",
+      "fim": "2026-04-20",
       "anotacao": ""
     },
     {
       "numero": "2.2",
       "atividade": "Definir regra no TMS: comparar tabela x frete mínimo e aplicar o maior",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
-      "inicio": "2026-04-14",
-      "fim": "2026-04-14",
+      "inicio": "2026-04-20",
+      "fim": "2026-05-01",
       "anotacao": ""
     },
     {
@@ -357,7 +357,7 @@
     {
       "numero": "3.1",
       "atividade": "Acompanhar SR no Ariba e com Compras (escopo e documentos)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-05-06",
       "fim": "2026-05-25",
@@ -429,7 +429,7 @@
     {
       "numero": "4.2",
       "atividade": "Implementar regra no sistema e testar",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-06-03",
       "fim": "2026-06-03",
@@ -438,16 +438,16 @@
     {
       "numero": "5",
       "atividade": "Adequação e comunicação com transportadores",
-      "responsavel": "A confirmar",
-      "status": 0,
+      "responsavel": "Time Transportes",
+      "status": 4,
       "inicio": "2026-05-18",
-      "fim": "2026-06-30",
+      "fim": "2026-06-02",
       "anotacao": ""
     },
     {
       "numero": "5.1",
       "atividade": "Reunir transportadores sobre ajuste do NOTFIS pela Catalde",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-05-18",
       "fim": "2026-05-18",
@@ -456,89 +456,89 @@
     {
       "numero": "5.2",
       "atividade": "Ajustar transportadores ao novo fluxo (3 ajustados)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
-      "inicio": "2026-06-12",
-      "fim": "2026-06-12",
+      "inicio": "2026-05-20",
+      "fim": "2026-05-30",
       "anotacao": ""
     },
     {
       "numero": "5.3",
-      "atividade": "Monitorar transportadores ajustados até 30/06",
-      "responsavel": "A confirmar",
-      "status": 0,
-      "inicio": "2026-06-12",
-      "fim": "2026-06-30",
+      "atividade": "Monitorar transportadores ajustados até 30/05",
+      "responsavel": "Time Transportes",
+      "status": 4,
+      "inicio": "2026-05-25",
+      "fim": "2026-05-30",
       "anotacao": ""
     },
     {
       "numero": "5.4",
       "atividade": "Emitir comunicado executivo (pendente)",
       "responsavel": "Helder / Fabricio",
-      "status": 0,
-      "inicio": "2026-06-17",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-05-30",
+      "fim": "2026-06-02",
       "anotacao": ""
     },
     {
       "numero": "6",
       "atividade": "Formalização da minuta contratual com a TEX",
       "responsavel": "Compras / PGR / Jurídico",
-      "status": 0,
-      "inicio": "2026-06-11",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-06-03",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "6.1",
       "atividade": "Validar minuta em Compras, PGR e Jurídico e enviar à TEX",
       "responsavel": "Compras / PGR / Jurídico",
-      "status": 0,
-      "inicio": "2026-06-11",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-06-03",
+      "fim": "2026-06-11",
       "anotacao": ""
     },
     {
       "numero": "6.2",
       "atividade": "Definir adesão da TEX ao programa de seguros",
       "responsavel": "Márcia / Fabrício",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-06-11",
-      "fim": "",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "7",
       "atividade": "Análise comparativa Frete Mínimo x Fracionado",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-06-18",
-      "fim": "2026-06-19",
+      "fim": "2026-07-20",
       "anotacao": ""
     },
     {
       "numero": "7.1",
       "atividade": "Comparar tabela do Frete Mínimo com a do Fracionado",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-06-18",
-      "fim": "2026-06-18",
+      "fim": "2026-06-30",
       "anotacao": ""
     },
     {
       "numero": "7.2",
       "atividade": "Registrar relatório de análise",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
-      "inicio": "2026-06-19",
-      "fim": "2026-06-19",
+      "inicio": "2026-07-01",
+      "fim": "2026-07-20",
       "anotacao": ""
     },
     {
       "numero": "8",
       "atividade": "Relatório final da Catalde e avaliação da efetividade",
       "responsavel": "Catalde",
-      "status": 0,
+      "status": 4,
       "inicio": "2026-07-29",
       "fim": "2026-08-28",
       "anotacao": ""
@@ -546,7 +546,7 @@
     {
       "numero": "9",
       "atividade": "Encerramento do projeto",
-      "responsavel": "A confirmar",
+      "responsavel": "Time Transportes",
       "status": 4,
       "inicio": "2026-08-28",
       "fim": "2026-08-28",
@@ -3153,7 +3153,7 @@
   "fonte": {
     "arquivo": "LOG-048 - Frete Mínimo (Deadline 24_05).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-048%20-%20Frete%20M%C3%ADnimo%20%28Deadline%2024_05%29.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:41:49-03:00"
+    "extraidoEm": "2026-12-08T09:14:33-03:00",
+    "excelModificadoEm": "2026-12-08T08:58:20-03:00"
   }
 }
