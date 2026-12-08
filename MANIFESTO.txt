@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 97
-Dados atualizados em: 2026-12-08T11:57:59-03:00
+Projetos JSON: 98
+Dados atualizados em: 2026-12-08T12:12:48-03:00
 
 Projetos:
 - LOG-001.json
@@ -30,6 +30,7 @@ Projetos:
 - LOG-027.json
 - LOG-029.json
 - LOG-030.json
+- LOG-031.json
 - LOG-032.json
 - LOG-034.json
 - LOG-035.json
@@ -101,6 +102,3 @@ Projetos:
 - LOG-114.json
 - LOG-115.json
 - LOG-116.json
-
-Arquivos com erro (não publicados):
-- LOG-031 - Ampliação da Ecobox.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-031 - Ampliação da Ecobox.xlsx'
