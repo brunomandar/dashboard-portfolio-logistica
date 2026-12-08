@@ -37,7 +37,7 @@
     {
       "numero": "01.",
       "atividade": "Registro e priorização da demanda no portfólio",
-      "responsavel": "Helder Silva / Bruno Mandar Silva",
+      "responsavel": "Helder Silva / Bruno Mandar",
       "status": 4,
       "inicio": "2026-05-11",
       "fim": "2026-05-11",
@@ -64,7 +64,7 @@
     {
       "numero": "04.",
       "atividade": "Ampliação do atendimento em 5 cidades do RS",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-15",
       "fim": "2026-06-15",
@@ -73,7 +73,7 @@
     {
       "numero": "05.",
       "atividade": "Avaliação e acompanhamento com maior frequência",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-23",
       "fim": "2026-07-17",
@@ -91,7 +91,7 @@
     {
       "numero": "07.",
       "atividade": "Validação semanal da operação (sem previsão de outras áreas)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-17",
       "fim": "2026-07-29",
@@ -100,7 +100,7 @@
     {
       "numero": "08.",
       "atividade": "Encerramento do projeto e atendimento da demanda",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-28",
       "fim": "2026-07-29",
@@ -111,7 +111,7 @@
     {
       "numero": "1",
       "atividade": "Registro e priorização da demanda no portfólio",
-      "responsavel": "Helder Silva / Bruno Mandar Silva",
+      "responsavel": "Helder Silva / Bruno Mandar",
       "status": 4,
       "inicio": "2026-05-11",
       "fim": "2026-05-11",
@@ -129,7 +129,7 @@
     {
       "numero": "1.2",
       "atividade": "Registrar o projeto na base e no controle do portfólio",
-      "responsavel": "Bruno Mandar Silva",
+      "responsavel": "Bruno Mandar",
       "status": 4,
       "inicio": "2026-05-11",
       "fim": "2026-05-11",
@@ -174,7 +174,7 @@
     {
       "numero": "3.1",
       "atividade": "Captar áreas de atendimento no RS",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-05-20",
       "fim": "2026-06-15",
@@ -186,7 +186,7 @@
       "responsavel": "Adriana",
       "status": 4,
       "inicio": "2026-05-20",
-      "fim": "",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
@@ -195,13 +195,13 @@
       "responsavel": "André",
       "status": 4,
       "inicio": "2026-05-20",
-      "fim": "",
+      "fim": "2026-06-15",
       "anotacao": ""
     },
     {
       "numero": "4",
       "atividade": "Ampliação do atendimento em 5 cidades do RS",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-15",
       "fim": "2026-06-15",
@@ -210,7 +210,7 @@
     {
       "numero": "5",
       "atividade": "Avaliação e acompanhamento com maior frequência",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-23",
       "fim": "2026-07-17",
@@ -219,7 +219,7 @@
     {
       "numero": "5.1",
       "atividade": "Estruturar avaliação com maior frequência (ex.: unificar regiões)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-23",
       "fim": "2026-07-17",
@@ -228,7 +228,7 @@
     {
       "numero": "5.2",
       "atividade": "Acompanhar a evolução da ampliação (acompanhamento solicitado pelo Fabrício)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-06-23",
       "fim": "2026-07-17",
@@ -264,7 +264,7 @@
     {
       "numero": "7",
       "atividade": "Validação semanal da operação (sem previsão de outras áreas)",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-17",
       "fim": "2026-07-29",
@@ -273,7 +273,7 @@
     {
       "numero": "8",
       "atividade": "Encerramento do projeto e atendimento da demanda",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-28",
       "fim": "2026-07-29",
@@ -282,7 +282,7 @@
     {
       "numero": "8.1",
       "atividade": "Atualizar o estágio do projeto para L5 no portfólio",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-28",
       "fim": "2026-07-28",
@@ -291,7 +291,7 @@
     {
       "numero": "8.2",
       "atividade": "Registrar a conclusão do projeto e a demanda atendida",
-      "responsavel": "A confirmar",
+      "responsavel": "Time transportes",
       "status": 4,
       "inicio": "2026-07-29",
       "fim": "2026-07-29",
@@ -2898,7 +2898,7 @@
   "fonte": {
     "arquivo": "LOG-058 - Migração do TELEVENDAS de correios para Expressa.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-058%20-%20Migra%C3%A7%C3%A3o%20do%20TELEVENDAS%20de%20correios%20para%20Expressa.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:47:43-03:00"
+    "extraidoEm": "2026-12-08T09:29:00-03:00",
+    "excelModificadoEm": "2026-12-08T09:19:44-03:00"
   }
 }
