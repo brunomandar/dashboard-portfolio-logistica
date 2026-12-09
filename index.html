@@ -939,6 +939,18 @@ body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){te
         <section class="hero" id="inicio">
           <span class="eyebrow">Gestão integrada do portfólio</span>
           <h1>Portfólio de Projetos<br>Logísticos</h1>
+          <div class="hero-docs" aria-label="Materiais de apoio">
+            <a class="hero-doc hero-doc--solid" href="materiais/Guia_Rapido_Preenchimento_Dashboard_Claro.png" target="_blank" rel="noopener" title="Abrir o Guia Rápido de Preenchimento (imagem de 1 página)">
+              <span class="hd-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></span>
+              <span class="hd-txt"><b>Guia rápido</b><small>Preenchimento em 1 página</small></span>
+              <span class="hd-arr" aria-hidden="true">→</span>
+            </a>
+            <a class="hero-doc hero-doc--ghost" href="materiais/Manual_Preenchimento_Dashboard_Portfolio_Logistica_Claro.pdf" target="_blank" rel="noopener" title="Abrir o Manual de Preenchimento completo (PDF)">
+              <span class="hd-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 1.5V9h5.5L13 3.5ZM8 13v1.6h8V13H8Zm0 3.4V18h6v-1.6H8Z"/></svg></span>
+              <span class="hd-txt"><b>Manual completo</b><small>Regras campo a campo · PDF</small></span>
+              <span class="hd-arr" aria-hidden="true">→</span>
+            </a>
+          </div>
         </section>
         <div class="notice"><b>Ambiente de avaliação visual:</b> números e projetos abaixo são exemplos para validar hierarquia, componentes e navegação.</div>
 
@@ -2934,6 +2946,38 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
 /* Filtros de seleção única (Ganho, Tipo, Tipo de Agenda): lista aberta como antes, da esquerda para a direita, com margem */
 .topbar .global-filter .sf-wrap>select{text-align:left!important;text-align-last:left!important}
 .topbar .global-filter .sf-wrap>select option{text-align:left;padding:6px 12px;font-size:13px}
+</style>
+<style id="hero-materiais">
+/* Botões da capa: Guia rápido e Manual completo */
+.hero .hero-docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;top:38px}
+.hero .hero-doc{display:inline-flex;align-items:center;gap:7px;min-width:150px;padding:4px 11px 4px 4px;border-radius:999px;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.hero .hero-doc:focus-visible{outline:3px solid rgba(225,47,32,.35);outline-offset:2px}
+.hero .hd-ico{flex:0 0 22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hero .hd-txt{display:flex;flex-direction:column;line-height:1.15;flex:1}
+.hero .hd-txt b{font-size:11px;font-weight:800;letter-spacing:.01em}
+.hero .hd-txt small{font-size:8.5px;margin-top:1px;opacity:.85}
+.hero .hd-arr{font-size:12px;font-weight:700;transition:transform .18s ease}
+.hero .hero-doc:hover{transform:translateY(-1px)}
+.hero .hero-doc:hover .hd-arr{transform:translateX(2px)}
+.hero .hero-doc--solid{color:#fff;background:linear-gradient(90deg,#530b03 0%,#a30000 55%,#e12f20 100%);box-shadow:0 5px 12px rgba(160,0,0,.26)}
+.hero .hero-doc--solid .hd-ico{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff}
+.hero .hero-doc--solid:hover{box-shadow:0 7px 15px rgba(160,0,0,.34)}
+.hero .hero-doc--ghost{color:#530b03;background:rgba(255,255,255,.85);border:1px solid #e12f20;box-shadow:0 4px 10px rgba(24,33,47,.08)}
+.hero .hero-doc--ghost .hd-ico{background:#e12f20;color:#fff}
+.hero .hero-doc--ghost .hd-txt small{color:#6b7280;opacity:1}
+.hero .hero-doc--ghost:hover{background:#fff;box-shadow:0 6px 13px rgba(225,47,32,.18)}
+@media(max-width:560px){.hero .hero-doc{min-width:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.hero .hero-doc,.hero .hd-arr{transition:none}}
+.hero .hd-ico svg{width:12px;height:12px}
+</style>
+<style id="ajuste-capa-e-setas">
+/* Capa: títulos levemente menores */
+.hero#inicio .eyebrow{font-size:11px}
+.hero#inicio h1{font-size:40px}
+/* Filtros de seleção única (Ganho, Tipo, Tipo de Agenda): mesmo "v" dos demais */
+.topbar .global-filter .sf-wrap>select{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:none!important}
+.topbar .global-filter .sf-wrap::after{content:"";position:absolute;right:11px;top:50%;width:6px;height:6px;border-right:1.6px solid #1f1f1f;border-bottom:1.6px solid #1f1f1f;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.topbar .global-filter .sf-wrap .sf-label{right:26px!important}
 </style>
 </body>
 </html>
