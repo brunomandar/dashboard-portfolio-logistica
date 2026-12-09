@@ -806,7 +806,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.1995
+      "resultado": 0.179
     },
     {
       "id": "LOG-009",
@@ -818,7 +818,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.2565
+      "resultado": 0.28170791166666664
     },
     {
       "id": "LOG-009",
@@ -1382,7 +1382,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.1995
+      "resultado": 0.179
     },
     {
       "id": "LOG-009",
@@ -1394,7 +1394,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.2565
+      "resultado": 0.28170791166666664
     },
     {
       "id": "LOG-009",
@@ -3285,7 +3285,7 @@
   "fonte": {
     "arquivo": "LOG-009 - Unificação da Malha (Single x CM).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-009%20-%20Unifica%C3%A7%C3%A3o%20da%20Malha%20%28Single%20x%20CM%29.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T15:39:12-03:00"
+    "extraidoEm": "2026-12-09T12:54:19-03:00",
+    "excelModificadoEm": "2026-12-09T12:36:55-03:00"
   }
 }
