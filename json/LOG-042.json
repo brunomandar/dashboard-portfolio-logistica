@@ -12,9 +12,9 @@
   "iniciativa": "Op. Logística",
   "pmo": "Mateus",
   "risco": "",
-  "status": "L0",
-  "situacao": "Planejado",
-  "prioridade": "P2",
+  "status": "L5",
+  "situacao": "Concluído",
+  "prioridade": "Congelado",
   "tipoAgenda": "Estratégica",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
@@ -3783,7 +3783,7 @@
   "fonte": {
     "arquivo": "LOG-042 - Agentes de IA para Monitorar a Cadeia (Prospecção).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-042%20-%20Agentes%20de%20IA%20para%20Monitorar%20a%20Cadeia%20%28Prospec%C3%A7%C3%A3o%29.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:41:34-03:00"
+    "extraidoEm": "2026-12-09T11:11:05-03:00",
+    "excelModificadoEm": "2026-12-09T11:05:49-03:00"
   }
 }

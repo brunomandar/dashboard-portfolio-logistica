@@ -11,9 +11,9 @@
   "inicioCaptura": "",
   "iniciativa": "Op. Transporte",
   "pmo": "Wagner",
-  "risco": "Médio",
+  "risco": "Baixo",
   "status": "L4",
-  "situacao": "Atenção",
+  "situacao": "Em execução",
   "prioridade": "P0",
   "tipoAgenda": "",
   "anoProjeto": "2026",
@@ -48,7 +48,7 @@
       "numero": "02.",
       "atividade": "MELHORIAS CRO",
       "responsavel": "TCIA",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-07-24",
       "fim": "2026-12-03",
       "anotacao": ""
@@ -57,7 +57,7 @@
       "numero": "03.",
       "atividade": "REQUISITOS MELHORIAS CRO",
       "responsavel": "Wagner/karolina",
-      "status": 54,
+      "status": 4,
       "inicio": "2026-06-01",
       "fim": "2026-07-24",
       "anotacao": ""
@@ -66,7 +66,7 @@
       "numero": "04.",
       "atividade": "HOMOLOGAÇÕES CRO",
       "responsavel": "Wagner/karolina",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-07-25",
       "fim": "2026-10-29",
       "anotacao": ""
@@ -84,7 +84,7 @@
       "numero": "06.",
       "atividade": "INTEGRAÇÃO WHATSAPP C/ CRO",
       "responsavel": "TCIA",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-07-06",
       "fim": "2026-09-02",
       "anotacao": ""
@@ -93,7 +93,7 @@
       "numero": "07.",
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "Wagner/karolina",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-08-04",
       "fim": "2026-09-02",
       "anotacao": ""
@@ -365,7 +365,7 @@
       "numero": "2.6",
       "atividade": "Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "TCIA",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-10-23",
       "fim": "2026-12-03",
       "anotacao": ""
@@ -374,7 +374,7 @@
       "numero": 3,
       "atividade": "REQUISITOS MELHORIAS CRO",
       "responsavel": "Wagner/karolina",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-06-01",
       "fim": "2026-07-24",
       "anotacao": ""
@@ -428,7 +428,7 @@
       "numero": "3.6",
       "atividade": "Requisito Integração do CARD \" confirmação de entrega\" no CRO",
       "responsavel": "Wagner/karolina",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-07-20",
       "fim": "2026-07-24",
       "anotacao": ""
@@ -527,7 +527,7 @@
       "numero": 6,
       "atividade": "INTEGRAÇÃO WHATSAPP C/ CRO",
       "responsavel": "TCIA",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-07-06",
       "fim": "2026-09-02",
       "anotacao": ""
@@ -3619,7 +3619,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-08T08:10:45-03:00",
-    "excelModificadoEm": "2026-12-07T18:07:58-03:00"
+    "extraidoEm": "2026-12-09T11:30:49-03:00",
+    "excelModificadoEm": "2026-12-09T11:20:10-03:00"
   }
 }
