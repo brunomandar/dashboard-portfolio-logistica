@@ -178,7 +178,7 @@
       "numero": "16.",
       "atividade": "Plano finalizado (Contrato)",
       "responsavel": "Compras/Log/Mck",
-      "status": 1,
+      "status": 0,
       "inicio": "2026-12-15",
       "fim": "2026-12-23",
       "anotacao": ""
@@ -1187,6 +1187,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-08",
+      "acoes": "Mck: realziar nova analise do BID com a exclusão da MCTECH E IBL trazendo os novos cenários e saving",
+      "detalhe": "Foi realizada conversa com a Mckinsey sobre a exclusão da MCTECH e da IBL , em susbtituição a essas duas será incluida nos finalistas a PRESTEX. Mck estima entregar novos cenários na sexta feira 11/12"
+    },
+    {
       "data": "2026-12-07",
       "acoes": "Compras : Atender solicitação Edgar Ribeiro (e-mail)",
       "detalhe": "Diretoria : \"Após reunião com o Rolando, foi orientado não seguir com a MC Tech/Cabral, devido ao elevado risco identificado. Adicionalmente, foi solicitada uma simulação sem a IBL, considerando as dificuldades financeiras apresentadas pela transportadora neste final de ano\""
@@ -1377,7 +1382,7 @@
       "detalhe": "Aqui foi colocado a mesa qual seria o foco do BID"
     }
   ],
-  "statusProjeto": "04/12/2026 - Chamado 47305  parametrização tabela expressa + iniciativas TMS - Previsão de conclusão 14/12\n02/12/2026 - Compras  e-mail com as consideraçoes  fechamento do BID \n30/11/2026 - Mck : Dispobilizada a lista com as transportadoras finalistas\n Catalde : disponibilizou via e-mail o descritivo de precificação de frete solcitado por compras\n27/11/2026- O R4 foi concluído conforme o cronograma estabelecido. Como próximas etapas, o processo seguirá para avaliação e aprovação pelo Comitê de Risco, seguido da validação formal pela Mesa de Compras.\nCompras: Agendar comitê para avaliação de IBL e Cabral antes do fechamento do BID.\nCompras: Antecipar minuta contratual para novas transportadoras.\nMCK: Comparar tabela Expressa x Convencional, avaliando SLA e custo.\nMCK: Recalcular tabelas FTL e LTL para eliminar overlaps.\n\n25/11/2026-  Chamado 47260  aterado para o chamado 47305\n18/11/26 - Aguradando devolutiva da consultoria para R4 - cotação\n17/11/26 - Logistica Iniciativas TMS - Chamado 47260 aberto para parametrização do novo fluxo de cotação mais tabela expressa/CV\n                       - Logistica Iniciativas TMS , apresentar fluxo revisado cotação/CV\nFluxo aprovado pelo Alex Lencione, com abertura do chamado condicionada à conclusão dos requisitos.\n A entrega incluirá comunicado, orientações no TMS e FAQ sobre o novo processo.\n06/11 - Logistica/Mck/Compras: Pipeline de iniciativas logísticas e BID de Fretes de Engenharia\n R4 enviada para 14 fornecedores. Definido cenário alvo com 8 fornecedores, saving estimado em R$ 12,5 MM, cobertura nacional e direcionamento automático do TMS para o menor frete.\n03/11 - Logistica: Reunião Transporte/Catalde\n Definidas regras para Canal Vermelho, Entregas Expressas, Necessidades Especiais e Cotações, priorizando a menor alternativa de custo sugerida pelo TMS.    \n03/11 - Logistica: Reunião Transporte/Catalde (Próximos Passos)\n Atualizar fluxo conforme definições da reunião, posicionar exceções como caminhos alternativos e abrir chamado para desenvolvimento sistêmico.\n30/10 - Mck: Agenda Checkpoint Executivo\n BID de Engenharia apresentou potencial de saving de R$ 12,5 MM. Avaliada necessidade de nova rodada de negociação para rotas estratégicas e garantia de cobertura nacional.\n30/10 - Mck: Agenda Checkpoint Executivo (Tema Transportadores)\n Iniciada revisão da short list de transportadores, incluindo análise de permanência, risco operacional e validação dos parceiros estratégicos.\n29/10 - Logistica: Iniciativas TMS, Construir fluxo cotação/CV\n Fluxo de Cotação e Canal Vermelho concluído e preparado para validação final da gestão e abertura do desenvolvimento.",
+  "statusProjeto": "08/12/2026 - Por definição da diretoria foram excluidas 2 transportadoras do BID Enganharia (MCTECH e IBL) será incluida uma nova transportadora (Prestex) e a Mckinsey fará a analise dos novos cenários e novo saving\n04/12/2026 - Chamado 47305  parametrização tabela expressa + iniciativas TMS - Previsão de conclusão 14/12\n02/12/2026 - Compras  e-mail com as consideraçoes  fechamento do BID \n30/11/2026 - Mck : Dispobilizada a lista com as transportadoras finalistas\n Catalde : disponibilizou via e-mail o descritivo de precificação de frete solcitado por compras\n27/11/2026- O R4 foi concluído conforme o cronograma estabelecido. Como próximas etapas, o processo seguirá para avaliação e aprovação pelo Comitê de Risco, seguido da validação formal pela Mesa de Compras.\nCompras: Agendar comitê para avaliação de IBL e Cabral antes do fechamento do BID.\nCompras: Antecipar minuta contratual para novas transportadoras.\nMCK: Comparar tabela Expressa x Convencional, avaliando SLA e custo.\nMCK: Recalcular tabelas FTL e LTL para eliminar overlaps.\n\n25/11/2026-  Chamado 47260  aterado para o chamado 47305\n18/11/26 - Aguradando devolutiva da consultoria para R4 - cotação\n17/11/26 - Logistica Iniciativas TMS - Chamado 47260 aberto para parametrização do novo fluxo de cotação mais tabela expressa/CV\n                       - Logistica Iniciativas TMS , apresentar fluxo revisado cotação/CV\nFluxo aprovado pelo Alex Lencione, com abertura do chamado condicionada à conclusão dos requisitos.\n A entrega incluirá comunicado, orientações no TMS e FAQ sobre o novo processo.\n06/11 - Logistica/Mck/Compras: Pipeline de iniciativas logísticas e BID de Fretes de Engenharia\n R4 enviada para 14 fornecedores. Definido cenário alvo com 8 fornecedores, saving estimado em R$ 12,5 MM, cobertura nacional e direcionamento automático do TMS para o menor frete.\n03/11 - Logistica: Reunião Transporte/Catalde\n Definidas regras para Canal Vermelho, Entregas Expressas, Necessidades Especiais e Cotações, priorizando a menor alternativa de custo sugerida pelo TMS.    \n03/11 - Logistica: Reunião Transporte/Catalde (Próximos Passos)\n Atualizar fluxo conforme definições da reunião, posicionar exceções como caminhos alternativos e abrir chamado para desenvolvimento sistêmico.\n30/10 - Mck: Agenda Checkpoint Executivo\n BID de Engenharia apresentou potencial de saving de R$ 12,5 MM. Avaliada necessidade de nova rodada de negociação para rotas estratégicas e garantia de cobertura nacional.\n30/10 - Mck: Agenda Checkpoint Executivo (Tema Transportadores)\n Iniciada revisão da short list de transportadores, incluindo análise de permanência, risco operacional e validação dos parceiros estratégicos.\n29/10 - Logistica: Iniciativas TMS, Construir fluxo cotação/CV\n Fluxo de Cotação e Canal Vermelho concluído e preparado para validação final da gestão e abertura do desenvolvimento.",
   "financeiro": [
     {
       "id": "LOG-010.1",
@@ -3976,7 +3981,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-12-07T10:48:29-03:00",
-    "excelModificadoEm": "2026-12-07T10:34:20-03:00"
+    "extraidoEm": "2026-12-09T08:13:51-03:00",
+    "excelModificadoEm": "2026-12-08T18:27:01-03:00"
   }
 }

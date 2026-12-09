@@ -104,18 +104,18 @@
       "numero": "08.",
       "atividade": "Envio da RFP ao mercado",
       "responsavel": "Compras/McK",
-      "status": "1900-01-01",
+      "status": "1900-01-03",
       "inicio": "2026-12-04",
-      "fim": "2026-12-04",
-      "anotacao": ""
+      "fim": "2026-12-11",
+      "anotacao": "04/12/26"
     },
     {
       "numero": "09.",
       "atividade": "Deadline envio RFP Round 1",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2026-12-07",
-      "fim": "2026-12-18",
+      "inicio": "2026-12-14",
+      "fim": "2026-12-25",
       "anotacao": ""
     },
     {
@@ -123,8 +123,8 @@
       "atividade": "Deadline envio RFP Round 2",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2026-12-21",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-28",
+      "fim": "2027-01-06",
       "anotacao": ""
     },
     {
@@ -132,8 +132,8 @@
       "atividade": "Equalização Round Round 2",
       "responsavel": "Mck",
       "status": "1900-01-01",
-      "inicio": "2026-12-31",
-      "fim": "2027-01-06",
+      "inicio": "2027-01-07",
+      "fim": "2027-01-13",
       "anotacao": ""
     },
     {
@@ -141,8 +141,8 @@
       "atividade": "Deadline envio RFP Round 3",
       "responsavel": "Compras/McK",
       "status": 0,
-      "inicio": "2027-01-07",
-      "fim": "2027-01-18",
+      "inicio": "2027-01-14",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -150,8 +150,8 @@
       "atividade": "Equalização Round Round 3",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2027-01-19",
-      "fim": "2027-01-25",
+      "inicio": "2027-01-26",
+      "fim": "2027-02-01",
       "anotacao": ""
     },
     {
@@ -159,8 +159,8 @@
       "atividade": "Round Final de Negociações",
       "responsavel": "Compras/Log",
       "status": "1900-01-01",
-      "inicio": "2027-01-26",
-      "fim": "2027-02-08",
+      "inicio": "2027-02-02",
+      "fim": "2027-02-15",
       "anotacao": ""
     },
     {
@@ -168,8 +168,8 @@
       "atividade": "Equalização Round Round Final",
       "responsavel": "Compras/Log/Mck",
       "status": "1900-01-01",
-      "inicio": "2027-02-09",
-      "fim": "2027-02-15",
+      "inicio": "2027-02-16",
+      "fim": "2027-02-22",
       "anotacao": ""
     },
     {
@@ -177,8 +177,8 @@
       "atividade": "Plano finalizado (contrato)",
       "responsavel": "Compras/Log/Mck",
       "status": "1900-01-01",
-      "inicio": "2027-02-16",
-      "fim": "2027-03-03",
+      "inicio": "2027-02-23",
+      "fim": "2027-03-10",
       "anotacao": ""
     },
     {
@@ -349,18 +349,18 @@
       "numero": 8,
       "atividade": "Envio da RFP ao mercado",
       "responsavel": "Compras/McK",
-      "status": "1900-01-01",
+      "status": "1900-01-03",
       "inicio": "2026-12-04",
-      "fim": "2026-12-04",
-      "anotacao": ""
+      "fim": "2026-12-11",
+      "anotacao": "04/12/26"
     },
     {
       "numero": 9,
       "atividade": "Deadline envio RFP Round 1",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2026-12-07",
-      "fim": "2026-12-18",
+      "inicio": "2026-12-14",
+      "fim": "2026-12-25",
       "anotacao": ""
     },
     {
@@ -368,8 +368,8 @@
       "atividade": "Deadline envio RFP Round 2",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2026-12-21",
-      "fim": "2026-12-30",
+      "inicio": "2026-12-28",
+      "fim": "2027-01-06",
       "anotacao": ""
     },
     {
@@ -377,8 +377,8 @@
       "atividade": "Equalização Round Round 2",
       "responsavel": "Mck",
       "status": "1900-01-01",
-      "inicio": "2026-12-31",
-      "fim": "2027-01-06",
+      "inicio": "2027-01-07",
+      "fim": "2027-01-13",
       "anotacao": ""
     },
     {
@@ -386,8 +386,8 @@
       "atividade": "Deadline envio RFP Round 3",
       "responsavel": "Compras/McK",
       "status": 0,
-      "inicio": "2027-01-07",
-      "fim": "2027-01-18",
+      "inicio": "2027-01-14",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -395,8 +395,8 @@
       "atividade": "Equalização Round Round 3",
       "responsavel": "Compras/McK",
       "status": "1900-01-01",
-      "inicio": "2027-01-19",
-      "fim": "2027-01-25",
+      "inicio": "2027-01-26",
+      "fim": "2027-02-01",
       "anotacao": ""
     },
     {
@@ -404,8 +404,8 @@
       "atividade": "Round Final de Negociações",
       "responsavel": "Compras/Log",
       "status": "1900-01-01",
-      "inicio": "2027-01-26",
-      "fim": "2027-02-08",
+      "inicio": "2027-02-02",
+      "fim": "2027-02-15",
       "anotacao": ""
     },
     {
@@ -413,8 +413,8 @@
       "atividade": "Equalização Round Round Final",
       "responsavel": "Compras/Log/Mck",
       "status": "1900-01-01",
-      "inicio": "2027-02-09",
-      "fim": "2027-02-15",
+      "inicio": "2027-02-16",
+      "fim": "2027-02-22",
       "anotacao": ""
     },
     {
@@ -422,8 +422,8 @@
       "atividade": "Plano finalizado (contrato)",
       "responsavel": "Compras/Log/Mck",
       "status": "1900-01-01",
-      "inicio": "2027-02-16",
-      "fim": "2027-03-03",
+      "inicio": "2027-02-23",
+      "fim": "2027-03-10",
       "anotacao": ""
     },
     {
@@ -1149,6 +1149,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-08",
+      "acoes": "Logistica: Verificar andamento da SR",
+      "detalhe": "Tivemos uma conversa com o Bruno da Mckinsey ele informou que Compras está aguardando a aprovação da SR para liberar o processo e disparar a RFP ao mercado"
+    },
+    {
       "data": "2026-12-02",
       "acoes": "Compras : Compartilhar documentação e também vai convida-los para os dois BID, ecommerce e expressa",
       "detalhe": "Reunião com a Lalamove\nA reunião de 02/12 com a Lalamove teve como objetivo apresentar os escopos dos BIDs de Expressa/SIM Cards e E-commerce, esclarecendo requisitos operacionais, sistêmicos e de gerenciamento de riscos. Foram discutidos os modelos de atendimento.\nA Lalamove destacou algumas limitações para atuar no modelo atual de entrega expressa de SIM Cards:\nA operação atual não prevê estoque de clientes, e os motoristas realizam apenas coletas e entregas. Portanto, manter os chips da Claro com os entregadores por períodos prolongados exigiria uma estrutura operacional específica.\n Porém o Igor   demonstrou muito mais aderência ao segundo modelo."
@@ -1214,7 +1219,7 @@
       "detalhe": "1-Reinião com gestão de riscos \n2- Primeira revisão do Sow e da RFP\n3 - Fechamento da lista de fornecedores"
     }
   ],
-  "statusProjeto": "02/12/2026: Alinhamento técnico-comercial com a Lalamove para preparação das propostas.\n01/12/2026: Alinhamento técnico-comercial com a Loggi para preparação das propostas.\n06/11/2026 -  Logistica/Mck/Compras :Pipeline de iniciativas logísticas - Compras Informou que foram mapeados 138 fornecedores, incluindo operadores de entregas rápidas, aplicativos e empresas especializadas.\nA RFI foi enviada aos 138 fornecedores, com prazo de retorno até a sexta-feira seguinte.\nO processo seguirá uma dinâmica semelhante à utilizada no BID de Engenharia:\n26/10/2026:  Concluído a revisão do SOW de transportes\n23/10/2026: Envio da RFI para o mercado\n21/10/2026: Chegamos a conclusão que o BID da Expressa deverá ser segmentado em 2 dois documentos em processos distintos, para não termos impactos nas despesas.\n12/10/2026: Elaboração do SOW preliminar para contratação\n10/09/2026: Envio do baseline da expressa para o time McKinsey",
+  "statusProjeto": "08/12/2026: Compras está aguardando aprovação da SR para lançar RFP ao mercado\n02/12/2026: Alinhamento técnico-comercial com a Lalamove para preparação das propostas.\n01/12/2026: Alinhamento técnico-comercial com a Loggi para preparação das propostas.\n06/11/2026 -  Logistica/Mck/Compras :Pipeline de iniciativas logísticas - Compras Informou que foram mapeados 138 fornecedores, incluindo operadores de entregas rápidas, aplicativos e empresas especializadas.\nA RFI foi enviada aos 138 fornecedores, com prazo de retorno até a sexta-feira seguinte.\nO processo seguirá uma dinâmica semelhante à utilizada no BID de Engenharia:\n26/10/2026:  Concluído a revisão do SOW de transportes\n23/10/2026: Envio da RFI para o mercado\n21/10/2026: Chegamos a conclusão que o BID da Expressa deverá ser segmentado em 2 dois documentos em processos distintos, para não termos impactos nas despesas.\n12/10/2026: Elaboração do SOW preliminar para contratação\n10/09/2026: Envio do baseline da expressa para o time McKinsey",
   "financeiro": [
     {
       "id": "LOG-010.2",
@@ -3813,7 +3818,7 @@
   "fonte": {
     "arquivo": "LOG-010.2 - BID Transportes - Expressa.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.2%20-%20BID%20Transportes%20-%20Expressa.xlsx?web=1",
-    "extraidoEm": "2026-12-08T12:12:48-03:00",
-    "excelModificadoEm": "2026-12-03T09:27:40-03:00"
+    "extraidoEm": "2026-12-09T08:13:51-03:00",
+    "excelModificadoEm": "2026-12-08T18:13:39-03:00"
   }
 }
