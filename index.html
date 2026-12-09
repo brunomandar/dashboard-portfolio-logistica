@@ -780,6 +780,37 @@ body #portfolio table th:nth-child(13),body #portfolio table td:nth-child(13),
 body #portfolio table th:nth-child(14),body #portfolio table td:nth-child(14),
 body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){text-align:center!important}
 </style>
+<style id="notificacoes-sino">
+/* Sino de notificações + botão "Atualizar dados" no canto direito */
+.global-header{padding-right:18px}
+.global-header .update-stack{align-items:flex-end!important;margin-left:4px}
+.global-header .update-stack .updated{text-align:right!important;white-space:nowrap!important}
+.global-header .update-stack .btn-atualizar-dashboard{margin-left:0}
+.ntf-bell{position:relative;flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0 2px;border:0;border-radius:50%;background:transparent;color:#fff;cursor:pointer;transition:background .2s}
+.ntf-bell:hover,.ntf-bell[aria-expanded="true"]{background:rgba(255,255,255,.15)}
+.ntf-bell:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ntf-bell.has-unread svg{animation:ntfShake 1.6s ease-in-out 1}
+.ntf-badge{position:absolute;top:1px;right:0;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#ffc000;color:#3a0000;border:2px solid #c9181d;font-size:9px;font-weight:800;line-height:13px;text-align:center;box-sizing:border-box}
+.ntf-badge[hidden]{display:none}
+@keyframes ntfShake{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-14deg)}50%{transform:rotate(0)}}
+.ntf-panel{position:fixed;z-index:1000;display:none;max-height:min(70vh,560px);overflow:hidden;flex-direction:column;background:#fff;color:#1f1f1f;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.05)}
+.ntf-panel.show{display:flex}
+.ntf-head{padding:14px 16px 10px;border-bottom:1px solid #eef0f3}
+.ntf-head b{display:block;font-size:17px;font-weight:800;color:#111}
+.ntf-head small{display:block;margin-top:2px;font-size:11px;color:#8a8f98}
+.ntf-list{overflow-y:auto;padding:6px;scrollbar-width:thin}
+.ntf-item{position:relative;display:flex;align-items:center;gap:10px;padding:10px 28px 10px 10px;border-radius:9px}
+.ntf-item:hover{background:#f4f5f7}
+.ntf-item.unread{background:#fdecec}
+.ntf-icon{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:#da291c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}
+.ntf-text{min-width:0}
+.ntf-text b{display:block;font-size:12.5px;font-weight:600;line-height:1.3;color:#111}
+.ntf-text small{display:block;margin-top:3px;font-size:11px;color:#a0a5ad;font-weight:400}
+.ntf-dot{position:absolute;right:10px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#da291c}
+.ntf-empty{padding:22px 14px;text-align:center;font-size:12px;color:#8a8f98}
+@media (prefers-reduced-motion:reduce){.ntf-bell.has-unread svg{animation:none}}
+.global-filter > label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
 </head>
 <body>
   <header class="global-header">
@@ -823,11 +854,11 @@ body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){te
         <div class="global-filter"><label for="filterStatus">Estágio</label><select id="filterStatus" onchange="applyGlobalFilters()"><option value="">Todos</option><option>L0</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></div>
         <div class="global-filter"><label for="filterPrioridade">Prioridade</label><select id="filterPrioridade" onchange="applyGlobalFilters()"><option value="">Todas</option><option>P0</option><option>P1</option><option>P2</option><option>Congelado</option><option>Cancelado</option><option>Concluído</option></select></div>
         <div class="global-filter"><label for="filterRisco">Risco</label><select id="filterRisco" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Alto</option><option>Médio</option><option>Baixo</option></select></div>
-        <div class="global-filter"><label for="filterGanho">Ganho do Projeto</label><select id="filterGanho" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Qualitativo</option><option>Quantitativo</option></select></div>
+        <div class="global-filter"><label for="filterGanho" title="Ganho do Projeto">Ganho</label><select id="filterGanho" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Qualitativo</option><option>Quantitativo</option></select></div>
         <div class="global-filter"><label for="filterTipo">Tipo</label><select id="filterTipo" onchange="applyGlobalFilters()"><option value="">Todos</option><option>Capex</option><option>Opex</option></select></div>
         <div class="global-filter"><label for="filterIniciativa">Iniciativa</label><select id="filterIniciativa" onchange="applyGlobalFilters()"><option value="">Todas</option></select></div>
         <div class="global-filter"><label for="filterPontoFocal">Ponto focal</label><select id="filterPontoFocal" onchange="applyGlobalFilters()"><option value="">Todos</option></select></div>
-        <div class="global-filter"><label for="filterFocalAcomp">Focal acompanhamento</label><select id="filterFocalAcomp" onchange="applyGlobalFilters()"><option value="">Todos</option></select></div>
+        <div class="global-filter"><label for="filterFocalAcomp" title="Focal acompanhamento">Focal acomp.</label><select id="filterFocalAcomp" onchange="applyGlobalFilters()"><option value="">Todos</option></select></div>
         <div class="global-filter"><label for="filterAgenda">Tipo de Agenda</label><select id="filterAgenda" onchange="applyGlobalFilters()"><option value="">Todas</option><option>Estratégica</option><option>Geral</option></select></div>
       </section>
     </header>
@@ -2887,5 +2918,22 @@ svg.fin-chart{width:100%!important;height:auto!important;margin-top:4px!importan
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 })();
 </script>
+<style id="filtros-duas-fileiras">
+/* Filtros em duas fileiras de 6, mais finos, com o nome dentro da caixa (mesma altura reservada da barra) */
+@media(min-width:1201px){
+  .topbar>.global-filters{grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-template-rows:repeat(2,22px);gap:5px 10px!important;padding:4px 0!important;align-content:center}
+}
+.topbar .global-filter{flex-direction:row!important;align-items:center;gap:0!important;height:22px;background:#fff;border:1px solid var(--line,#e3e5e8);border-radius:8px;min-width:0}
+.topbar .global-filter:focus-within{border-color:#df3232;box-shadow:0 0 0 3px rgba(223,50,50,.12)}
+.topbar .global-filter>label{flex:0 0 auto;max-width:48%;padding:0 6px 0 10px;font-size:8px!important;line-height:1!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.topbar .global-filter>select,.topbar .global-filter>.mf-box,.topbar .global-filter>.sf-wrap{flex:1 1 auto;min-width:0}
+.topbar .global-filter select,.topbar .global-filter .mf-trigger{height:20px!important;border:0!important;box-shadow:none!important;background-color:transparent!important;border-radius:8px!important;font-size:11px!important;padding-left:2px!important;text-align:right}
+.topbar .global-filter select{text-align-last:right}
+.topbar .global-filter .mf-trigger{padding-right:26px!important}
+.topbar .global-filter .sf-label{left:2px!important;text-align:right}
+/* Filtros de seleção única (Ganho, Tipo, Tipo de Agenda): lista aberta como antes, da esquerda para a direita, com margem */
+.topbar .global-filter .sf-wrap>select{text-align:left!important;text-align-last:left!important}
+.topbar .global-filter .sf-wrap>select option{text-align:left;padding:6px 12px;font-size:13px}
+</style>
 </body>
 </html>

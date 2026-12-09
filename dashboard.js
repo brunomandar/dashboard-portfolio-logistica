@@ -430,14 +430,134 @@ window.DASHBOARD_SHOW_META = true;
     const updateDate = state.updatedAt || new Date();
     const dateLabel = new Intl.DateTimeFormat('pt-BR').format(updateDate);
     const timeLabel = new Intl.DateTimeFormat('pt-BR', { hour: '2-digit', minute: '2-digit' }).format(updateDate);
+    const shortDateLabel = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: '2-digit', year: '2-digit' }).format(updateDate);
     const meta = $('.hero-meta');
     if (meta) meta.innerHTML = `<div><b>2026–2027</b>Período do roadmap</div><div><b>${esc(dateLabel)}</b>Última atualização</div><div><b>${esc(topArea)}</b>Gerência predominante</div>`;
     const notice = $('.notice');
     if (notice) notice.style.display = 'none'; // barra "Dados integrados" removida
     const updated = $('.updated');
-    if (updated) updated.textContent = `${state.projects.length} projeto(s) • ${state.loadMode}${state.failedFiles ? ` • ${state.failedFiles} falha(s)` : ''} • ${dateLabel} ${timeLabel}`;
+    if (updated) updated.textContent = `${state.projects.length} projeto(s) • ${shortDateLabel} • ${timeLabel}`;
     const sideFoot = $('.side-foot');
     if (sideFoot) sideFoot.innerHTML = `Dashboard integrado<br>${state.projects.length} projeto(s) disponível(is).`;
+    renderNotifications();
+  }
+
+  // ===== Notificações (sino): projetos sem atualização no "Status do Projeto" há 8 dias ou mais =====
+  // Leitura fica só em memória: ao dar F5 as notificações voltam como não lidas.
+  // Um projeto sai da lista quando ganha uma nova data no "Status do Projeto" (menos de 8 dias).
+  const NOTIF_DIAS = 10;
+  const notifRead = new Set();
+  let notifItems = [];
+  function notifDaysSince(iso) {
+    const match = clean(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!match) return null;
+    const then = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.round((today - then) / 86400000);
+  }
+  function staleProjects() {
+    return arrayOf(state.projects)
+      .filter(project => !isInactive(project) && !['L4', 'L5'].includes(clean(project.status).toUpperCase()) && !/^(concluid|cancelad)/.test(clean(project.prioridade).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()))
+      .map(project => {
+        const last = projectTimeline(project)[0]?.data || '';
+        const dias = notifDaysSince(last);
+        return { id: clean(project.id), projeto: clean(project.projeto), focal: clean(first(project, ['pmo', 'focalAcompanhamento'])), last, dias };
+      })
+      .filter(item => item.dias !== null && item.dias >= NOTIF_DIAS)
+      .sort((a, b) => b.dias - a.dias || idNumber(a.id) - idNumber(b.id));
+  }
+  const notifKey = item => `${item.id}|${item.last}`;
+  function mountNotifBell() {
+    const stack = $('.update-stack');
+    if (!stack) return null;
+    let bell = $('#btnNotificacoes');
+    if (!bell) {
+      bell = document.createElement('button');
+      bell.type = 'button';
+      bell.id = 'btnNotificacoes';
+      bell.className = 'ntf-bell';
+      bell.setAttribute('aria-haspopup', 'true');
+      bell.setAttribute('aria-expanded', 'false');
+      bell.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg><span class="ntf-badge" hidden></span>';
+      bell.addEventListener('click', event => { event.stopPropagation(); toggleNotifPanel(); });
+    }
+    // Sempre imediatamente antes do bloco "Atualizar dados" (fica entre "Nova demanda" e o botão)
+    const place = () => { if (bell.nextElementSibling !== stack) stack.parentNode.insertBefore(bell, stack); };
+    place();
+    if (!bell.dataset.ntfObserved) {
+      bell.dataset.ntfObserved = '1';
+      new MutationObserver(place).observe(stack.parentNode, { childList: true });
+    }
+    return bell;
+  }
+  function notifPanel() {
+    let panel = $('#ntfPanel');
+    if (panel) return panel;
+    panel = document.createElement('div');
+    panel.id = 'ntfPanel';
+    panel.className = 'ntf-panel';
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-label', 'Notificações');
+    panel.addEventListener('click', event => event.stopPropagation());
+    document.body.appendChild(panel);
+    document.addEventListener('click', () => closeNotifPanel());
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeNotifPanel(); });
+    window.addEventListener('resize', positionNotifPanel);
+    window.addEventListener('scroll', positionNotifPanel, true);
+    return panel;
+  }
+  function positionNotifPanel() {
+    const panel = $('#ntfPanel'), bell = $('#btnNotificacoes');
+    if (!panel || !bell || !panel.classList.contains('show')) return;
+    const rect = bell.getBoundingClientRect();
+    const width = Math.min(380, window.innerWidth - 16);
+    panel.style.width = `${width}px`;
+    panel.style.top = `${Math.round(rect.bottom + 10)}px`;
+    panel.style.left = `${Math.round(Math.max(8, Math.min(rect.right - width + 18, window.innerWidth - width - 8)))}px`;
+  }
+  function renderNotifPanel(unreadKeys) {
+    const panel = notifPanel();
+    const list = notifItems.length
+      ? notifItems.map(item => `<div class="ntf-item${unreadKeys.has(notifKey(item)) ? ' unread' : ''}"><div class="ntf-icon">!</div><div class="ntf-text"><b>${esc(item.id)} · ${esc(item.projeto || 'Projeto sem nome')} · ${esc(item.focal || 'Focal não informado')}</b><small>Sem atualização há ${item.dias} dias</small></div>${unreadKeys.has(notifKey(item)) ? '<i class="ntf-dot"></i>' : ''}</div>`).join('')
+      : '<div class="ntf-empty">Nenhum projeto sem atualização há 8 dias ou mais.</div>';
+    panel.innerHTML = `<div class="ntf-head"><b>Notificações</b><small>Projetos sem atualização no Status do Projeto há ${NOTIF_DIAS} dias ou mais</small></div><div class="ntf-list">${list}</div>`;
+  }
+  function updateNotifBadge() {
+    const bell = mountNotifBell();
+    if (!bell) return;
+    const unread = notifItems.filter(item => !notifRead.has(notifKey(item))).length;
+    const badge = bell.querySelector('.ntf-badge');
+    if (badge) { badge.hidden = !unread; badge.textContent = unread > 99 ? '99+' : String(unread); }
+    bell.classList.toggle('has-unread', unread > 0);
+    bell.title = unread ? `${unread} notificação(ões) não lida(s)` : 'Notificações';
+    bell.setAttribute('aria-label', bell.title);
+  }
+  function openNotifPanel() {
+    const panel = notifPanel();
+    const unreadKeys = new Set(notifItems.map(notifKey).filter(key => !notifRead.has(key)));
+    renderNotifPanel(unreadKeys);
+    panel.classList.add('show');
+    $('#btnNotificacoes')?.setAttribute('aria-expanded', 'true');
+    positionNotifPanel();
+    // Ao abrir, marca tudo como lido (o destaque só aparece nesta abertura)
+    unreadKeys.forEach(key => notifRead.add(key));
+    updateNotifBadge();
+  }
+  function closeNotifPanel() {
+    const panel = $('#ntfPanel');
+    if (!panel || !panel.classList.contains('show')) return;
+    panel.classList.remove('show');
+    $('#btnNotificacoes')?.setAttribute('aria-expanded', 'false');
+  }
+  function toggleNotifPanel() {
+    if ($('#ntfPanel')?.classList.contains('show')) closeNotifPanel(); else openNotifPanel();
+  }
+  function renderNotifications() {
+    notifItems = staleProjects();
+    updateNotifBadge();
+    const panel = $('#ntfPanel');
+    if (panel && panel.classList.contains('show')) renderNotifPanel(new Set());
   }
 
   function renderKpis(projects) {
