@@ -17,12 +17,24 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#2b2b2b;color:#fff;min-h
 .dl i{display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#e12f20;color:#fff}
 .wrap{display:flex;justify-content:center;padding:20px}
 .wrap img{display:block;max-width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.45);background:#fff}
-@media(prefers-reduced-motion:reduce){.dl{transition:none}}
+.bar-left{display:flex;align-items:center;gap:14px;min-width:0}
+.back{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;padding:4px 12px 4px 4px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);font-size:12px;font-weight:800;text-decoration:none;transition:transform .18s ease,background .18s ease}
+.back:hover{transform:translateY(-1px);background:rgba(255,255,255,.24)}
+.back:focus-visible{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+.back i{display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#fff;color:#a30000}
+@media(max-width:560px){.bar h1{display:none}}
+@media(prefers-reduced-motion:reduce){.dl,.back{transition:none}}
 </style>
 </head>
 <body>
 <header class="bar">
-  <h1>Guia Rápido de Preenchimento<small>Dashboard do Portfólio de Logística</small></h1>
+  <div class="bar-left">
+    <a class="back" href="../index.html" title="Voltar ao Dashboard do Portfólio de Logística">
+      <i aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20v-2Z"/></svg></i>
+      Voltar ao dashboard
+    </a>
+    <h1>Guia Rápido de Preenchimento<small>Dashboard do Portfólio de Logística</small></h1>
+  </div>
   <a class="dl" id="btnDownload" href="Guia_Rapido_Preenchimento_Dashboard_Claro.png" download="Guia_Rapido_Preenchimento_Dashboard_Claro.png" title="Baixar a imagem do Guia Rápido (PNG)">
     <i aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path fill="currentColor" d="M11 3h2v10.2l3.6-3.6L18 11l-6 6-6-6 1.4-1.4 3.6 3.6V3Zm-6 16h14v2H5v-2Z"/></svg></i>
     Baixar imagem
