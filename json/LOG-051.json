@@ -1193,7 +1193,7 @@
       "detalhe": "MKT ( Nathan) validandando informações do multi com previsão para 12.11"
     }
   ],
-  "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes identificados na primeira bateria de testes  e a necessidade de uma segunda bateria de testes\n08/12- Finalizado  aolicações de outros Filtros pontuados nos testes aplicados pelo Nathan\n30/11- Finalização da primeira fase dos teste e apontamento de ajustes a serem realizados no dashbord\n17/11- Incio da primeira fase de teste\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.",
+  "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes identificados na primeira bateria de testes  e a necessidade de uma segunda bateria de testes\n08/12- Finalizado  aolicações de outros Filtros pontuados na primeira fase de testes realizados pelo Nathan\n30/11- Finalização da primeira fase dos teste e apontamento de ajustes a serem realizados no dashbord\n17/11- Incio da primeira fase de teste\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.",
   "financeiro": [
     {
       "id": "LOG-051",
@@ -3792,7 +3792,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-12-09T14:29:42-03:00",
-    "excelModificadoEm": "2026-12-09T14:10:55-03:00"
+    "extraidoEm": "2026-12-09T16:24:09-03:00",
+    "excelModificadoEm": "2026-12-09T16:15:38-03:00"
   }
 }
