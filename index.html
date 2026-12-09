@@ -2441,6 +2441,8 @@ body.dgp-open #projectView{display:none!important}
 .roadmap-tooltip.list-tooltip ul{margin:0;padding-left:14px}
 .roadmap-tooltip.list-tooltip li{margin:1px 0;font-weight:600}
 .roadmap-tooltip.list-tooltip .list-more{margin-top:4px;color:#bfbfbf}
+/* Lista do tooltip com tamanho limitado: nunca passa da altura da tela */
+.roadmap-tooltip.list-tooltip{max-height:calc(100vh - 16px)!important;overflow:hidden!important}
 .donut-wrap .legend div{min-width:230px!important}
 #projectSchedule .months>div{font-size:11.5px!important}
 #projectSchedule .months>div:first-child{font-size:11px!important}

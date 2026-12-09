@@ -632,7 +632,7 @@ window.DASHBOARD_SHOW_META = true;
       try { list = JSON.parse(host.getAttribute('data-list-tip')); } catch (error) { list = []; }
       const title = host.getAttribute('data-list-title') || 'Projetos';
       if (!tip) { tip = document.createElement('div'); tip.className = 'roadmap-tooltip list-tooltip'; document.body.appendChild(tip); }
-      const shown = list.slice(0, 25);
+      const shown = list.slice(0, 15);
       tip.innerHTML = `<b>${esc(title)} (${list.length})</b>${list.length ? `<ul>${shown.map(item => `<li>${esc(item)}</li>`).join('')}</ul>${list.length > shown.length ? `<div class="list-more">+ ${list.length - shown.length} projeto(s)</div>` : ''}` : '<div class="list-more">Nenhum projeto.</div>'}`;
       tip.classList.add('show');
       place(event);
