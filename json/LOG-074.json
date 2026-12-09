@@ -1187,7 +1187,7 @@
       "detalhe": "Conforme alinhado na agenda de hoje, o período a ser considerado é de jan/26 a dez/26. Com base nos resultados realizados e reportados, o desempenho acumulado de jan a out/26 foi de 32,040, frente a um projetado de 32,097, resultando em um desvio de -0,057.\n\nContudo, considerando o forecast de novembro e dezembro, a projeção de fechamento do projeto é de 6,081, ficando 0,033 abaixo da meta de 6,114. Dessa forma, o resultado projetado indica um atingimento de aproximadamente 99,5% da meta, demonstrando aderência ao objetivo estabelecido, com um desvio residual pouco representativo frente ao resultado total do período."
     }
   ],
-  "statusProjeto": "16/11/2026 Após o ajuste do período de captura para jan/26 a dez/26, a projeção de fechamento indica 99,5% de atingimento da meta (6,081 vs. 6,114), com desvio residual de -0,033, sem impacto relevante no resultado consolidado do projeto.\n06/11/2026 Saving Compras Bid OPL (ID 117): em validação da composição do resultado realizado, para confirmar alinhamento da apuração com o escopo aprovado e identificar eventual impacto dos custos de aquisição de insumos no saving reportado.",
+  "statusProjeto": "09/12/2026  - Projeto com desempenho acumulado de 5,8 até nov/2026 \n16/11/2026 Após o ajuste do período de captura para jan/26 a dez/26, a projeção de fechamento indica 99,5% de atingimento da meta (6,081 vs. 6,114), com desvio residual de -0,033, sem impacto relevante no resultado consolidado do projeto.\n06/11/2026 Saving Compras Bid OPL (ID 117): em validação da composição do resultado realizado, para confirmar alinhamento da apuração com o escopo aprovado e identificar eventual impacto dos custos de aquisição de insumos no saving reportado.",
   "financeiro": [
     {
       "id": "LOG-074",
@@ -1331,7 +1331,7 @@
       "tipoDespesa": "Opex",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.4647
+      "resultado": 0.51
     },
     {
       "id": "LOG-074",
@@ -1619,7 +1619,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Dez",
-      "resultado": 0.4647
+      "resultado": 0.51
     },
     {
       "id": "LOG-074",
@@ -3786,7 +3786,7 @@
   "fonte": {
     "arquivo": "LOG-074 - BID Operador Logístico (Reparo).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-074%20-%20BID%20Operador%20Log%C3%ADstico%20%28Reparo%29.xlsx?web=1",
-    "extraidoEm": "2026-12-09T11:11:05-03:00",
-    "excelModificadoEm": "2026-12-09T11:02:36-03:00"
+    "extraidoEm": "2026-12-09T11:44:35-03:00",
+    "excelModificadoEm": "2026-12-09T11:29:29-03:00"
   }
 }
