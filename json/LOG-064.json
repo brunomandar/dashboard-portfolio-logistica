@@ -12,7 +12,7 @@
   "iniciativa": "Op. Transporte",
   "pmo": "Edinalva",
   "risco": "Médio",
-  "status": "L2",
+  "status": "L3",
   "situacao": "Atenção",
   "prioridade": "P1",
   "tipoAgenda": "Geral",
@@ -123,11 +123,11 @@
     },
     {
       "numero": "10.",
-      "atividade": "Aprovação do Orçamento em compras",
-      "responsavel": "Compras",
-      "status": 2,
-      "inicio": "2026-11-24",
-      "fim": "2026-12-14",
+      "atividade": "Comitê de Aquisição Direta",
+      "responsavel": "SI Demandas",
+      "status": 4,
+      "inicio": "2026-12-02",
+      "fim": "2026-12-10",
       "anotacao": ""
     },
     {
@@ -135,8 +135,8 @@
       "atividade": "Aprovação do Orçamento em compras",
       "responsavel": "Compras",
       "status": 2,
-      "inicio": "2026-11-24",
-      "fim": "2026-12-14",
+      "inicio": "2026-12-10",
+      "fim": "2026-12-18",
       "anotacao": ""
     },
     {
@@ -441,6 +441,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-10",
+      "acoes": "01 - Recebimento da documentação por Alessandro Morales e inclusão no Ariba.\n02 - Acompanhamento periódico da evolução das ações de regularização do SFN e Portal Preventivas.\n03 -Monitoramento da implementação das melhorias e validação da conclusão dos itens pendentes para atendimento dos requisitos de renovação.",
+      "detalhe": "Realizada reunião com o time de Aquisição Direta para avaliação da renovação contratual. A renovação foi aprovada com ressalvas, ficando condicionada à regularização das aplicações SFN e Portal Preventivas.\nregularização das aplicações é necessária para suportar futuras renovações contratuais.\nAs adequações visam tratar vulnerabilidades identificadas e fortalecer a governança de acessos e usuários.\nPortal Preventivas: Cassio Oliveira.\nSFN: Marcelo Alcantara.\nApoio às tratativas: Mariana Gaudencio.\nAlessandro Morales encaminhará a documentação necessária para anexação no Ariba.\nApós a anexação da documentação, a área de Compras seguirá com o fluxo de renovação."
+    },
+    {
       "data": "2026-11-17",
       "acoes": "Reunião de alinhamento",
       "detalhe": "Realizada reunião de alinhamento, com definição da retirada do BI do escopo do projeto. A importação dos relatórios para o sistema de Rastreabilidade utilizará licença fornecida pela Claro, sem custo adicional de licenciamento. A previsão de entrega é de 60 dias úteis. Como próximo passo, será agendada reunião com Michelle para apresentação da estimativa de custos e posterior inclusão do desenvolvimento no orçamento da E4U."
@@ -481,13 +486,13 @@
       "detalhe": "Demanda inclusa na lista de prioridades de TI"
     }
   ],
-  "statusProjeto": "Risco: A integração entre SAP e Rastreabilidade ainda depende da conclusão da análise de viabilidade técnica de TI, com SD em aberto para definição da solução.\n30/11/2026  - SR2484180420 aprovada por Edgar Ribeiro\n17/11/2026 - Definida a retirada do BI do escopo. A importação dos relatórios no Rastreabilidade utilizará licença fornecida pela Claro, sem custo adicional. Prazo estimado de entrega: 60 dias úteis. Próximo passo: alinhamento com Michelle para apresentação dos custos e inclusão do desenvolvimento no orçamento da E4U.A entrega ocorrerá em ambiente de teste do novo sistema\n11/11/2026 Em fase de alinhamento dos requisitos do projeto, contemplando a revisão do cronograma de 8 semanas, definição do modelo de pagamento, validação do fluxo operacional e do escopo técnico, além da internalização dos relatórios de BI para suporte ao dashboard COMEX e inclusão da previsão de custos no backlog da solução. (Agendadpo\n23/10/26 - Solicitação de abertura de PPM 149837\n23/10/26 -Estimar o volume de horas necessário para compor o bolsão de horas a ser considerado na renovação do contrato.\n13/10/26 -Conclusão do mapeamento dos Requisitos funcionais/Time E4U iniciou o desenho da solução\n15/09/26 - Inserção da Integração SAP x Rastreabilidade na Agenda Prioritária de TI",
+  "statusProjeto": "Risco: A integração entre SAP e Rastreabilidade ainda depende da conclusão da análise de viabilidade técnica de TI, com SD em aberto para definição da solução.\n10/12/2026  - Reunião com time de Aquisição Direta, renovação aprovada com ressalvas, necessário regulização pontual nas aplicações de SFN e Portal Preventivas. Regularização necessária para próxima renovação. Alexandre irá enviar documento para anexar no Ariba, para que compras possa seguir com a tratativa.\n30/11/2026  - SR2484180420 aprovada por Edgar Ribeiro\n17/11/2026 - Definida a retirada do BI do escopo. A importação dos relatórios no Rastreabilidade utilizará licença fornecida pela Claro, sem custo adicional. Prazo estimado de entrega: 60 dias úteis. Próximo passo: alinhamento com Michelle para apresentação dos custos e inclusão do desenvolvimento no orçamento da E4U.A entrega ocorrerá em ambiente de teste do novo sistema\n11/11/2026 Em fase de alinhamento dos requisitos do projeto, contemplando a revisão do cronograma de 8 semanas, definição do modelo de pagamento, validação do fluxo operacional e do escopo técnico, além da internalização dos relatórios de BI para suporte ao dashboard COMEX e inclusão da previsão de custos no backlog da solução. (Agendadpo\n23/10/26 - Solicitação de abertura de PPM 149837\n23/10/26 -Estimar o volume de horas necessário para compor o bolsão de horas a ser considerado na renovação do contrato.\n13/10/26 -Conclusão do mapeamento dos Requisitos funcionais/Time E4U iniciou o desenho da solução\n15/09/26 - Inserção da Integração SAP x Rastreabilidade na Agenda Prioritária de TI",
   "financeiro": [],
   "fca": {},
   "fonte": {
     "arquivo": "LOG-064 - Rastreabilidade - COMEX.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-064%20-%20Rastreabilidade%20-%20COMEX.xlsx?web=1",
-    "extraidoEm": "2026-12-10T12:00:18-03:00",
-    "excelModificadoEm": "2026-12-10T11:51:15-03:00"
+    "extraidoEm": "2026-12-10T14:26:39-03:00",
+    "excelModificadoEm": "2026-12-10T12:12:17-03:00"
   }
 }
