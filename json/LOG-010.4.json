@@ -1446,7 +1446,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Set",
-      "resultado": 0.1694
+      "resultado": 0.17
     },
     {
       "id": "LOG-010.4",
@@ -1458,7 +1458,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.2435
+      "resultado": 0.24
     },
     {
       "id": "LOG-010.4",
@@ -1470,7 +1470,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.26304353999999996
+      "resultado": 0.26
     },
     {
       "id": "LOG-010.4",
@@ -1590,7 +1590,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Set",
-      "resultado": 0.1993
+      "resultado": 0.19990000000000002
     },
     {
       "id": "LOG-010.4",
@@ -1602,7 +1602,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 0.2865
+      "resultado": 0.283
     },
     {
       "id": "LOG-010.4",
@@ -1614,7 +1614,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Nov",
-      "resultado": 0.28106441
+      "resultado": 0.27802087000000003
     },
     {
       "id": "LOG-010.4",
@@ -3793,7 +3793,7 @@
   "fonte": {
     "arquivo": "LOG-010.4 - Top Rotas  - Mctech.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.4%20-%20Top%20Rotas%20%20-%20Mctech.xlsx?web=1",
-    "extraidoEm": "2026-12-07T14:32:47-03:00",
-    "excelModificadoEm": "2026-12-07T14:17:44-03:00"
+    "extraidoEm": "2026-12-10T09:13:27-03:00",
+    "excelModificadoEm": "2026-12-09T18:33:10-03:00"
   }
 }

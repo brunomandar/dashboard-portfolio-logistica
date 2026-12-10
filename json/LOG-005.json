@@ -1349,7 +1349,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Jan",
-      "resultado": 0.624280379277504
+      "resultado": 0.62
     },
     {
       "id": "LOG-005",
@@ -1361,7 +1361,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Fev",
-      "resultado": 0.7258381498686369
+      "resultado": 0.73
     },
     {
       "id": "LOG-005",
@@ -1373,7 +1373,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Mar",
-      "resultado": 1.264672101499726
+      "resultado": 1.26
     },
     {
       "id": "LOG-005",
@@ -1385,7 +1385,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Abr",
-      "resultado": 1.3314857920197045
+      "resultado": 1.33
     },
     {
       "id": "LOG-005",
@@ -1397,7 +1397,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Mai",
-      "resultado": 1.8770103699781062
+      "resultado": 1.88
     },
     {
       "id": "LOG-005",
@@ -1409,7 +1409,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Jun",
-      "resultado": 1.7434133830541874
+      "resultado": 1.74
     },
     {
       "id": "LOG-005",
@@ -1421,7 +1421,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Jul",
-      "resultado": 1.2622459946358786
+      "resultado": 1.26
     },
     {
       "id": "LOG-005",
@@ -1433,7 +1433,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Ago",
-      "resultado": 1.6790294700602084
+      "resultado": 1.68
     },
     {
       "id": "LOG-005",
@@ -1445,7 +1445,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Set",
-      "resultado": 2.384980647409141
+      "resultado": 2.38
     },
     {
       "id": "LOG-005",
@@ -1457,7 +1457,7 @@
       "tipoDespesa": "Capex",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 2.3595101852323483
+      "resultado": 2.36
     },
     {
       "id": "LOG-005",
@@ -1493,7 +1493,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Jan",
-      "resultado": 0.624280379277504
+      "resultado": 0.62
     },
     {
       "id": "LOG-005",
@@ -1505,7 +1505,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Fev",
-      "resultado": 0.7258381498686369
+      "resultado": 0.73
     },
     {
       "id": "LOG-005",
@@ -1517,7 +1517,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Mar",
-      "resultado": 1.264672101499726
+      "resultado": 1.26
     },
     {
       "id": "LOG-005",
@@ -1529,7 +1529,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Abr",
-      "resultado": 1.3314857920197045
+      "resultado": 1.33
     },
     {
       "id": "LOG-005",
@@ -1541,7 +1541,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Mai",
-      "resultado": 1.8770103699781062
+      "resultado": 1.88
     },
     {
       "id": "LOG-005",
@@ -1553,7 +1553,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Jun",
-      "resultado": 1.7434133830541874
+      "resultado": 1.74
     },
     {
       "id": "LOG-005",
@@ -1565,7 +1565,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Jul",
-      "resultado": 1.2622459946358786
+      "resultado": 1.26
     },
     {
       "id": "LOG-005",
@@ -1577,7 +1577,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Ago",
-      "resultado": 1.6790294700602084
+      "resultado": 1.68
     },
     {
       "id": "LOG-005",
@@ -1589,7 +1589,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Set",
-      "resultado": 2.384980647409141
+      "resultado": 2.38
     },
     {
       "id": "LOG-005",
@@ -1601,7 +1601,7 @@
       "tipoDespesa": "Total",
       "ano": 2026,
       "mes": "Out",
-      "resultado": 2.3595101852323483
+      "resultado": 2.36
     },
     {
       "id": "LOG-005",
@@ -3792,7 +3792,7 @@
   "fonte": {
     "arquivo": "LOG-005 - Venda de Ativo.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-005%20-%20Venda%20de%20Ativo.xlsx?web=1",
-    "extraidoEm": "2026-12-07T09:33:12-03:00",
-    "excelModificadoEm": "2026-12-07T09:08:03-03:00"
+    "extraidoEm": "2026-12-10T09:13:27-03:00",
+    "excelModificadoEm": "2026-12-09T18:18:12-03:00"
   }
 }
