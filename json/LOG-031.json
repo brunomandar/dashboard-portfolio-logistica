@@ -12,7 +12,7 @@
   "iniciativa": "Op. Logística",
   "pmo": "Bruno",
   "risco": "Médio",
-  "status": "L1",
+  "status": "L2",
   "situacao": "Atenção",
   "prioridade": "P0",
   "tipoAgenda": "Estratégica",
@@ -3162,7 +3162,7 @@
   "fonte": {
     "arquivo": "LOG-031 - Ampliação da Ecobox.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-031%20-%20Amplia%C3%A7%C3%A3o%20da%20Ecobox.xlsx?web=1",
-    "extraidoEm": "2026-12-08T12:12:48-03:00",
-    "excelModificadoEm": "2026-12-08T11:27:39-03:00"
+    "extraidoEm": "2026-12-10T16:46:36-03:00",
+    "excelModificadoEm": "2026-12-10T16:27:21-03:00"
   }
 }

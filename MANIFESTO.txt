@@ -1,14 +1,13 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 98
-Dados atualizados em: 2026-12-10T16:31:37-03:00
+Projetos JSON: 96
+Dados atualizados em: 2026-12-10T16:46:36-03:00
 
 Projetos:
 - LOG-001.json
 - LOG-002.json
 - LOG-003.json
 - LOG-004.json
-- LOG-005.json
 - LOG-006.json
 - LOG-007.json
 - LOG-008.json
@@ -20,7 +19,6 @@ Projetos:
 - LOG-013.json
 - LOG-014.json
 - LOG-015.json
-- LOG-016.json
 - LOG-017.json
 - LOG-019.json
 - LOG-020.json
@@ -102,3 +100,7 @@ Projetos:
 - LOG-114.json
 - LOG-115.json
 - LOG-116.json
+
+Arquivos com erro (não publicados):
+- LOG-005 - Venda de Ativo.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-005 - Venda de Ativo.xlsx'
+- LOG-016 - Calendarização, Roteirização e Capilaridade.xlsx: [Errno 13] Permission denied: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - _Portfolio de Projetos\\0_Portfolio_Logística\\LOG-016 - Calendarização, Roteirização e Capilaridade.xlsx'
