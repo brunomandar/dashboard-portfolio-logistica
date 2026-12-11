@@ -81,7 +81,7 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2027-01-08",
+      "fim": "2027-01-22",
       "anotacao": ""
     },
     {
@@ -632,16 +632,16 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2027-01-08",
+      "fim": "2027-01-22",
       "anotacao": ""
     },
     {
       "numero": "5.1",
       "atividade": "Criar Chat TEAMS para implementação do PING",
       "responsavel": "Logistisca",
-      "status": 4,
+      "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2026-12-09",
+      "fim": "2026-12-23",
       "anotacao": ""
     },
     {
@@ -649,8 +649,8 @@
       "atividade": "Solicitar cadastratos terceiros SGT3",
       "responsavel": "Logistisca",
       "status": 1,
-      "inicio": "2026-12-10",
-      "fim": "2027-01-04",
+      "inicio": "2026-12-24",
+      "fim": "2027-01-18",
       "anotacao": ""
     },
     {
@@ -658,8 +658,8 @@
       "atividade": "levantamento usuários ativos no TMS",
       "responsavel": "Logistisca",
       "status": 0,
-      "inicio": "2027-01-05",
-      "fim": "2027-01-06",
+      "inicio": "2027-01-19",
+      "fim": "2027-01-20",
       "anotacao": "Próximo ao lançamento do produto encaminhar lista dos usuários ativos para a Gabriela, equipe AD"
     },
     {
@@ -667,8 +667,8 @@
       "atividade": "Definir quantidades de perfis por usuário",
       "responsavel": "Logistica",
       "status": 0,
-      "inicio": "2027-01-07",
-      "fim": "2027-01-08",
+      "inicio": "2027-01-21",
+      "fim": "2027-01-22",
       "anotacao": ""
     },
     {
@@ -3887,7 +3887,7 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-12-11T11:47:03-03:00",
-    "excelModificadoEm": "2026-12-11T11:29:15-03:00"
+    "extraidoEm": "2026-12-11T12:17:10-03:00",
+    "excelModificadoEm": "2026-12-11T12:05:40-03:00"
   }
 }
