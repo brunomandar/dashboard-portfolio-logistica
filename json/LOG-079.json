@@ -71,7 +71,7 @@
       "atividade": "DESENVOLVIMENTO GA",
       "responsavel": "Consultor de SI - Projetos/ Time GA",
       "status": 0,
-      "inicio": "2026-12-25",
+      "inicio": "2026-12-28",
       "fim": "2027-01-13",
       "anotacao": ""
     },
@@ -559,7 +559,7 @@
       "atividade": "DESENVOLVIMENTO GA",
       "responsavel": "Consultor de SI - Projetos/ Time GA",
       "status": 0,
-      "inicio": "2026-12-25",
+      "inicio": "2026-12-28",
       "fim": "2027-01-13",
       "anotacao": ""
     },
@@ -568,8 +568,8 @@
       "atividade": "Validação da Planilha de GA",
       "responsavel": "Time GA",
       "status": 0,
-      "inicio": "2026-12-25",
-      "fim": "2026-12-31",
+      "inicio": "2026-12-28",
+      "fim": "2027-01-01",
       "anotacao": ""
     },
     {
@@ -3887,7 +3887,7 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-12-11T12:32:37-03:00",
-    "excelModificadoEm": "2026-12-11T12:11:00-03:00"
+    "extraidoEm": "2026-12-11T14:35:09-03:00",
+    "excelModificadoEm": "2026-12-11T14:25:49-03:00"
   }
 }
