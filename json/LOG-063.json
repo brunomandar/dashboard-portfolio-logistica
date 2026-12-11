@@ -39,17 +39,17 @@
   "macroAtividades": [
     {
       "numero": "01.",
-      "atividade": "Projeto incluído no SharePoint do Financeiro",
-      "responsavel": "Financeiro",
-      "status": 1,
-      "inicio": "2026-09-03",
-      "fim": "2027-01-02",
+      "atividade": "Concentração de Ovs (SC e Apar) - SD aberta aguardando HLE",
+      "responsavel": "Helder / TI",
+      "status": 4,
+      "inicio": "2026-05-28",
+      "fim": "2026-06-18",
       "anotacao": ""
     },
     {
       "numero": "02.",
-      "atividade": "",
-      "responsavel": "",
+      "atividade": "HLE",
+      "responsavel": "J. Sarafiam",
       "status": "",
       "inicio": "",
       "fim": "",
@@ -93,11 +93,11 @@
     },
     {
       "numero": "07.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Projeto incluído no SharePoint do Financeiro",
+      "responsavel": "Financeiro",
+      "status": 1,
+      "inicio": "2026-09-03",
+      "fim": "2027-01-02",
       "anotacao": ""
     },
     {
@@ -3854,7 +3854,7 @@
   "fonte": {
     "arquivo": "LOG-063 - S&OP Móvel (Consolidação de OV).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-063%20-%20S%26OP%20M%C3%B3vel%20%28Consolida%C3%A7%C3%A3o%20de%20OV%29.xlsx?web=1",
-    "extraidoEm": "2026-12-07T15:33:06-03:00",
-    "excelModificadoEm": "2026-12-07T15:17:51-03:00"
+    "extraidoEm": "2026-12-11T09:36:11-03:00",
+    "excelModificadoEm": "2026-12-11T09:25:04-03:00"
   }
 }
