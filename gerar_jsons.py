@@ -44,6 +44,30 @@ URL_PASTA_SHAREPOINT = (
 )
 IGNORAR_IDS = {"LOG-000"}  # modelos
 
+# ---------------------------------------------------------------------------
+# LEMBRETE POR E-MAIL (projetos sem atualização no "Status do Projeto")
+# ---------------------------------------------------------------------------
+# A cada 5 dias corridos sem nova data no "Status do Projeto", o Focal Acompanhamento recebe 1 e-mail.
+# Envia somente de segunda a sexta, a partir das 09h, pelo Outlook desktop deste computador.
+# Quando o projeto recebe uma nova data no Status do Projeto, a contagem volta a zero.
+LEMBRETE_ATIVO = True
+LEMBRETE_INTERVALO_DIAS = 5
+LEMBRETE_HORA_INICIO = 9
+LEMBRETE_REMETENTE = "melhoria.continua.transporte@claro.com.br"
+LEMBRETE_SEM_FOCAL = "bruno.mandarsilva@claro.com.br"  # projetos sem Focal Acompanhamento (ou nome fora da lista)
+LEMBRETE_EMAILS_FOCAIS = {
+    "Bruno": "bruno.mandarsilva@claro.com.br",
+    "Clizia": "CLIZIA.FERREIRA@claro.com.br",
+    "Edinalva": "edinalva.silva@claro.com.br",
+    "Gustavo": "gustavo.perescampos@claro.com.br",
+    "Jaime": "jaime.silva@claro.com.br",
+    "Mateus": "mateus.seguessi.terceiros@claro.com.br",
+    "Raquel": "RAQUEL.MOTTA@claro.com.br",
+    "Rogerio": "rogerio.salaroli@claro.com.br",
+    "Tiago": "Tiago.Macedo@claro.com.br",
+    "Wagner": "Wagner.ASantos@claro.com.br",
+}
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PASTA_JSON = os.path.join(BASE_DIR, "json")
 
@@ -570,6 +594,164 @@ def processar(caminho):
 
 
 # ---------------------------------------------------------------------------
+# Lembrete por e-mail
+# ---------------------------------------------------------------------------
+ARQ_CONTROLE_LEMBRETES = os.path.join(BASE_DIR, "lembretes_enviados.json")
+ARQ_LOG_LEMBRETES = os.path.join(BASE_DIR, "lembretes_log.txt")
+
+
+def ultima_data_status(texto):
+    """Data mais recente das linhas do Status do Projeto no padrão 'dd/mm/aa - atualização'."""
+    datas = []
+    for linha in str(texto or "").splitlines():
+        m = re.match(r"^\s*(\d{1,2})/(\d{1,2})/(\d{2,4})\b", linha.replace("\u00a0", " "))
+        if not m:
+            continue
+        d, mth, y = (int(x) for x in m.groups())
+        y = y + 2000 if y < 100 else y
+        try:
+            datas.append(dt.date(y, mth, d))
+        except ValueError:
+            continue
+    return max(datas) if datas else None
+
+
+def projeto_entra_no_lembrete(p):
+    """Mesmas regras do sino do dashboard: fora L4/L5, concluídos, cancelados e duplicados."""
+    if str(p.get("status", "")).upper().strip() in ("L4", "L5"):
+        return False
+    if re.match(r"^(concluid|cancelad)", chave(p.get("prioridade", ""))):
+        return False
+    if re.search(r"concluid|finalizad|cancelad|duplicad", chave(p.get("situacao", ""))):
+        return False
+    return True
+
+
+def email_do_focal(nome):
+    primeiro = chave(str(nome or "").strip().split(" ")[0]) if str(nome or "").strip() else ""
+    for focal, email in LEMBRETE_EMAILS_FOCAIS.items():
+        if primeiro and chave(focal) == primeiro:
+            return email, focal
+    return LEMBRETE_SEM_FOCAL, ""
+
+
+def corpo_lembrete(p, focal, dias, ultima):
+    nome = p.get("projeto", "")
+    saud = f"Olá, {focal}," if focal else "Olá,"
+    link = (p.get("fonte") or {}).get("url", "")
+    link_html = f'<p style="margin:0 0 14px"><a href="{link}" style="color:#c00000;font-weight:bold">Abrir o Excel do projeto</a></p>' if link else ""
+    return f"""<div style="font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#1f1f1f;line-height:1.5">
+<p style="margin:0 0 14px">{saud}</p>
+<p style="margin:0 0 14px">Identificamos que o projeto abaixo está há <b>{dias} dias</b> sem registro de atualização no campo <b>Status do Projeto</b>:</p>
+<table style="border-collapse:collapse;margin:0 0 14px;font-size:14px">
+<tr><td style="padding:4px 14px 4px 0;color:#555">Projeto</td><td style="padding:4px 0"><b>{p.get("id", "")} · {nome}</b></td></tr>
+<tr><td style="padding:4px 14px 4px 0;color:#555">Última atualização</td><td style="padding:4px 0">{ultima.strftime("%d/%m/%Y")}</td></tr>
+<tr><td style="padding:4px 14px 4px 0;color:#555">Estágio</td><td style="padding:4px 0">{p.get("status", "") or "Não informado"}</td></tr>
+</table>
+<p style="margin:0 0 14px">Solicitamos, por gentileza, a atualização do projeto, registrando no Status do Projeto uma nova linha no padrão <b>dd/mm/aa - atualização</b> e revisando, se necessário, cronograma, riscos e informações financeiras. Após salvar e fechar o arquivo, o Dashboard do Portfólio de Logística é atualizado automaticamente.</p>
+{link_html}<p style="margin:0 0 14px">Este lembrete é enviado automaticamente a cada {LEMBRETE_INTERVALO_DIAS} dias enquanto não houver nova atualização.</p>
+<p style="margin:0">Atenciosamente,<br><b>Suporte Operacional e Melhoria Contínua – Transportes</b><br>{LEMBRETE_REMETENTE}</p>
+</div>"""
+
+
+def registrar_log_lembrete(texto):
+    try:
+        with open(ARQ_LOG_LEMBRETES, "a", encoding="utf-8") as f:
+            f.write(f"{dt.datetime.now():%Y-%m-%d %H:%M}  {texto}\n")
+    except Exception:
+        pass
+
+
+def abrir_outlook():
+    import win32com.client  # pywin32
+    outlook = win32com.client.Dispatch("Outlook.Application")
+    conta = None
+    try:
+        for c in outlook.Session.Accounts:
+            if str(getattr(c, "SmtpAddress", "")).lower() == LEMBRETE_REMETENTE.lower():
+                conta = c
+                break
+    except Exception:
+        conta = None
+    return outlook, conta
+
+
+def enviar_email_outlook(outlook, conta, para, assunto, html):
+    mail = outlook.CreateItem(0)
+    mail.To = para
+    mail.Subject = assunto
+    mail.HTMLBody = html
+    if conta is not None:
+        mail._oleobj_.Invoke(*(64209, 0, 8, 0, conta))  # SendUsingAccount (conta configurada no Outlook)
+    else:
+        mail.SentOnBehalfOfName = LEMBRETE_REMETENTE   # caixa compartilhada (permissão "Enviar como"/"em nome de")
+    mail.Send()
+
+
+def enviar_lembretes(projetos, teste_para=""):
+    """
+    Regra: marcos de 5 em 5 dias corridos desde a última data do Status do Projeto (5, 10, 15...).
+    Cada marco gera 1 e-mail, enviado no 1º dia útil (seg-sex) a partir das 09h em que o marco foi atingido.
+    O controle fica em lembretes_enviados.json (projeto + data da última atualização + último marco enviado).
+    teste_para: envia todos os lembretes pendentes para esse e-mail, sem gravar o controle.
+    """
+    if not LEMBRETE_ATIVO and not teste_para:
+        return
+    agora = dt.datetime.now()
+    if not teste_para and (agora.weekday() >= 5 or agora.hour < LEMBRETE_HORA_INICIO):
+        return  # fim de semana ou antes das 09h: não envia (fica para a próxima rodada válida)
+    try:
+        with open(ARQ_CONTROLE_LEMBRETES, encoding="utf-8") as f:
+            controle = json.load(f)
+    except Exception:
+        controle = {}
+    hoje = agora.date()
+    pendentes = []
+    for p in projetos:
+        if not projeto_entra_no_lembrete(p):
+            continue
+        ultima = ultima_data_status(p.get("statusProjeto", ""))
+        if not ultima:
+            continue
+        dias = (hoje - ultima).days
+        if dias < LEMBRETE_INTERVALO_DIAS:
+            continue
+        marco = (dias // LEMBRETE_INTERVALO_DIAS) * LEMBRETE_INTERVALO_DIAS
+        reg = controle.get(p["id"], {})
+        if not teste_para and reg.get("ultimaAtualizacao") == ultima.isoformat() and int(reg.get("marcoEnviado", 0)) >= marco:
+            continue  # já avisado neste intervalo
+        pendentes.append((p, ultima, dias, marco))
+    if not pendentes:
+        return
+    try:
+        outlook, conta = abrir_outlook()
+    except Exception as erro:
+        print(f"AVISO lembretes: Outlook indisponível ({erro}). Nenhum e-mail enviado; nova tentativa na próxima rodada.")
+        registrar_log_lembrete(f"FALHA Outlook indisponível: {erro}")
+        return
+    enviados = 0
+    for p, ultima, dias, marco in pendentes:
+        para, focal = email_do_focal(p.get("pmo", ""))
+        destino = teste_para or para
+        assunto = f"Lembrete de atualização | {p['id']} - {p.get('projeto', '')}"
+        if teste_para:
+            assunto = f"[TESTE p/ {para}] " + assunto
+        try:
+            enviar_email_outlook(outlook, conta, destino, assunto, corpo_lembrete(p, focal, dias, ultima))
+            enviados += 1
+            registrar_log_lembrete(f"ENVIADO {p['id']} para {destino} ({dias} dias sem atualização)")
+            if not teste_para:
+                controle[p["id"]] = {"ultimaAtualizacao": ultima.isoformat(), "marcoEnviado": marco, "enviadoEm": agora.isoformat(timespec="seconds"), "para": destino}
+        except Exception as erro:
+            print(f"AVISO lembretes: falha ao enviar {p['id']} para {destino}: {erro}")
+            registrar_log_lembrete(f"FALHA {p['id']} para {destino}: {erro}")
+    if not teste_para:
+        with open(ARQ_CONTROLE_LEMBRETES, "w", encoding="utf-8") as f:
+            json.dump(controle, f, ensure_ascii=False, indent=2)
+    print(f"Lembretes de atualização enviados: {enviados}" + (f" (TESTE, todos para {teste_para})" if teste_para else ""))
+
+
+# ---------------------------------------------------------------------------
 # Execução
 # ---------------------------------------------------------------------------
 def localizar_pasta_excel():
@@ -702,6 +884,17 @@ def main():
         print(f"ATENÇÃO - {len(erros)} arquivo(s) com erro:")
         for e in erros:
             print(f"  - {e}")
+
+    # Lembrete por e-mail (não interfere na geração dos JSONs)
+    try:
+        teste = ""
+        if "--teste-lembretes" in sys.argv:
+            i = sys.argv.index("--teste-lembretes")
+            teste = sys.argv[i + 1] if len(sys.argv) > i + 1 else LEMBRETE_SEM_FOCAL
+        enviar_lembretes(projetos, teste_para=teste)
+    except Exception as erro:
+        print(f"AVISO lembretes: {erro}")
+        registrar_log_lembrete(f"FALHA geral: {erro}")
     return 0
 
 
