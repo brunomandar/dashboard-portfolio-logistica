@@ -39,7 +39,7 @@
   "macroAtividades": [
     {
       "numero": "01.",
-      "atividade": "Concentração de Ovs (SC e Apar) - SD aberta aguardando HLE",
+      "atividade": "Abertura de  SD",
       "responsavel": "Helder / TI",
       "status": 4,
       "inicio": "2026-05-28",
@@ -48,56 +48,56 @@
     },
     {
       "numero": "02.",
-      "atividade": "HLE",
+      "atividade": "Abertura do PPM",
       "responsavel": "J. Sarafiam",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-06-16",
+      "fim": "2026-06-18",
       "anotacao": ""
     },
     {
       "numero": "03.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
+      "atividade": "HLE",
+      "responsavel": "J. Sarafiam",
+      "status": 0,
+      "inicio": "2026-06-18",
       "fim": "",
       "anotacao": ""
     },
     {
       "numero": "04.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
+      "atividade": "Aprovação BP",
+      "responsavel": "Financeiro",
+      "status": 0,
+      "inicio": "2026-07-28",
       "fim": "",
       "anotacao": ""
     },
     {
       "numero": "05.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Projeto incluído no SharePoint do Financeiro",
+      "responsavel": "Financeiro",
+      "status": 4,
+      "inicio": "2026-08-06",
+      "fim": "2026-08-06",
       "anotacao": ""
     },
     {
       "numero": "06.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
+      "atividade": "Aprovação Financeiro (comite de investimento)",
+      "responsavel": "Financeiro",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
     },
     {
       "numero": "07.",
-      "atividade": "Projeto incluído no SharePoint do Financeiro",
-      "responsavel": "Financeiro",
-      "status": 1,
-      "inicio": "2026-09-03",
-      "fim": "2027-01-02",
+      "atividade": "Priorização do projeto junto à TI para planejamento de 2027",
+      "responsavel": "Edinalva",
+      "status": 4,
+      "inicio": "2026-09-22",
+      "fim": "2026-09-22",
       "anotacao": ""
     },
     {
@@ -1195,7 +1195,7 @@
       "detalhe": "Demanda com PPM ( PPM 143811) aberto para SAP. Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro. Em função das prioridades relacionadas ao projeto McKinsey, as demandas de TI encontram-se temporariamente em segundo plano."
     }
   ],
-  "statusProjeto": "03/09/2026 - Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro",
+  "statusProjeto": "11/12/2026 - Pendente confirmação de JOSE ROBERTO SARAFIAN TEIXEIRA sobre a conclusão da análise e aprovação do PPM 143811 na esteira GR, conforme direcionamento informado por Valmir em 05/08.\n03/09/2026 - Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro",
   "financeiro": [
     {
       "id": "LOG-063",
@@ -3854,7 +3854,7 @@
   "fonte": {
     "arquivo": "LOG-063 - S&OP Móvel (Consolidação de OV).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-063%20-%20S%26OP%20M%C3%B3vel%20%28Consolida%C3%A7%C3%A3o%20de%20OV%29.xlsx?web=1",
-    "extraidoEm": "2026-12-11T09:36:11-03:00",
-    "excelModificadoEm": "2026-12-11T09:25:04-03:00"
+    "extraidoEm": "2026-12-11T09:59:34-03:00",
+    "excelModificadoEm": "2026-12-11T09:41:01-03:00"
   }
 }
