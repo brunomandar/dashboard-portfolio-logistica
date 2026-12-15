@@ -96,7 +96,7 @@
       "numero": "07.",
       "atividade": "35083 - Criar relatório, com informações registradas no Sistema TMS referentes as aprovações de cotações realizadas por exceção, bem como, aquelas com percentual superior às tabelas vigentes, aprovadas pelo Gerente de Transportes, dando visibilidade periódica ao Diretor de Logística",
       "responsavel": "",
-      "status": 2,
+      "status": 4,
       "inicio": "2026-09-06",
       "fim": "2027-01-29",
       "anotacao": ""
@@ -3244,7 +3244,7 @@
   "fonte": {
     "arquivo": "LOG-082 - Auditoria 2026.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-082%20-%20Auditoria%202026.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:57:43-03:00"
+    "extraidoEm": "2026-12-15T11:26:39-03:00",
+    "excelModificadoEm": "2026-12-15T11:14:38-03:00"
   }
 }
