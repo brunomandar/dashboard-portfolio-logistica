@@ -319,21 +319,36 @@ def ano_projeto(valor):
 
 
 def valor_por_prefixo(ws, *prefixos):
-    """Valor ao lado (ou abaixo) do 1º rótulo da One_Page que começa com um dos prefixos
-    (ex.: "Frente Transv.:", "Frente Transversal:", "OKRs:", "OKR:"). Procura nas linhas 1-40, colunas A-T."""
+    """Valor do 1º rótulo da One_Page que começa com um dos prefixos ("Frente Transv.:", "OKRs:"...).
+    Procura: texto após ":" na própria célula; células à direita (pula vazias/mescladas, até 6);
+    e, se não achar, a célula logo abaixo. Linhas 1-40, colunas A-T."""
     alvos = [chave(p) for p in prefixos]
     for r in range(1, 41):
         for c in range(1, 21):
             v = ws.cell(r, c).value
             if not isinstance(v, str) or not v.strip():
                 continue
-            k = chave(v.split("\n")[0])
-            if any(k.startswith(a) for a in alvos) and len(k) <= len(max(alvos, key=len)) + 12:
-                ao_lado = limpar(ws.cell(r, c + 1).value)
-                if ao_lado != "":
-                    return texto_celula(ao_lado)
-                abaixo = limpar(ws.cell(r + 1, c).value)
-                return texto_celula(abaixo) if abaixo != "" else ""
+            primeira = v.split("\n")[0]
+            rotulo = primeira.split(":")[0]
+            k = chave(rotulo)
+            if not any(k.startswith(a) for a in alvos) or len(k) > len(max(alvos, key=len)) + 12:
+                continue
+            # 1) texto após ":" na mesma célula (ex.: "Frente Transv.: Novos negócios...")
+            if ":" in v:
+                resto = v.split(":", 1)[1].strip()
+                if resto:
+                    return texto_celula(resto)
+            # 2) células à direita, pulando vazias (rótulo mesclado), até encontrar valor ou outro rótulo
+            for cc in range(c + 1, min(c + 7, 31)):
+                valor = limpar(ws.cell(r, cc).value)
+                if valor == "":
+                    continue
+                if isinstance(valor, str) and valor.strip().endswith(":") and len(valor) < 40:
+                    break  # outro rótulo: não pertence a este campo
+                return texto_celula(valor)
+            # 3) logo abaixo
+            abaixo = limpar(ws.cell(r + 1, c).value)
+            return texto_celula(abaixo) if abaixo != "" else ""
     return ""
 
 
@@ -822,6 +837,8 @@ def main():
             projetos.append(projeto)
             vistos[pid] = nome
             reprog = [etapa for etapa in projeto["macroAtividades"] + projeto["cronogramaDetalhado"] if etapa.get("anotacao")]
+            if not projeto.get("frenteTransversal") or not projeto.get("okrs"):
+                print(f"  AVISO {pid}: Frente Transv. = '{projeto.get('frenteTransversal') or '-'}' | OKRs = '{projeto.get('okrs') or '-'}' (vazio = rótulo não encontrado na One_Page ou célula sem valor)")
             if not projeto.get("anoProjeto"):
                 print(f"  AVISO {pid}: ano do projeto (One_Page G4) vazio ou sem valor calculado - abra o Excel, confira a G4 e salve.")
             print(f"  OK  {pid}  {projeto['projeto']}  [{len(projeto['entregaveis'])} entregável(is)]  [Excel salvo em {projeto['fonte']['excelModificadoEm'][:16].replace('T', ' ')}]" + (f"  [{len(reprog)} etapa(s) reprogramada(s)]" if reprog else ""))

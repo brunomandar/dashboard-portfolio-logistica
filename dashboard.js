@@ -732,7 +732,8 @@ window.DASHBOARD_SHOW_META = true;
     const byFrente = state.mfMode === 'frente';
     const groupOf = project => byFrente ? clean(first(project, ['frenteTransversal','frenteTransv','frente'])) : byFocal ? clean(first(project, ['pmo','focalAcompanhamento'])) : clean(project.area);
     const valid = projects.filter(project => groupOf(project) && groupOf(project) !== 'Não informado');
-    const forumOf = project => clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
+    // Frente Transv.: séries por Gerência (Frente x Gerência); demais visões: séries por Fórum
+    const forumOf = project => byFrente ? (clean(project.area) || 'Não informado') : (clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado');
     const forums = Object.entries(countsBy(valid, forumOf))
       .filter(([key]) => key !== 'Não informado')
       .sort((a, b) => b[1] - a[1])
@@ -749,13 +750,13 @@ window.DASHBOARD_SHOW_META = true;
     const managers = Object.entries(countsBy(valid, groupOf))
       .sort((a, b) => b[1] - a[1])
       .map(([key]) => key);
-    const baseColors = ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
+    const baseColors = byFrente ? ['#530b03', '#c00000', '#df3232', '#ed7d31', '#ffc000', '#7f7f7f', '#bfbfbf', '#1f1f1f'] : ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
     const isDgp = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'dgp';
     let colorIndex = 0;
-    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
+    const colors = forums.map(forum => byFrente ? baseColors[colorIndex++ % baseColors.length] : isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
     const listAttrMF = (title, list) => `data-list-title="${esc(title)}" data-list-tip="${esc(JSON.stringify(list.slice().sort((a, b) => idNumber(a.id) - idNumber(b.id)).map(project => `${project.id} · ${clean(project.projeto)}`)))}"`;
     const max = Math.max(1, ...managers.flatMap(manager => forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length)));
-    const title = byFrente ? 'Demandas por Frente Transv. x Fórum' : byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
+    const title = byFrente ? 'Demandas por Frente Transv. x Gerência' : byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
     const unit = byFrente ? 'frente(s) transversal(is)' : byFocal ? 'focal(is) de acompanhamento' : 'gerência(s)';
     const focalLabel = byFocal ? '⇄ Ver por Gerência' : '⇄ Ver por Focal Acomp.';
     const frenteLabel = byFrente ? '⇄ Ver por Gerência' : '⇄ Ver por Frente Transv.';
@@ -764,7 +765,7 @@ window.DASHBOARD_SHOW_META = true;
     host.innerHTML = `<div class="mf-title-row"><h3>${title}</h3><div class="mf-toggles"><button type="button" class="mf-toggle${byFocal ? ' active' : ''}" onclick="toggleManagerForum('focal')" title="Alternar entre Gerência e Focal Acompanhamento">${focalLabel}</button><button type="button" class="mf-toggle${byFrente ? ' active' : ''}" onclick="toggleManagerForum('frente')" title="Alternar entre Gerência e Frente Transversal">${frenteLabel}</button></div></div><div class="mf-body${animate ? ' mf-enter' : ''}"><div class="manager-total">Total: <b>${valid.length}</b> projeto(s) em <b>${managers.length}</b> ${unit}</div><div class="manager-scroll"><div class="manager-chart">${managers.map(manager => {
       const values = forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length);
       return `<div class="manager-group"><div class="manager-bars">${values.map((value, index) => value <= 0 ? '' : `<div ${listAttrMF(`${manager} · ${forums[index]}`, valid.filter(project => groupOf(project) === manager && forumOf(project) === forums[index]))} style="position:relative;height:${Math.max(10, value * 150 / max)}px;background:${colors[index]}">${value > 0 ? `<span style="position:absolute;left:50%;top:-24px;transform:translateX(-50%);z-index:5;display:block;font-size:12px;font-weight:800;color:#111827;line-height:1;white-space:nowrap;pointer-events:none">${value}</span>` : ''}</div>`).join('')}</div><span>${esc(manager)}</span><em class="manager-count">${valid.filter(project => groupOf(project) === manager).length} projeto(s)</em></div>`;
-    }).join('')}</div></div><div class="manager-legend">${forums.map((forum, index) => `<div><span style="background:${colors[index]}"></span>${esc(forum)}</div>`).join('') || '<div>Sem fóruns disponíveis no recorte.</div>'}</div></div>`;
+    }).join('')}</div></div><div class="manager-legend">${forums.map((forum, index) => `<div><span style="background:${colors[index]}"></span>${esc(forum)}</div>`).join('') || (byFrente ? '<div>Sem gerências disponíveis no recorte.</div>' : '<div>Sem fóruns disponíveis no recorte.</div>')}</div></div>`;
   }
 
   function monthRange(key) {
