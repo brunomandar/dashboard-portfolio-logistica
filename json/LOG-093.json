@@ -16,8 +16,8 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Experiência logística e NPS",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
@@ -3780,7 +3780,7 @@
   "fonte": {
     "arquivo": "LOG-093 - 8106 - Mudança de fornecedores para reversa (custo + receita).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-093%20-%208106%20-%20Mudan%C3%A7a%20de%20fornecedores%20para%20reversa%20%28custo%20%2B%20receita%29.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-15T09:44:44-03:00"
+    "extraidoEm": "2026-12-15T16:29:25-03:00",
+    "excelModificadoEm": "2026-12-15T16:09:47-03:00"
   }
 }

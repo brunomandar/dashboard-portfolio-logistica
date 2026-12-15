@@ -16,8 +16,8 @@
   "situacao": "Atenção",
   "prioridade": "P1",
   "tipoAgenda": "Geral",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Experiência logística e NPS",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -3865,7 +3865,7 @@
   "fonte": {
     "arquivo": "LOG-065 - Imersão na Esteira PME.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-065%20-%20Imers%C3%A3o%20na%20Esteira%20PME.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-15T09:24:12-03:00"
+    "extraidoEm": "2026-12-15T16:29:25-03:00",
+    "excelModificadoEm": "2026-12-15T16:12:52-03:00"
   }
 }

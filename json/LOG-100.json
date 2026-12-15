@@ -16,8 +16,8 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Experiência logística e NPS",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
@@ -3778,7 +3778,7 @@
   "fonte": {
     "arquivo": "LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-100%20-%208112%20-%20Ampliar%20a%20reten%C3%A7%C3%A3o%20em%20loja%20com%20preven%C3%A7%C3%A3o%20a%20churn%20nas%20devolu%C3%A7%C3%B5es%20e%20cancelamentos.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-15T09:50:23-03:00"
+    "extraidoEm": "2026-12-15T16:29:25-03:00",
+    "excelModificadoEm": "2026-12-15T16:14:55-03:00"
   }
 }

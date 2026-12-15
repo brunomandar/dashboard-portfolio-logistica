@@ -16,8 +16,8 @@
   "situacao": "Em risco",
   "prioridade": "P1",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Rentabilidade e eficiência estrutural",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2026",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
@@ -2950,7 +2950,7 @@
   "fonte": {
     "arquivo": "LOG-016 - Calendarização, Roteirização e Capilaridade.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-016%20-%20Calendariza%C3%A7%C3%A3o%2C%20Roteiriza%C3%A7%C3%A3o%20e%20Capilaridade.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-14T13:23:45-03:00"
+    "extraidoEm": "2026-12-15T16:29:25-03:00",
+    "excelModificadoEm": "2026-12-15T16:18:30-03:00"
   }
 }
