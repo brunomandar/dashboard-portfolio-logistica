@@ -16,6 +16,8 @@
   "situacao": "Atenção",
   "prioridade": "P0",
   "tipoAgenda": "Estratégica",
+  "frenteTransversal": "Experiência logística e NPS",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -2999,7 +3001,7 @@
   "fonte": {
     "arquivo": "LOG-021 - Gestão de Risco.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-021%20-%20Gest%C3%A3o%20de%20Risco.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T16:21:55-03:00"
+    "extraidoEm": "2026-12-15T16:29:25-03:00",
+    "excelModificadoEm": "2026-12-15T16:10:16-03:00"
   }
 }

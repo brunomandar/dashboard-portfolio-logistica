@@ -16,6 +16,8 @@
   "situacao": "Atenção",
   "prioridade": "P1",
   "tipoAgenda": "Geral",
+  "frenteTransversal": "Logística digital, IA e torre de decisão",
+  "okrs": "1.4  Valor agregado pela logíst.",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -492,7 +494,7 @@
   "fonte": {
     "arquivo": "LOG-064 - Rastreabilidade - COMEX.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-064%20-%20Rastreabilidade%20-%20COMEX.xlsx?web=1",
-    "extraidoEm": "2026-12-15T09:29:31-03:00",
-    "excelModificadoEm": "2026-12-15T09:23:46-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:36:50-03:00"
   }
 }

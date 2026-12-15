@@ -16,6 +16,8 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "frenteTransversal": "Logística digital, IA e torre de decisão",
+  "okrs": "1.4  Valor agregado pela logíst.",
   "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
@@ -3776,7 +3778,7 @@
   "fonte": {
     "arquivo": "LOG-107 - 8121 - Revisar sistema NETSMS para cobrança devida de equipamentos.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-107%20-%208121%20-%20Revisar%20sistema%20NETSMS%20para%20cobran%C3%A7a%20devida%20de%20equipamentos.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T17:16:39-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:37:16-03:00"
   }
 }
