@@ -16,6 +16,8 @@
   "situacao": "Atenção",
   "prioridade": "P0",
   "tipoAgenda": "Geral",
+  "frenteTransversal": "",
+  "okrs": "",
   "anoProjeto": "2026",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
@@ -3786,7 +3788,7 @@
   "fonte": {
     "arquivo": "LOG-001 - Eficiência Desconexão - RPA Terminais Presos.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-001%20-%20Efici%C3%AAncia%20Desconex%C3%A3o%20-%20RPA%20Terminais%20Presos.xlsx?web=1",
-    "extraidoEm": "2026-12-07T10:13:01-03:00",
-    "excelModificadoEm": "2026-12-07T09:47:18-03:00"
+    "extraidoEm": "2026-12-15T14:59:10-03:00",
+    "excelModificadoEm": "2026-12-14T11:11:36-03:00"
   }
 }

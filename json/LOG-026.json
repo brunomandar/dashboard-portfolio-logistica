@@ -16,6 +16,8 @@
   "situacao": "Atenção",
   "prioridade": "P2",
   "tipoAgenda": "Estratégica",
+  "frenteTransversal": "",
+  "okrs": "",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -2998,7 +3000,7 @@
   "fonte": {
     "arquivo": "LOG-026 - Torre de Comando (Gestor de Alertas Beon).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-026%20-%20Torre%20de%20Comando%20%28Gestor%20de%20Alertas%20Beon%29.xlsx?web=1",
-    "extraidoEm": "2026-12-03T16:56:12-03:00",
-    "excelModificadoEm": "2026-12-03T16:38:57-03:00"
+    "extraidoEm": "2026-12-15T14:59:10-03:00",
+    "excelModificadoEm": "2026-12-14T13:29:51-03:00"
   }
 }

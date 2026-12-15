@@ -16,6 +16,8 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
+  "frenteTransversal": "",
+  "okrs": "",
   "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [],
@@ -3776,7 +3778,7 @@
   "fonte": {
     "arquivo": "LOG-104 - 8117 - Redução de complexidade e variabilidade de SKUs (cross com engenharia e compras).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-104%20-%208117%20-%20Redu%C3%A7%C3%A3o%20de%20complexidade%20e%20variabilidade%20de%20SKUs%20%28cross%20com%20engenharia%20e%20compras%29.xlsx?web=1",
-    "extraidoEm": "2026-12-03T11:12:02-03:00",
-    "excelModificadoEm": "2026-12-02T17:13:39-03:00"
+    "extraidoEm": "2026-12-15T14:59:10-03:00",
+    "excelModificadoEm": "2026-12-15T09:52:28-03:00"
   }
 }
