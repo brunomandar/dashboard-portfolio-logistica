@@ -814,7 +814,7 @@ body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){te
 /* Filtro Frente Transv. na ponta direita (ocupa as duas fileiras); demais filtros um pouco menores */
 @media(min-width:1201px){
   body .topbar>.global-filters{grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,.92fr)!important}
-  body .topbar>.global-filters>.gf-frente{grid-column:7;grid-row:1 / span 2;align-self:center}
+  body .topbar>.global-filters>.gf-frente{grid-column:7;grid-row:1;align-self:stretch} /* alinhado na 1ª fileira; espaço vazio abaixo */
 }
 body .topbar .global-filter>label{font-size:7.5px!important;padding:0 5px 0 8px}
 body .topbar .global-filter select,body .topbar .global-filter .mf-trigger{font-size:10.5px!important}
@@ -831,6 +831,12 @@ body .topbar .global-filter select,body .topbar .global-filter .mf-trigger{font-
 #projectView .hero-v9 .hero-info{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:#f7f7f8;border:1px solid #ececef;max-width:100%;min-width:0}
 #projectView .hero-v9 .hero-info small{font-size:10px;font-weight:800;color:#7f7f7f;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
 #projectView .hero-v9 .hero-info b{font-size:12px;color:#1f1f1f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:420px}
+
+/* Frente Transv.: lista abre logo abaixo do filtro, alinhada à direita, sem sair da tela */
+body .topbar .global-filter.gf-frente{position:relative}
+body .topbar .global-filter.gf-frente .mf-box{position:relative}
+body .topbar .global-filter.gf-frente .mf-menu{left:auto!important;right:-1px!important;top:calc(100% + 4px)!important;min-width:220px;width:max-content;max-width:min(320px,calc(100vw - 24px));max-height:min(60vh,420px);overflow-y:auto}
+body .topbar .global-filter.gf-frente .mf-opts{max-height:none}
 </style>
 </head>
 <body>
