@@ -16,8 +16,8 @@
   "situacao": "Em risco",
   "prioridade": "P0",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Rentabilidade e eficiência estrutural",
+  "okrs": "1.1  Custo log. por receita (%)",
   "anoProjeto": "2026",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
@@ -3103,7 +3103,7 @@
   "fonte": {
     "arquivo": "LOG-022 - Cronograma Ecommerce_Tex.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-022%20-%20Cronograma%20Ecommerce_Tex.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-14T13:28:52-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:24:12-03:00"
   }
 }

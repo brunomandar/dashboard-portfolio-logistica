@@ -16,8 +16,8 @@
   "situacao": "Planejado",
   "prioridade": "",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Circularidade e monetização de ativos",
+  "okrs": "2.1  Taxa de retorno de equip.",
   "anoProjeto": "2027",
   "ganhoProjeto": "Quantitativo",
   "tipos": [
@@ -3780,7 +3780,7 @@
   "fonte": {
     "arquivo": "LOG-091 - 5706 - Jigas portáteis de teste nas EPOs.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-091%20-%205706%20-%20Jigas%20port%C3%A1teis%20de%20teste%20nas%20EPOs.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-15T09:43:44-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:28:25-03:00"
   }
 }

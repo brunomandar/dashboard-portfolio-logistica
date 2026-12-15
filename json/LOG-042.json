@@ -16,8 +16,8 @@
   "situacao": "Concluído",
   "prioridade": "Congelado",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Logística digital, IA e torre de decisão",
+  "okrs": "1.4  Valor agregado pela logíst.",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -3785,7 +3785,7 @@
   "fonte": {
     "arquivo": "LOG-042 - Agentes de IA para Monitorar a Cadeia (Prospecção).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-042%20-%20Agentes%20de%20IA%20para%20Monitorar%20a%20Cadeia%20%28Prospec%C3%A7%C3%A3o%29.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-15T09:13:16-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:34:11-03:00"
   }
 }

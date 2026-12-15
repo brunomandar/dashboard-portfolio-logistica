@@ -16,8 +16,8 @@
   "situacao": "Em execução",
   "prioridade": "P2",
   "tipoAgenda": "Estratégica",
-  "frenteTransversal": "",
-  "okrs": "",
+  "frenteTransversal": "Logística digital, IA e torre de decisão",
+  "okrs": "1.4  Valor agregado pela logíst.",
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -3110,7 +3110,7 @@
   "fonte": {
     "arquivo": "LOG-030 - Automatização e Robotização dos CDs.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-030%20-%20Automatiza%C3%A7%C3%A3o%20e%20Robotiza%C3%A7%C3%A3o%20dos%20CDs.xlsx?web=1",
-    "extraidoEm": "2026-12-15T14:59:10-03:00",
-    "excelModificadoEm": "2026-12-14T13:32:36-03:00"
+    "extraidoEm": "2026-12-15T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-15T16:36:29-03:00"
   }
 }
