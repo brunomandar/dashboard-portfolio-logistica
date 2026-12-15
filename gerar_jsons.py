@@ -318,6 +318,25 @@ def ano_projeto(valor):
     return m.group(0) if m else str(valor).strip()
 
 
+def valor_por_prefixo(ws, *prefixos):
+    """Valor ao lado (ou abaixo) do 1º rótulo da One_Page que começa com um dos prefixos
+    (ex.: "Frente Transv.:", "Frente Transversal:", "OKRs:", "OKR:"). Procura nas linhas 1-40, colunas A-T."""
+    alvos = [chave(p) for p in prefixos]
+    for r in range(1, 41):
+        for c in range(1, 21):
+            v = ws.cell(r, c).value
+            if not isinstance(v, str) or not v.strip():
+                continue
+            k = chave(v.split("\n")[0])
+            if any(k.startswith(a) for a in alvos) and len(k) <= len(max(alvos, key=len)) + 12:
+                ao_lado = limpar(ws.cell(r, c + 1).value)
+                if ao_lado != "":
+                    return texto_celula(ao_lado)
+                abaixo = limpar(ws.cell(r + 1, c).value)
+                return texto_celula(abaixo) if abaixo != "" else ""
+    return ""
+
+
 def ler_one_page(ws):
     rot = mapa_rotulos(ws)
     dados = {
@@ -335,6 +354,8 @@ def ler_one_page(ws):
         "status": valor_ao_lado(ws, rot, "Status:"),
         "prioridade": valor_ao_lado(ws, rot, "Prioridade:"),
         "tipoAgenda": valor_ao_lado(ws, rot, "Tipo de Agenda:"),
+        "frenteTransversal": valor_por_prefixo(ws, "Frente Transversal", "Frente Transv"),
+        "okrs": valor_por_prefixo(ws, "OKRs", "OKR"),
         "anoProjeto": ano_projeto(ws["G4"].value) or ano_projeto(valor_ao_lado(ws, rot, "Ano:", "Ano do Projeto:", "Ano Projeto:")),
         "ganhoProjeto": valor_ao_lado(ws, rot, "Ganho Projeto:"),
         "escopo": valor_abaixo(ws, rot, "Escopo:"),
@@ -569,6 +590,8 @@ def processar(caminho):
         "situacao": situacao_de(one["status"], one["risco"]),
         "prioridade": one["prioridade"],
         "tipoAgenda": one["tipoAgenda"],
+        "frenteTransversal": one["frenteTransversal"],
+        "okrs": one["okrs"],
         "anoProjeto": one["anoProjeto"],
         "ganhoProjeto": one["ganhoProjeto"],
         "tipos": tipos,

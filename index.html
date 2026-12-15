@@ -810,6 +810,27 @@ body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){te
 .ntf-empty{padding:22px 14px;text-align:center;font-size:12px;color:#8a8f98}
 @media (prefers-reduced-motion:reduce){.ntf-bell.has-unread svg{animation:none}}
 .global-filter > label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Filtro Frente Transv. na ponta direita (ocupa as duas fileiras); demais filtros um pouco menores */
+@media(min-width:1201px){
+  body .topbar>.global-filters{grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,.92fr)!important}
+  body .topbar>.global-filters>.gf-frente{grid-column:7;grid-row:1 / span 2;align-self:center}
+}
+body .topbar .global-filter>label{font-size:7.5px!important;padding:0 5px 0 8px}
+body .topbar .global-filter select,body .topbar .global-filter .mf-trigger{font-size:10.5px!important}
+/* Gerência x Fórum: botões menores, lado a lado */
+#destaques .mf-toggles{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;gap:6px}
+#destaques .mf-title-row .mf-toggles .mf-toggle{position:static;transform:none;padding:3px 9px;font-size:9.5px}
+#destaques .mf-title-row .mf-toggles .mf-toggle:hover{transform:translateY(-1px)}
+#destaques .mf-toggle.active{background:#c00000;color:#fff;border-color:#c00000}
+@media(max-width:700px){#destaques .mf-toggles{position:static;transform:none;flex-wrap:wrap;justify-content:center}}
+/* Visão do projeto: tags no canto superior direito; Frente Transv. e OKRs embaixo */
+#projectView .hero-v9 .hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#projectView .hero-v9 .hero-top .meta-row{margin:0!important;justify-content:flex-end}
+#projectView .hero-v9 .hero-info-row{display:flex;gap:10px;flex-wrap:wrap;min-width:0}
+#projectView .hero-v9 .hero-info{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:#f7f7f8;border:1px solid #ececef;max-width:100%;min-width:0}
+#projectView .hero-v9 .hero-info small{font-size:10px;font-weight:800;color:#7f7f7f;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+#projectView .hero-v9 .hero-info b{font-size:12px;color:#1f1f1f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:420px}
 </style>
 </head>
 <body>
@@ -860,6 +881,7 @@ body #portfolio table th:nth-child(15),body #portfolio table td:nth-child(15){te
         <div class="global-filter"><label for="filterPontoFocal">Ponto focal</label><select id="filterPontoFocal" onchange="applyGlobalFilters()"><option value="">Todos</option></select></div>
         <div class="global-filter"><label for="filterFocalAcomp" title="Focal acompanhamento">Focal acomp.</label><select id="filterFocalAcomp" onchange="applyGlobalFilters()"><option value="">Todos</option></select></div>
         <div class="global-filter"><label for="filterAgenda">Tipo de Agenda</label><select id="filterAgenda" onchange="applyGlobalFilters()"><option value="">Todas</option><option>Estratégica</option><option>Geral</option></select></div>
+        <div class="global-filter gf-frente"><label for="filterFrente" title="Frente Transversal">Frente Transv.</label><select id="filterFrente" onchange="applyGlobalFilters()"><option value="">Todas</option></select></div>
       </section>
     </header>
   <script>
