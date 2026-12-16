@@ -1189,6 +1189,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-16",
+      "acoes": "Catalde : Agenda para definir massa de teste para testar  a nova tabela no TMS",
+      "detalhe": "SAP: Viana ficou de gerar as notas de teste e envair para Catalde\nCatalde : Assim que receber as notas vai montar os protocolos e testar as tabelas\nFicou alinhado que os esse periódo de teste pode levar em torno de 3 dias, prazo para retomar com Catalde dia 21/12"
+    },
+    {
       "data": "2026-12-15",
       "acoes": "Compras/logistica :Governança TMS - Logística Fretes - A orientação foi construir regras que protejam a empresa sem comprometer a capacidade de execução da operação\nMkc: Segregação do saving em OPEX e CAPEX",
       "detalhe": "Reunião Checkpoint com Edgar\nA reunião abordou o fechamento do BID Nacional de Transportes, com destaque para os R$ 19,2 milhões em ganhos estimados, considerando negociações comerciais e migração de FTL para LTL. Foram discutidas a necessidade de estabelecer regras de governança para redistribuição de rotas, a flexibilidade operacional e a segregação dos ganhos efetivos de OPEX. A liderança reconheceu os resultados alcançados e reforçou a importância de preparar uma apresentação executiva que evidencie não apenas a economia, mas também as melhorias operacionais e de processos, com possibilidade de apresentação à alta gestão em janeiro"
@@ -3988,7 +3993,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-12-15T16:29:25-03:00",
-    "excelModificadoEm": "2026-12-15T16:19:54-03:00"
+    "extraidoEm": "2026-12-16T17:15:10-03:00",
+    "excelModificadoEm": "2026-12-16T17:05:22-03:00"
   }
 }
