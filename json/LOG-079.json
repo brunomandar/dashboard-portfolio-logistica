@@ -83,7 +83,7 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2027-01-08",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -634,7 +634,7 @@
       "responsavel": "Logistica/GA",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2027-01-08",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -715,7 +715,7 @@
       "responsavel": "GA",
       "status": 0,
       "inicio": "2026-12-22",
-      "fim": "2026-12-30",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -3889,7 +3889,7 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-12-15T16:43:49-03:00",
-    "excelModificadoEm": "2026-12-15T16:34:41-03:00"
+    "extraidoEm": "2026-12-15T17:14:12-03:00",
+    "excelModificadoEm": "2026-12-15T16:54:25-03:00"
   }
 }
