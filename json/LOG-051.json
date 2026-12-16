@@ -12,7 +12,7 @@
   "iniciativa": "Op. Logística",
   "pmo": "Wagner",
   "risco": "Baixo",
-  "status": "L3",
+  "status": "L4",
   "situacao": "Em execução",
   "prioridade": "P1",
   "tipoAgenda": "Geral",
@@ -3783,7 +3783,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-12-16T12:11:09-03:00",
-    "excelModificadoEm": "2026-12-16T11:55:36-03:00"
+    "extraidoEm": "2026-12-16T12:26:12-03:00",
+    "excelModificadoEm": "2026-12-16T12:20:16-03:00"
   }
 }
