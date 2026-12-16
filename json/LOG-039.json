@@ -574,7 +574,7 @@
       "numero": 7,
       "atividade": "HOMOLOGAÇÃO WHATSAPP",
       "responsavel": "Wagner/karolina",
-      "status": 5,
+      "status": 4,
       "inicio": "2026-08-04",
       "fim": "2026-09-02",
       "anotacao": ""
@@ -3621,7 +3621,7 @@
   "fonte": {
     "arquivo": "LOG-039 -Torre de controle.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-039%20-Torre%20de%20controle.xlsx?web=1",
-    "extraidoEm": "2026-12-16T11:30:13-03:00",
-    "excelModificadoEm": "2026-12-16T11:07:02-03:00"
+    "extraidoEm": "2026-12-16T12:41:03-03:00",
+    "excelModificadoEm": "2026-12-16T12:24:24-03:00"
   }
 }
