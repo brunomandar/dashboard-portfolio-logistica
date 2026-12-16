@@ -18,7 +18,7 @@
   "tipoAgenda": "Geral",
   "frenteTransversal": "",
   "okrs": "14.",
-  "anoProjeto": "2026",
+  "anoProjeto": "",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
   "escopo": "Desenvolver o Relatório de Funil de Vendas e Ativação de Chips, com o objetivo de proporcionar visibilidade da conversão entre chips vendidos e chips ativados, permitindo identificar perdas no processo comercial, oportunidades de melhoria e apoiar a tomada de decisão das áreas de Vendas, Operações, Planejamento e Marketing. O indicador permitirá acompanhar a eficiência do processo de vendas e ativação, contribuindo para o aumento da conversão e otimização dos resultados do negócio. Nathan Malandrini atuará como líder do projeto pela área de Marketing, sendo o responsável pela coordenação das atividades necessárias para o desenvolvimento e implementação do indicador junto às áreas envolvidas.",
@@ -41,7 +41,7 @@
       "numero": "01.",
       "atividade": "Entregar o restante do Data Request.",
       "responsavel": "Nathan MkT",
-      "status": 4,
+      "status": "",
       "inicio": "2026-10-01",
       "fim": "2026-10-28",
       "anotacao": ""
@@ -50,7 +50,7 @@
       "numero": "02.",
       "atividade": "Volumetria geral validada em tempo real.",
       "responsavel": "Nathan MkT",
-      "status": 4,
+      "status": "",
       "inicio": "2026-10-28",
       "fim": "2026-11-17",
       "anotacao": ""
@@ -59,7 +59,7 @@
       "numero": "03.",
       "atividade": "Tirar filtro do e-commerce no Combo Multi.",
       "responsavel": "LEONARDO TARQUINI",
-      "status": 4,
+      "status": "",
       "inicio": "2026-11-17",
       "fim": "2026-11-23",
       "anotacao": ""
@@ -68,7 +68,7 @@
       "numero": "04.",
       "atividade": "Testes ambiente Homol. relatório primeira fase",
       "responsavel": "Nathan MkT",
-      "status": 4,
+      "status": "",
       "inicio": "2026-11-23",
       "fim": "2026-12-04",
       "anotacao": ""
@@ -77,7 +77,7 @@
       "numero": "05.",
       "atividade": "Testes ambiente Homol. relatório segunda fase",
       "responsavel": "Nathan MkT",
-      "status": 1,
+      "status": "",
       "inicio": "2026-12-09",
       "fim": "2026-12-29",
       "anotacao": ""
@@ -86,10 +86,10 @@
       "numero": "06.",
       "atividade": "Garantir usabilidade do dashboard.",
       "responsavel": "GISLEI CRISTINA",
-      "status": 0,
+      "status": "",
       "inicio": "2026-12-30",
       "fim": "2027-02-01",
-      "anotacao": "30/11/2026"
+      "anotacao": ""
     },
     {
       "numero": "07.",
@@ -287,8 +287,8 @@
       "atividade": "",
       "responsavel": "",
       "status": "",
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-08-13",
+      "fim": "2026-08-13",
       "anotacao": ""
     },
     {
@@ -1183,18 +1183,7 @@
       "anotacao": ""
     }
   ],
-  "historico": [
-    {
-      "data": "2026-11-05",
-      "acoes": "Testes homologação relatório",
-      "detalhe": "Liberado para testes de homologação a primeira etapa do relatorio"
-    },
-    {
-      "data": "2026-11-10",
-      "acoes": "MKT valindando informações ( Nathan)",
-      "detalhe": "MKT ( Nathan) validandando informações do multi com previsão para 12.11"
-    }
-  ],
+  "historico": [],
   "statusProjeto": "RISCO: Alteração na data prevista para entrega do projeto, devido a necessidade de ajustes identificados na primeira bateria de testes  e a necessidade de uma segunda bateria.\n08/12- Finalizado  aolicações de outros Filtros pontuados na primeira fase de testes realizados pelo Nathan\n30/11- Finalização da primeira fase dos teste e apontamento de ajustes a serem realizados no dashbord\n17/11- Incio da primeira fase de teste\n16/11- Nathan ( MKT) marcará uma agenda para tirar umas dúvidas e pedir alguns ajustes\n11/11- MKT validando informações do Multi prazo de 01 dia para valdação \n10/11- Garantir usabilidade do dashboard\n05/11- Liberado testes homolgação relatório primeira etapa\n03/11 - Tirar filtro do e-commerce no Combo Multi.\n30/11- Entregar o restante do Data Request.",
   "financeiro": [
     {
@@ -3794,7 +3783,7 @@
   "fonte": {
     "arquivo": "LOG-051 - Relatório ComboMulti.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-051%20-%20Relat%C3%B3rio%20ComboMulti.xlsx?web=1",
-    "extraidoEm": "2026-12-16T11:30:13-03:00",
-    "excelModificadoEm": "2026-12-16T11:16:25-03:00"
+    "extraidoEm": "2026-12-16T11:57:12-03:00",
+    "excelModificadoEm": "2026-12-16T11:48:59-03:00"
   }
 }
