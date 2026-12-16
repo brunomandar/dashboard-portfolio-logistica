@@ -795,12 +795,16 @@ window.DASHBOARD_SHOW_META = true;
     return '';
   }
 
-  // Roadmap: Concluído = status L5 ou prioridade "Concluído"; demais seguem a prioridade
+  // Roadmap: segue o campo Prioridade; L5 sem prioridade = Concluído
   const ROADMAP_RANK = { P0: 0, P1: 1, P2: 2, Congelado: 3, Cancelado: 4, 'Concluído': 5, '': 6 };
   function roadmapKey(item) {
     const prioridade = String(item?.prioridade ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().trim();
-    if (String(item?.status ?? '').toUpperCase().trim() === 'L5' || prioridade.startsWith('CONCLUID')) return 'Concluído';
-    return priorityKey(item?.prioridade);
+    // Roadmap segue o campo Prioridade (P0, P1, P2, Congelado, Cancelado, Concluído)
+    if (prioridade.startsWith('CONCLUID')) return 'Concluído';
+    const key = priorityKey(item?.prioridade);
+    if (key) return key;
+    // Sem prioridade válida: L5 continua aparecendo como Concluído
+    return String(item?.status ?? '').toUpperCase().trim() === 'L5' ? 'Concluído' : '';
   }
 
   const PRIORITY_RANK = { P0: 0, P1: 1, P2: 2, Congelado: 3, Cancelado: 4, '': 5 };
