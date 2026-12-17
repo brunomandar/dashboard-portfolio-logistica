@@ -100,8 +100,8 @@
       "responsavel": "Negócios",
       "status": 3,
       "inicio": "2026-01-01",
-      "fim": "2026-12-31",
-      "anotacao": "09/11/2026\n03/11/2026"
+      "fim": "2027-03-30",
+      "anotacao": "09/11/2026\n03/11/2026\n31/12/2026"
     },
     {
       "numero": "08.",
@@ -291,7 +291,7 @@
       "responsavel": "",
       "status": 1,
       "inicio": "2026-01-01",
-      "fim": "2026-12-31",
+      "fim": "2027-03-31",
       "anotacao": ""
     },
     {
@@ -399,8 +399,8 @@
       "responsavel": "Canal TLV",
       "status": 3,
       "inicio": "2026-11-17",
-      "fim": "2026-12-31",
-      "anotacao": "Data original 09/11"
+      "fim": "2027-03-31",
+      "anotacao": "Data original 09/11\n31/12/26"
     },
     {
       "numero": 2,
@@ -3824,7 +3824,7 @@
   "fonte": {
     "arquivo": "LOG-008 - Massificação eSIM (Saving Logístico).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-008%20-%20Massifica%C3%A7%C3%A3o%20eSIM%20%28Saving%20Log%C3%ADstico%29.xlsx?web=1",
-    "extraidoEm": "2026-12-17T16:43:49-03:00",
-    "excelModificadoEm": "2026-12-17T16:21:16-03:00"
+    "extraidoEm": "2026-12-17T16:54:00-03:00",
+    "excelModificadoEm": "2026-12-17T16:38:54-03:00"
   }
 }
