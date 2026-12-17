@@ -1170,6 +1170,16 @@
   ],
   "historico": [
     {
+      "data": "2026-12-16",
+      "acoes": "-",
+      "detalhe": "A massificação 5GSA PME/GE apresenta atraso na HLE por revisão de requisitos. A Transferência Rápida Android x Android PME/GE enfrenta problemas técnicos no Entitlement Server, impactando o cronograma comercial. Para PME, o lançamento foi reprogramado para data ainda indefinida.\nconclusão das funcionalidades necessárias ao rollout de Televendas Receptivo até 06/03/27."
+    },
+    {
+      "data": "2026-11-17",
+      "acoes": "Riscos retirados de one page",
+      "detalhe": "Risco: 04/11/2026  Atraso na implementação da SD 234435| OS 232024.(Depende de orçamento)\nRisco: 30/10/2026  Transferência Rápida:Identificados casos isolados de aparelhos importados incompatíveis com eSIM. Contingência operacional definida (chip físico) e validação pré-venda em implementação. Potencial impacto no rollout."
+    },
+    {
       "data": "2026-11-04",
       "acoes": "Televendas Receptivo - Bsim em andamento houve 18 pedidos com eSIM no canal de Televendas Receptivo\n\n\nBSIM -Televendas Receptivo. Será realizado teste em produção com 1 vendedor até nov/2026",
       "detalhe": "Televendas Receptivo - Bsim houve 18 pedidos com eSIM no canal de Televendas Receptivo. A SD 234435 foi aberta para implementação das melhorias necessárias na jornada, com previsão de conclusão até 28/10. A abertura foi realizada, porém a iniciativa permanece pendente de alinhamento da solução e aprovação de verba. Trata-se de uma melhoria indispensável para viabilizar o rollout da operação.\n\nTelevendas Ativo: Teste concluído em 08/10/2026. A execução dos testes de portabilidade aguarda disponibilização de nova massa de dados, prevista para 30/10/2026. Permanecem pendentes o início do B-SIM e a implementação da OS 232024 para viabilizar a solução de Antecipação da Janela de Portabilidade.\nComo alternativa será realizado teste em produção com 1 vendedor até 05/12\n\neSIM | Canal de Distribuição: Validação das regras de comissionamento em andamento junto ao Jurídico. A conclusão desta etapa é pré-requisito para evolução da iniciativa. Responsáveis: Thiago Avila (Canal Recarga) e Marcelle Dantas (Jurídico). Previsão: 12/11."
@@ -1213,11 +1223,6 @@
       "data": "2026-08-11",
       "acoes": "Massificação eSIM PME e GE - 5G NSA-Volume de SIMcards - impacto potencial",
       "detalhe": "Realizar levantamento de volume de SIMcards distribuídos por canal/segmento"
-    },
-    {
-      "data": "2026-11-17",
-      "acoes": "Riscos retirados de one page",
-      "detalhe": "Risco: 04/11/2026  Atraso na implementação da SD 234435| OS 232024.(Depende de orçamento)\nRisco: 30/10/2026  Transferência Rápida:Identificados casos isolados de aparelhos importados incompatíveis com eSIM. Contingência operacional definida (chip físico) e validação pré-venda em implementação. Potencial impacto no rollout."
     }
   ],
   "statusProjeto": "Risco: Televendas pendente de data para conclusão em virtude de melhorias no desenvolvimento e liberação ANATEL\n16/12/26: TELEVENDAS: BSIM Concluido em 15/12, rollout condicionado à implantação das USs de segmentação e antecipação da janela de portabilidade.\n17/11/26: TELEVENDAS - BSIM Concluído com 35 vendedores, porem ROLLOUT ainda depende ações de segmentação e portabilidade. Expectativa de lançamento comercial para 30/12.\nLP/AA - implantando. Acompanhamento pós-produção finalizado 22/11\nPME / GE pendente aprovação de orçamento, previsto para 2027 / Varejo em avaliaçao de estratégia para oferta ESIM 2028\n04/11/2026 - Antecipação da Janela de Portabilidade: Testes de portabilidade aguardam nova massa de dados. Pendente início do B-SIM e implementação da OS 232024. Como contingência, será realizado teste em produção com 1 vendedor até 05/12.\n- Televendas Receptivo (B-SIM): 18 pedidos com eSIM. SD 234435 aberta; pendente alinhamento da solução e aprovação de verba. Melhoria crítica para o rollout.\n30/10/2026 - As implantações de LP, ALS e Transferência Rápida foram concluídas conforme planejado, porém a frente de Transferência Rápida permanece sob monitoramento devido à dependência da correção do bundle Motorola, que pode impactar os próximos marcos comerciais da implementação do E-SIM.\n21/10/2026 - Teste de migração do eSIM para o televendas concluídos para novos clientes. Nos casos de portabilidade estão verificando jornada no solar, prazo 30/10.",
@@ -3819,7 +3824,7 @@
   "fonte": {
     "arquivo": "LOG-008 - Massificação eSIM (Saving Logístico).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-008%20-%20Massifica%C3%A7%C3%A3o%20eSIM%20%28Saving%20Log%C3%ADstico%29.xlsx?web=1",
-    "extraidoEm": "2026-12-17T15:27:11-03:00",
-    "excelModificadoEm": "2026-12-17T14:53:55-03:00"
+    "extraidoEm": "2026-12-17T16:43:49-03:00",
+    "excelModificadoEm": "2026-12-17T16:21:16-03:00"
   }
 }
