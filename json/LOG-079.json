@@ -724,7 +724,34 @@
       "responsavel": "logistica",
       "status": 1,
       "inicio": "2026-12-11",
-      "fim": "2026-12-31",
+      "fim": "2027-01-07",
+      "anotacao": ""
+    },
+    {
+      "numero": "5.11",
+      "atividade": "Regularizar cadastros TMS  usuarios Brasilcenter",
+      "responsavel": "logistica",
+      "status": 1,
+      "inicio": "2026-12-17",
+      "fim": "2027-01-13",
+      "anotacao": ""
+    },
+    {
+      "numero": "5.12",
+      "atividade": "Regularizar cadastros TMS  usuarios PME",
+      "responsavel": "logistica",
+      "status": 1,
+      "inicio": "2026-12-17",
+      "fim": "2027-01-13",
+      "anotacao": ""
+    },
+    {
+      "numero": "5.13",
+      "atividade": "Regularizar cadastros TMS Ouvidoria",
+      "responsavel": "logistica",
+      "status": 1,
+      "inicio": "2026-12-17",
+      "fim": "2027-01-13",
       "anotacao": ""
     },
     {
@@ -1180,64 +1207,9 @@
   ],
   "historico": [
     {
-      "data": "2026-10-29",
-      "acoes": "- Envio dos documentos com os requisitos de segurança para o comitê de aquisição",
-      "detalhe": "- Realizada agenda para seguirmos com o processo de renovação contratual do fornecedor, nesta agenda um dos requisitos para seguirmos foi conclusão e envio da relação de documentos com resquisitos de segurança para a criação do processo de duplo fator de autenticação."
-    },
-    {
-      "data": "2026-10-23",
-      "acoes": "Catalde deve realizar o preenchimento da lista de documentos enviadas pelas Andreia",
-      "detalhe": "- Foi mencionado que, na reunião realizada em 22/10/2026, foram encaminhados pela Andreia, o Blueprint do PING Identity e a planilha de GA. Hoje foi informado que o Blueprint IGA será compartilhado com os participantes.\n - Alex informou que a aplicação possui aproximadamente 1.500 usuários ativos.\n -Foi esclarecido por Alex que nem todos os usuários da aplicação possuem login no SGT3.\n - Bianca solicitou o levantamento do volume mensal de criação de novos usuários e a quantidade de chamados relacionados à aplicação, com o objetivo de compreender a demanda operacional e avaliar a capacidade de absorção do processo.\n - Alex e Cícero informaram que a aplicação possui perfis e controles de acesso internos.\n - Cícero comunicou que, no contexto da implementação do PING Identity, a aplicação passará a utilizar o protocolo OpenID.\n - Rafael Felix questionou sobre a compatibilidade da aplicação com o processo de provisionamento automático via JIT (Just-In-Time). Em resposta, Cícero informou que atualmente a aplicação utiliza mecanismo de autocadastro.\n - Cícero confirmou que a aplicação dispõe de ambiente específico para testes.\n - Marcos Damasceno destacou a necessidade de recebimento das informações técnicas da aplicação, incluindo URL de Callback, Claims e demais parâmetros informados no quadro compartilhado via Teams, para viabilizar o início das atividades de integração."
-    },
-    {
-      "data": "2026-10-04",
-      "acoes": "Abertura chamado para criação do sistema TMS no CMDB",
-      "detalhe": "Chamado n° GCONF-42458"
-    },
-    {
-      "data": "2026-10-04",
-      "acoes": "Abertura chamado para criação Perfil x Information Onwer",
-      "detalhe": "Chamdo n° PDST-2599003"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Inclusão da aplicação no CMDB (inventário de ativos) da Claro",
-      "detalhe": "Foi informado que o processo de cadastramento da aplicação no CMDB corporativo já está em andamento, com três chamados atualmente abertos no SmarTI para tratamento e conclusão da atividade.\nResponsável: Wagner"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Mapeamento de Perfis x Owners",
-      "detalhe": "Elaborar planilha contendo os responsáveis pela aprovação de cada perfil de acesso, garantindo a definição clara dos aprovadores e das respectivas responsabilidades. Responsável: Rogério e time Catalde"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Criação dos grupos de aprovadores",
-      "detalhe": "Definir e estruturar os grupos que serão utilizados no fluxo de aprovação de acessos. Ficou acordado que cada grupo deverá possuir, no mínimo, dois aprovadores, assegurando a continuidade do processo em situações de ausência ou indisponibilidade de um dos responsáveis.Rogério e time Catalde"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Definições para o Ambiente de Homologação do PING",
-      "detalhe": "Ficou acordado a criação de um ambiente de homologação do PING para validação das configurações, perfis e regras de acesso levantados durante o projeto. Como premissa inicial, serão utilizados nesse ambiente os mesmos perfis definidos na planilha de perfis do GA, permitindo maior aderência entre os cenários de homologação e operação. Responsável: SI - Marcos Damasceno"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Definições para o Ambiente de Homologação do PING",
-      "detalhe": "Adicionalmente, a área de negócios e o time técnico da Catalde realizarão uma avaliação para confirmar a necessidade de permanência do perfil \"EXPEDIDOR\" no ambiente produtivo do PING, considerando os requisitos operacionais e as regras de segregação de acesso discutidas em reunião. Responsável: Rogério e time Catalde"
-    },
-    {
-      "data": "2026-11-05",
-      "acoes": "Avaliação de Regra de Negócio para grupos/perfil de usuários conforme região geográfica",
-      "detalhe": "Permanece em análise a definição do processo de provisionamento de usuários no fluxo de concessão de acessos do GIA. A proposta discutida prevê que o usuário seja criado já com o respectivo grupo/perfil de acesso e com sua região de atuação previamente associada durante o processo inicial de concessão.\nFoi proposto que eventuais alterações futuras na alocação regional do usuário deverão ser realizadas diretamente pela área de Logística, garantindo maior autonomia operacional e reduzindo impactos no processo de concessão de acessos.\nResponsável pelo alinhamento: Rogério e time Catalde"
-    },
-    {
-      "data": "2026-11-09",
-      "acoes": "Definições dos niveis de aprovação",
-      "detalhe": "Ficou definido 02 níveis de aprovação, primeiro nível Gestor imediado do solicitnante e segundo nível, analístas do sistema. Inicalmente as validaçãoes serão manuais pela equipe de GA até finalização da automatização pelo IGA"
-    },
-    {
-      "data": "2026-11-19",
-      "acoes": "Ajuste cronogramas com novas atividades",
-      "detalhe": "Reunião realizada com a Andreia para alinhamento e ajuste do cronograma. Durante a discussão, foram definidos dois pontos principais:\n1.Revisar a base do TMS e validar se os cadastros estão corretamente registrados no SGT3 e no AD.\n2. Criar um grupo no Teams com a participação da Catalde, permitindo acesso ao chat para agilizar o esclarecimento de dúvidas e os retornos relacionados às configurações do IGA e do PING."
+      "data": "2026-12-17",
+      "acoes": "Cadastrar individualmente ususários BrasilCenter",
+      "detalhe": "Foi identificado que equipe Brasil Center que atende o canal e-commerce, utiliza um único usuário no TMS para uma equipe de aprximadamente 100 pessoas. Com a implatação dos 2FA, será necessário individualizar os cadastros da equipe."
     },
     {
       "data": "2026-11-24",
@@ -1288,9 +1260,69 @@
       "data": "2026-11-24",
       "acoes": "Acessos a outras plataformas externas sistemas CATALDE",
       "detalhe": "Necessidade de migração das solicitações de acessos realizados através do TMS para acesso a plataformas externas sejam realizadas diretamente nessas plataformas"
+    },
+    {
+      "data": "2026-11-19",
+      "acoes": "Ajuste cronogramas com novas atividades",
+      "detalhe": "Reunião realizada com a Andreia para alinhamento e ajuste do cronograma. Durante a discussão, foram definidos dois pontos principais:\n1.Revisar a base do TMS e validar se os cadastros estão corretamente registrados no SGT3 e no AD.\n2. Criar um grupo no Teams com a participação da Catalde, permitindo acesso ao chat para agilizar o esclarecimento de dúvidas e os retornos relacionados às configurações do IGA e do PING."
+    },
+    {
+      "data": "2026-11-09",
+      "acoes": "Definições dos niveis de aprovação",
+      "detalhe": "Ficou definido 02 níveis de aprovação, primeiro nível Gestor imediado do solicitnante e segundo nível, analístas do sistema. Inicalmente as validaçãoes serão manuais pela equipe de GA até finalização da automatização pelo IGA"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Inclusão da aplicação no CMDB (inventário de ativos) da Claro",
+      "detalhe": "Foi informado que o processo de cadastramento da aplicação no CMDB corporativo já está em andamento, com três chamados atualmente abertos no SmarTI para tratamento e conclusão da atividade.\nResponsável: Wagner"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Mapeamento de Perfis x Owners",
+      "detalhe": "Elaborar planilha contendo os responsáveis pela aprovação de cada perfil de acesso, garantindo a definição clara dos aprovadores e das respectivas responsabilidades. Responsável: Rogério e time Catalde"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Criação dos grupos de aprovadores",
+      "detalhe": "Definir e estruturar os grupos que serão utilizados no fluxo de aprovação de acessos. Ficou acordado que cada grupo deverá possuir, no mínimo, dois aprovadores, assegurando a continuidade do processo em situações de ausência ou indisponibilidade de um dos responsáveis.Rogério e time Catalde"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Definições para o Ambiente de Homologação do PING",
+      "detalhe": "Ficou acordado a criação de um ambiente de homologação do PING para validação das configurações, perfis e regras de acesso levantados durante o projeto. Como premissa inicial, serão utilizados nesse ambiente os mesmos perfis definidos na planilha de perfis do GA, permitindo maior aderência entre os cenários de homologação e operação. Responsável: SI - Marcos Damasceno"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Definições para o Ambiente de Homologação do PING",
+      "detalhe": "Adicionalmente, a área de negócios e o time técnico da Catalde realizarão uma avaliação para confirmar a necessidade de permanência do perfil \"EXPEDIDOR\" no ambiente produtivo do PING, considerando os requisitos operacionais e as regras de segregação de acesso discutidas em reunião. Responsável: Rogério e time Catalde"
+    },
+    {
+      "data": "2026-11-05",
+      "acoes": "Avaliação de Regra de Negócio para grupos/perfil de usuários conforme região geográfica",
+      "detalhe": "Permanece em análise a definição do processo de provisionamento de usuários no fluxo de concessão de acessos do GIA. A proposta discutida prevê que o usuário seja criado já com o respectivo grupo/perfil de acesso e com sua região de atuação previamente associada durante o processo inicial de concessão.\nFoi proposto que eventuais alterações futuras na alocação regional do usuário deverão ser realizadas diretamente pela área de Logística, garantindo maior autonomia operacional e reduzindo impactos no processo de concessão de acessos.\nResponsável pelo alinhamento: Rogério e time Catalde"
+    },
+    {
+      "data": "2026-10-29",
+      "acoes": "- Envio dos documentos com os requisitos de segurança para o comitê de aquisição",
+      "detalhe": "- Realizada agenda para seguirmos com o processo de renovação contratual do fornecedor, nesta agenda um dos requisitos para seguirmos foi conclusão e envio da relação de documentos com resquisitos de segurança para a criação do processo de duplo fator de autenticação."
+    },
+    {
+      "data": "2026-10-23",
+      "acoes": "Catalde deve realizar o preenchimento da lista de documentos enviadas pelas Andreia",
+      "detalhe": "- Foi mencionado que, na reunião realizada em 22/10/2026, foram encaminhados pela Andreia, o Blueprint do PING Identity e a planilha de GA. Hoje foi informado que o Blueprint IGA será compartilhado com os participantes.\n - Alex informou que a aplicação possui aproximadamente 1.500 usuários ativos.\n -Foi esclarecido por Alex que nem todos os usuários da aplicação possuem login no SGT3.\n - Bianca solicitou o levantamento do volume mensal de criação de novos usuários e a quantidade de chamados relacionados à aplicação, com o objetivo de compreender a demanda operacional e avaliar a capacidade de absorção do processo.\n - Alex e Cícero informaram que a aplicação possui perfis e controles de acesso internos.\n - Cícero comunicou que, no contexto da implementação do PING Identity, a aplicação passará a utilizar o protocolo OpenID.\n - Rafael Felix questionou sobre a compatibilidade da aplicação com o processo de provisionamento automático via JIT (Just-In-Time). Em resposta, Cícero informou que atualmente a aplicação utiliza mecanismo de autocadastro.\n - Cícero confirmou que a aplicação dispõe de ambiente específico para testes.\n - Marcos Damasceno destacou a necessidade de recebimento das informações técnicas da aplicação, incluindo URL de Callback, Claims e demais parâmetros informados no quadro compartilhado via Teams, para viabilizar o início das atividades de integração."
+    },
+    {
+      "data": "2026-10-04",
+      "acoes": "Abertura chamado para criação do sistema TMS no CMDB",
+      "detalhe": "Chamado n° GCONF-42458"
+    },
+    {
+      "data": "2026-10-04",
+      "acoes": "Abertura chamado para criação Perfil x Information Onwer",
+      "detalhe": "Chamdo n° PDST-2599003"
     }
   ],
-  "statusProjeto": "RISCO: A data final do projeto foi revisada em função do período de freezing previsto entre 11/11/2025 e 07/01/2026.\n11/12/2026- Revisar cadastros usuários ativos TMS e padronizar logins para números das matriculas- Responsável: Logiticaa\n24/11/2026-*-Solicitações de acessos a platafomas externas da CATALDE feitas através do TMS, devem ser migradas para a própria platoforma- responsavel: Catalde; * Definir a quantidasde de perfis que os usuário poderão ter acessos -*Responsavel: Logistica: *- Definir  configuração dos Claims no PING Identity- responsavel: Catalde;* Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística.\n19/11/2026- Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística;* Criação de um grupo no Teams com a participação da Catalde ao chat para agilizar retornos com dúvidas refernte as configurações do IGA e do PING- Responsavél: Logistica\n09/11/2026- Definido 02 níveis para aprovações no IGA. Incilmente será realizado manulmente pela equipe GA até aumatização do IGA. Pendente envio do escopo técnico dos perfis no TMS \n05/10/2026- *Abertura chamados para Inclusão da aplicação no CMDB (inventário de ativos) da Claro: Resp- Wagner;* Mapeamento de Perfis x Owners- Responsável: Rogério e time Catalde;*Criação dos grupos de aprovadores;* Definições para o Ambiente de Homologação do PING",
+  "statusProjeto": "RISCO: A data final do projeto foi revisada em função do período de freezing previsto entre 11/11/2025 e 07/01/2026.\n17/12/2026- Necessário cadastrar indivudualmenete usuários Brasilcenter- responsável: Logística\n11/12/2026- Revisar cadastros usuários ativos TMS e padronizar logins para números das matriculas- Responsável: Logiticaa\n24/11/2026-*-Solicitações de acessos a platafomas externas da CATALDE feitas através do TMS, devem ser migradas para a própria platoforma- responsavel: Catalde; * Definir a quantidasde de perfis que os usuário poderão ter acessos -*Responsavel: Logistica: *- Definir  configuração dos Claims no PING Identity- responsavel: Catalde;* Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística.\n19/11/2026- Revisar os cadastros da base TMS e validar sua existência e conformidade no SGT3 e AD. Responsável: Logística;* Criação de um grupo no Teams com a participação da Catalde ao chat para agilizar retornos com dúvidas refernte as configurações do IGA e do PING- Responsavél: Logistica\n09/11/2026- Definido 02 níveis para aprovações no IGA. Incilmente será realizado manulmente pela equipe GA até aumatização do IGA. Pendente envio do escopo técnico dos perfis no TMS \n05/10/2026- *Abertura chamados para Inclusão da aplicação no CMDB (inventário de ativos) da Claro: Resp- Wagner;* Mapeamento de Perfis x Owners- Responsável: Rogério e time Catalde;*Criação dos grupos de aprovadores;* Definições para o Ambiente de Homologação do PING",
   "financeiro": [
     {
       "id": "LOG-079",
@@ -3889,7 +3921,7 @@
   "fonte": {
     "arquivo": "LOG-079 -TMS Criação do Segundo Fator de Autenticação.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-079%20-TMS%20Cria%C3%A7%C3%A3o%20do%20Segundo%20Fator%20de%20Autentica%C3%A7%C3%A3o.xlsx?web=1",
-    "extraidoEm": "2026-12-16T10:00:26-03:00",
-    "excelModificadoEm": "2026-12-16T09:43:29-03:00"
+    "extraidoEm": "2026-12-17T16:12:11-03:00",
+    "excelModificadoEm": "2026-12-17T16:08:53-03:00"
   }
 }
