@@ -17,11 +17,7 @@
   "prioridade": "P0",
   "tipoAgenda": "Geral",
   "frenteTransversal": "",
-<<<<<<< HEAD
   "okrs": "",
-=======
-  "okrs": "14.",
->>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -3250,11 +3246,7 @@
   "fonte": {
     "arquivo": "LOG-082 - Auditoria 2026.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-082%20-%20Auditoria%202026.xlsx?web=1",
-<<<<<<< HEAD
-    "extraidoEm": "2026-12-16T15:45:17-03:00",
-=======
-    "extraidoEm": "2026-12-16T08:29:47-03:00",
->>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
+    "extraidoEm": "2026-12-17T11:02:16-03:00",
     "excelModificadoEm": "2026-12-15T15:00:34-03:00"
   }
 }
