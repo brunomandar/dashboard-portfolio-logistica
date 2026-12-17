@@ -318,6 +318,52 @@ def ano_projeto(valor):
     return m.group(0) if m else str(valor).strip()
 
 
+def eh_numeracao(valor):
+    """True para valores que são só numeração de linha, ex.: 14, "14.", "03."."""
+    if isinstance(valor, (int, float)) and not isinstance(valor, bool):
+        return True
+    return bool(re.fullmatch(r"\s*\d{1,3}\s*[.)]?\s*", str(valor)))
+
+
+def valor_por_prefixo(ws, *prefixos):
+    """Valor do 1º rótulo da One_Page que começa com um dos prefixos ("Frente Transv.:", "OKRs:"...).
+    Procura: texto após ":" na própria célula; células à direita (pula vazias/mescladas, até 6);
+    e, se não achar, a célula logo abaixo. Linhas 1-40, colunas A-T."""
+    alvos = [chave(p) for p in prefixos]
+    for r in range(1, 41):
+        for c in range(1, 21):
+            v = ws.cell(r, c).value
+            if not isinstance(v, str) or not v.strip():
+                continue
+            primeira = v.split("\n")[0]
+            rotulo = primeira.split(":")[0]
+            k = chave(rotulo)
+            if not any(k.startswith(a) for a in alvos) or len(k) > len(max(alvos, key=len)) + 12:
+                continue
+            # 1) texto após ":" na mesma célula (ex.: "Frente Transv.: Novos negócios...")
+            if ":" in v:
+                resto = v.split(":", 1)[1].strip()
+                if resto:
+                    return texto_celula(resto)
+            # 2) células à direita, pulando vazias (rótulo mesclado), até encontrar valor ou outro rótulo
+            # para antes da coluna I (9), onde começa o Macro Cronograma (numeração "01.", "14."...)
+            for cc in range(c + 1, min(c + 7, 9)):
+                valor = limpar(ws.cell(r, cc).value)
+                if valor == "":
+                    continue
+                if isinstance(valor, str) and valor.strip().endswith(":") and len(valor) < 40:
+                    break  # outro rótulo: não pertence a este campo
+                if eh_numeracao(valor):
+                    break  # numeração de linha não é valor do campo
+                return texto_celula(valor)
+            # 3) logo abaixo
+            abaixo = limpar(ws.cell(r + 1, c).value)
+            if abaixo == "" or eh_numeracao(abaixo) or (isinstance(abaixo, str) and abaixo.strip().endswith(":")):
+                return ""  # vazio: o dashboard mostra "-"
+            return texto_celula(abaixo)
+    return ""
+
+
 def ler_one_page(ws):
     rot = mapa_rotulos(ws)
     dados = {
@@ -335,6 +381,8 @@ def ler_one_page(ws):
         "status": valor_ao_lado(ws, rot, "Status:"),
         "prioridade": valor_ao_lado(ws, rot, "Prioridade:"),
         "tipoAgenda": valor_ao_lado(ws, rot, "Tipo de Agenda:"),
+        "frenteTransversal": valor_por_prefixo(ws, "Frente Transversal", "Frente Transv"),
+        "okrs": valor_por_prefixo(ws, "OKRs", "OKR"),
         "anoProjeto": ano_projeto(ws["G4"].value) or ano_projeto(valor_ao_lado(ws, rot, "Ano:", "Ano do Projeto:", "Ano Projeto:")),
         "ganhoProjeto": valor_ao_lado(ws, rot, "Ganho Projeto:"),
         "escopo": valor_abaixo(ws, rot, "Escopo:"),
@@ -569,6 +617,8 @@ def processar(caminho):
         "situacao": situacao_de(one["status"], one["risco"]),
         "prioridade": one["prioridade"],
         "tipoAgenda": one["tipoAgenda"],
+        "frenteTransversal": one["frenteTransversal"],
+        "okrs": one["okrs"],
         "anoProjeto": one["anoProjeto"],
         "ganhoProjeto": one["ganhoProjeto"],
         "tipos": tipos,
@@ -799,6 +849,8 @@ def main():
             projetos.append(projeto)
             vistos[pid] = nome
             reprog = [etapa for etapa in projeto["macroAtividades"] + projeto["cronogramaDetalhado"] if etapa.get("anotacao")]
+            if not projeto.get("frenteTransversal") or not projeto.get("okrs"):
+                print(f"  AVISO {pid}: Frente Transv. = '{projeto.get('frenteTransversal') or '-'}' | OKRs = '{projeto.get('okrs') or '-'}' (vazio = rótulo não encontrado na One_Page ou célula sem valor)")
             if not projeto.get("anoProjeto"):
                 print(f"  AVISO {pid}: ano do projeto (One_Page G4) vazio ou sem valor calculado - abra o Excel, confira a G4 e salve.")
             print(f"  OK  {pid}  {projeto['projeto']}  [{len(projeto['entregaveis'])} entregável(is)]  [Excel salvo em {projeto['fonte']['excelModificadoEm'][:16].replace('T', ' ')}]" + (f"  [{len(reprog)} etapa(s) reprogramada(s)]" if reprog else ""))

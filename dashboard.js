@@ -200,9 +200,15 @@ window.DASHBOARD_SHOW_META = true;
       : true;
   }
 
+  // De/para das gerências unificadas: o Excel continua com o nome antigo; o dashboard sempre mostra o nome completo
+  const GERENCIA_DE_PARA = {
+    cds: 'Armazenagem, Reversa e Reparo', cd: 'Armazenagem, Reversa e Reparo', reparo: 'Armazenagem, Reversa e Reparo', armazenagemreversaereparo: 'Armazenagem, Reversa e Reparo',
+    transportes: 'Transporte, Comex, Int. Logística e Atendimento', transporte: 'Transporte, Comex, Int. Logística e Atendimento', intlogistica: 'Transporte, Comex, Int. Logística e Atendimento', inteligencialogistica: 'Transporte, Comex, Int. Logística e Atendimento', analytics: 'Transporte, Comex, Int. Logística e Atendimento', dessistemico: 'Transporte, Comex, Int. Logística e Atendimento', desenvolvimentosistemico: 'Transporte, Comex, Int. Logística e Atendimento', transportecomexinteligencialogisticaeatendimento: 'Transporte, Comex, Int. Logística e Atendimento'
+  };
+  window.GERENCIA_DE_PARA = GERENCIA_DE_PARA;
   function normalizeGerencia(value) {
-    const key = clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    return /^(analytics|des\.? sistemico|desenvolvimento sistemico|int\.? logistica)$/.test(key) ? 'Int. Logística' : value;
+    const key = clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    return GERENCIA_DE_PARA[key] || value;
   }
 
   function prepareProjects(projects) {
@@ -237,7 +243,8 @@ window.DASHBOARD_SHOW_META = true;
     const definitions = [
       { selector: '#filterIniciativa', emptyLabel: 'Todas', getter: project => clean(first(project, ['iniciativa','forum','fórum'])) },
       { selector: '#filterPontoFocal', emptyLabel: 'Todos', getter: project => clean(first(project, ['pontoFocal','ponto_focal','ponto focal'])) },
-      { selector: '#filterFocalAcomp', emptyLabel: 'Todos', getter: project => clean(first(project, ['pmo','focalAcompanhamento'])) }
+      { selector: '#filterFocalAcomp', emptyLabel: 'Todos', getter: project => clean(first(project, ['pmo','focalAcompanhamento'])) },
+      { selector: '#filterFrente', emptyLabel: 'Todas', getter: project => clean(first(project, ['frenteTransversal','frenteTransv','frente'])) }
     ];
     definitions.forEach(({ selector, emptyLabel, getter }) => {
       const select = $(selector);
@@ -249,7 +256,7 @@ window.DASHBOARD_SHOW_META = true;
     });
   }
   // Filtros com checkbox (seleção múltipla): valores marcados ficam em select.dataset.multi
-  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp', 'filterRisco'];
+  const MULTI_FILTER_IDS = ['filterAno', 'filterMes', 'filterGerencia', 'filterStatus', 'filterPrioridade', 'filterIniciativa', 'filterPontoFocal', 'filterFocalAcomp', 'filterRisco', 'filterFrente'];
   const enabledOptionValues = select => select ? [...select.options].filter(option => !option.disabled).map(option => option.value).filter(Boolean) : [];
   // Anos marcados (sempre ao menos 1; padrão 2026) e meses marcados (índices 0-11; vazio = todos)
   function selectedYears() {
@@ -284,6 +291,7 @@ window.DASHBOARD_SHOW_META = true;
     const focalAcompList = activeMultiValues('filterFocalAcomp');
     const prioridadeList = activeMultiValues('filterPrioridade');
     const riscoList = activeMultiValues('filterRisco');
+    const frenteList = activeMultiValues('filterFrente');
     // Tipo de Agenda: seleção única (Todas / Estratégica / Geral)
     const agendaValue = $('#filterAgenda')?.value || '';
     const agendaList = agendaValue ? [agendaValue] : [];
@@ -299,7 +307,7 @@ window.DASHBOARD_SHOW_META = true;
       iniciativa: singleOf(iniciativaList),
       pontoFocal: singleOf(pontoFocalList),
       focalAcomp: singleOf(focalAcompList),
-      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList, riscoList
+      gerenciaList, statusList, iniciativaList, pontoFocalList, focalAcompList, prioridadeList, agendaList, riscoList, frenteList
     };
   }
 
@@ -410,6 +418,7 @@ window.DASHBOARD_SHOW_META = true;
       (!filters.gerenciaList.length || filters.gerenciaList.includes(clean(project.area))) &&
       (!filters.statusList.length || filters.statusList.includes(clean(project.status))) &&
       (!filters.prioridadeList.length || filters.prioridadeList.includes(roadmapKey(project))) &&
+      (!filters.frenteList.length || filters.frenteList.includes(clean(first(project, ['frenteTransversal','frenteTransv','frente'])))) &&
       (!filters.riscoList.length || filters.riscoList.map(v => v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()).includes(clean(project.risco).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())) &&
       (!filters.ganho || clean(project.ganhoProjeto) === filters.ganho) &&
       (!filters.tipo || arrayOf(project.tipos).map(clean).includes(filters.tipo)) &&
@@ -713,10 +722,11 @@ window.DASHBOARD_SHOW_META = true;
 
   // Alterna o eixo do gráfico: 'gerencia' (padrão) ou 'focal' (Focal Acompanhamento)
   state.mfMode = state.mfMode || 'gerencia';
-  window.toggleManagerForum = () => {
+  // mode: 'focal' ou 'frente'; clicar de novo no modo ativo volta para 'gerencia'
+  window.toggleManagerForum = (mode = 'focal') => {
     const host = $('#destaques .card');
     const body = host && host.querySelector('.mf-body');
-    const next = state.mfMode === 'focal' ? 'gerencia' : 'focal';
+    const next = state.mfMode === mode ? 'gerencia' : mode;
     if (!body) { state.mfMode = next; renderManagerForum(filteredProjects()); return; }
     body.classList.add('mf-leave');
     setTimeout(() => { state.mfMode = next; renderManagerForum(filteredProjects(), true); }, 220);
@@ -725,9 +735,11 @@ window.DASHBOARD_SHOW_META = true;
     const host = $('#destaques .card');
     if (!host) return;
     const byFocal = state.mfMode === 'focal';
-    const groupOf = project => byFocal ? clean(first(project, ['pmo','focalAcompanhamento'])) : clean(project.area);
+    const byFrente = state.mfMode === 'frente';
+    const groupOf = project => byFrente ? clean(first(project, ['frenteTransversal','frenteTransv','frente'])) : byFocal ? clean(first(project, ['pmo','focalAcompanhamento'])) : clean(project.area);
     const valid = projects.filter(project => groupOf(project) && groupOf(project) !== 'Não informado');
-    const forumOf = project => clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado';
+    // Frente Transv.: séries por Gerência (Frente x Gerência); demais visões: séries por Fórum
+    const forumOf = project => byFrente ? (clean(project.area) || 'Não informado') : (clean(first(project, ['iniciativa','forum','fórum'])) || 'Não informado');
     const forums = Object.entries(countsBy(valid, forumOf))
       .filter(([key]) => key !== 'Não informado')
       .sort((a, b) => b[1] - a[1])
@@ -744,21 +756,22 @@ window.DASHBOARD_SHOW_META = true;
     const managers = Object.entries(countsBy(valid, groupOf))
       .sort((a, b) => b[1] - a[1])
       .map(([key]) => key);
-    const baseColors = ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
+    const baseColors = byFrente ? ['#530b03', '#c00000', '#df3232', '#ed7d31', '#ffc000', '#7f7f7f', '#bfbfbf', '#1f1f1f'] : ['#530b03', '#df3232', '#bfbfbf', '#ffc000', '#7f7f7f', '#1f1f1f'];
     const isDgp = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() === 'dgp';
     let colorIndex = 0;
-    const colors = forums.map(forum => isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
+    const colors = forums.map(forum => byFrente ? baseColors[colorIndex++ % baseColors.length] : isConsultoria(forum) ? '#ed7d31' : isDgp(forum) ? '#a3a3a3' : isIcg(forum) ? '#ffc000' : isConsDgp(forum) ? '#7f7f7f' : baseColors[colorIndex++ % baseColors.length]);
     const listAttrMF = (title, list) => `data-list-title="${esc(title)}" data-list-tip="${esc(JSON.stringify(list.slice().sort((a, b) => idNumber(a.id) - idNumber(b.id)).map(project => `${project.id} · ${clean(project.projeto)}`)))}"`;
     const max = Math.max(1, ...managers.flatMap(manager => forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length)));
-    const title = byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
-    const unit = byFocal ? 'focal(is) de acompanhamento' : 'gerência(s)';
-    const toggleLabel = byFocal ? '⇄ Ver por Gerência' : '⇄ Ver por Focal Acomp.';
+    const title = byFrente ? 'Demandas por Frente Transv. x Gerência' : byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
+    const unit = byFrente ? 'frente(s) transversal(is)' : byFocal ? 'focal(is) de acompanhamento' : 'gerência(s)';
+    const focalLabel = byFocal ? '⇄ Ver por Gerência' : '⇄ Ver por Focal Acomp.';
+    const frenteLabel = byFrente ? '⇄ Ver por Gerência' : '⇄ Ver por Frente Transv.';
     const sectionTitle = $('#destaques .section-head h2');
-    if (sectionTitle) sectionTitle.textContent = byFocal ? 'Demandas por Focal Acomp. x Fórum' : 'Demandas por Gerência x Fórum';
-    host.innerHTML = `<div class="mf-title-row"><h3>${title}</h3><button type="button" class="mf-toggle" onclick="toggleManagerForum()" title="Alternar entre Gerência e Focal Acompanhamento">${toggleLabel}</button></div><div class="mf-body${animate ? ' mf-enter' : ''}"><div class="manager-total">Total: <b>${valid.length}</b> projeto(s) em <b>${managers.length}</b> ${unit}</div><div class="manager-scroll"><div class="manager-chart">${managers.map(manager => {
+    if (sectionTitle) sectionTitle.textContent = title;
+    host.innerHTML = `<div class="mf-title-row"><h3>${title}</h3><div class="mf-toggles"><button type="button" class="mf-toggle${byFocal ? ' active' : ''}" onclick="toggleManagerForum('focal')" title="Alternar entre Gerência e Focal Acompanhamento">${focalLabel}</button><button type="button" class="mf-toggle${byFrente ? ' active' : ''}" onclick="toggleManagerForum('frente')" title="Alternar entre Gerência e Frente Transversal">${frenteLabel}</button></div></div><div class="mf-body${animate ? ' mf-enter' : ''}"><div class="manager-total">Total: <b>${valid.length}</b> projeto(s) em <b>${managers.length}</b> ${unit}</div><div class="manager-scroll"><div class="manager-chart">${managers.map(manager => {
       const values = forums.map(forum => valid.filter(project => groupOf(project) === manager && forumOf(project) === forum).length);
       return `<div class="manager-group"><div class="manager-bars">${values.map((value, index) => value <= 0 ? '' : `<div ${listAttrMF(`${manager} · ${forums[index]}`, valid.filter(project => groupOf(project) === manager && forumOf(project) === forums[index]))} style="position:relative;height:${Math.max(10, value * 150 / max)}px;background:${colors[index]}">${value > 0 ? `<span style="position:absolute;left:50%;top:-24px;transform:translateX(-50%);z-index:5;display:block;font-size:12px;font-weight:800;color:#111827;line-height:1;white-space:nowrap;pointer-events:none">${value}</span>` : ''}</div>`).join('')}</div><span>${esc(manager)}</span><em class="manager-count">${valid.filter(project => groupOf(project) === manager).length} projeto(s)</em></div>`;
-    }).join('')}</div></div><div class="manager-legend">${forums.map((forum, index) => `<div><span style="background:${colors[index]}"></span>${esc(forum)}</div>`).join('') || '<div>Sem fóruns disponíveis no recorte.</div>'}</div></div>`;
+    }).join('')}</div></div><div class="manager-legend">${forums.map((forum, index) => `<div><span style="background:${colors[index]}"></span>${esc(forum)}</div>`).join('') || (byFrente ? '<div>Sem gerências disponíveis no recorte.</div>' : '<div>Sem fóruns disponíveis no recorte.</div>')}</div></div>`;
   }
 
   function monthRange(key) {
@@ -782,12 +795,16 @@ window.DASHBOARD_SHOW_META = true;
     return '';
   }
 
-  // Roadmap: Concluído = status L5 ou prioridade "Concluído"; demais seguem a prioridade
+  // Roadmap: segue o campo Prioridade; L5 sem prioridade = Concluído
   const ROADMAP_RANK = { P0: 0, P1: 1, P2: 2, Congelado: 3, Cancelado: 4, 'Concluído': 5, '': 6 };
   function roadmapKey(item) {
     const prioridade = String(item?.prioridade ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().trim();
-    if (String(item?.status ?? '').toUpperCase().trim() === 'L5' || prioridade.startsWith('CONCLUID')) return 'Concluído';
-    return priorityKey(item?.prioridade);
+    // Roadmap segue o campo Prioridade (P0, P1, P2, Congelado, Cancelado, Concluído)
+    if (prioridade.startsWith('CONCLUID')) return 'Concluído';
+    const key = priorityKey(item?.prioridade);
+    if (key) return key;
+    // Sem prioridade válida: L5 continua aparecendo como Concluído
+    return String(item?.status ?? '').toUpperCase().trim() === 'L5' ? 'Concluído' : '';
   }
 
   const PRIORITY_RANK = { P0: 0, P1: 1, P2: 2, Congelado: 3, Cancelado: 4, '': 5 };
@@ -1527,8 +1544,8 @@ window.DASHBOARD_SHOW_META = true;
     const initiative = clean(first(project, ['iniciativa','forum','fórum'])) || 'Iniciativa não informada';
     view.innerHTML = `
       <div class="project-topbar"><button class="back" type="button" onclick="closeProject()">← Voltar ao portfólio</button><select class="project-selector" onchange="openProject(this.value)">${state.projects.map(item => `<option value="${esc(item.id)}" ${item.id === project.id ? 'selected' : ''}>${esc(item.id)} · ${esc(item.projeto)}</option>`).join('')}</select><div class="project-search"><input type="search" id="projectSearch" placeholder="Buscar projeto por nome ou LOG..." autocomplete="off" oninput="searchProjects(this.value)" onkeydown="if(event.key==='Enter'){const f=document.querySelector('#projectSearchResults [data-id]');if(f)openProject(f.dataset.id);}"><div id="projectSearchResults" class="project-search-results"></div></div></div>
-      <section class="project-hero hero-v9"><div class="hero-main"><div class="pid">${esc(project.id)} · ${esc(project.area || 'Não informado')} · ${esc(initiative)}</div><h1>${esc(project.projeto || 'Projeto sem nome')}</h1><div class="hero-tags-row"><div class="meta-row"><span class="chip">${esc(project.status || 'Sem estágio')}</span><span class="chip">${esc(project.prioridade || 'S/P')}</span><span class="chip green">${esc(project.ganhoProjeto || 'Não informado')}</span><span class="chip risk-tag risk-${clean(project.risco || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '') || 'na'}">Risco - ${esc(project.risco || 'Não informado')}</span></div></div></div></section>
-      <section class="detail-grid">${dateCard('Início', project.inicio, project.inicioAnotacao)}${dateCard('Término', project.termino, project.terminoAnotacao)}<article class="card detail"><small>Ponto focal</small><b title="${esc(project.pontoFocal)}">${esc(compact(project.pontoFocal || 'Não informado', 25))}</b></article><article class="card detail"><small>Focal Acompanhamento</small><b title="${esc(project.pmo)}">${esc(compact(project.pmo || 'Não informado', 25))}</b></article></section>
+      <section class="project-hero hero-v9"><div class="hero-main"><div class="hero-top"><div class="pid">${esc(project.id)} · ${esc(project.area || 'Não informado')} · ${esc(initiative)}</div></div><h1>${esc(project.projeto || 'Projeto sem nome')}</h1><div class="hero-tags-row"><div class="meta-row"><span class="chip">${esc(project.status || 'Sem estágio')}</span><span class="chip">${esc(project.prioridade || 'S/P')}</span><span class="chip green">${esc(project.ganhoProjeto || 'Não informado')}</span><span class="chip risk-tag risk-${clean(project.risco || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '') || 'na'}">Risco - ${esc(project.risco || 'Não informado')}</span></div><div class="hero-info-row"><span class="hero-info"><small>Frente Transv.</small><b title="${esc(clean(first(project, ['frenteTransversal','frenteTransv','frente'])) || '-')}">${esc(clean(first(project, ['frenteTransversal','frenteTransv','frente'])) || '-')}</b></span><span class="hero-info"><small>OKRs</small><b title="${esc(clean(project.okrs) || '-')}">${esc(clean(project.okrs) || '-')}</b></span></div></div></div></section>
+      <section class="detail-grid">${dateCard('Início', project.inicio, project.inicioAnotacao)}${dateCard('Término', project.termino, project.terminoAnotacao)}<article class="card detail"><small>Ponto focal</small><b class="focal-name" title="${esc(project.pontoFocal)}">${esc(clean(project.pontoFocal).split(/\s+/).filter(Boolean).slice(0, 2).join(' ') || 'Não informado')}</b></article><article class="card detail"><small>Focal Acomp.</small><b title="${esc(project.pmo)}">${esc(compact(project.pmo || 'Não informado', 25))}</b></article></section>
       <section class="detail-grid"><article class="card detail"><small>Saving Opex 12M</small><b>${cardMM(savingField(project, 'opex12M'))}</b></article><article class="card detail"><small>Saving Capex 12M</small><b>${cardMM(savingField(project, 'capex12M'))}</b></article><article class="card detail"><small>Saving total 12M</small><b>${cardMM(savingField(project, 'total12M'))}</b></article><article class="card detail"><small>Saving 2026</small><b>${cardMM(savingField(project, 'total2026'))}</b></article></section>
       <section class="section two-col"><article class="card text-card scroll-card"><div class="chart-title">Escopo do projeto</div><p class="scroll-content">${esc(project.escopo || 'Escopo não preenchido no arquivo de origem.')}</p></article><article class="card text-card scroll-card"><div class="chart-title">Principais entregáveis</div><ul class="checklist scroll-content">${deliverables.length ? deliverables.map(item => `<li>${esc(item)}</li>`).join('') : '<li>Entregáveis não preenchidos no arquivo de origem.</li>'}</ul></article></section>
       <section class="section"><div class="section-head"><div><h2>Cronograma do projeto</h2><p>Alternância entre visão executiva e detalhada.</p></div></div><div class="tabs"><button class="tab ${state.scheduleMode === 'macro' ? 'active' : ''}" type="button" ${scheduleSummaryAttr(project, 'macro', 'Resumo do Macro Cronograma')} onclick="switchSchedule('macro')">Macro Cronograma</button>${canOpenDetailed(project) ? `<button class="tab ${state.scheduleMode === 'detalhado' ? 'active' : ''}" type="button" ${scheduleSummaryAttr(project, 'detalhado', 'Resumo do cronograma detalhado')} onclick="switchSchedule('detalhado')">Cronograma detalhado</button>` : `<button class="tab tab-locked" type="button" disabled title="Cronograma detalhado disponível apenas para projetos da gerência de Transportes">🔒 Cronograma detalhado</button>`}</div><article class="card roadmap-card" id="projectSchedule">${scheduleCard(project, state.scheduleMode)}</article></section>
