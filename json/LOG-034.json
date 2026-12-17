@@ -17,7 +17,11 @@
   "prioridade": "Concluído",
   "tipoAgenda": "Geral",
   "frenteTransversal": "",
+<<<<<<< HEAD
   "okrs": "",
+=======
+  "okrs": "14.",
+>>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
   "anoProjeto": "2026",
   "ganhoProjeto": "Qualitativo",
   "tipos": [],
@@ -3778,7 +3782,11 @@
   "fonte": {
     "arquivo": "LOG-034 - FORECAST x Real Variações de Demandas – IBP.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-034%20-%20FORECAST%20x%20Real%20Varia%C3%A7%C3%B5es%20de%20Demandas%20%E2%80%93%20IBP.xlsx?web=1",
+<<<<<<< HEAD
     "extraidoEm": "2026-12-16T15:45:17-03:00",
+=======
+    "extraidoEm": "2026-12-16T08:29:47-03:00",
+>>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
     "excelModificadoEm": "2026-12-15T09:04:03-03:00"
   }
 }

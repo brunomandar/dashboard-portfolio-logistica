@@ -318,6 +318,7 @@ def ano_projeto(valor):
     return m.group(0) if m else str(valor).strip()
 
 
+<<<<<<< HEAD
 def eh_numeracao(valor):
     """True para valores que são só numeração de linha, ex.: 14, "14.", "03."."""
     if isinstance(valor, (int, float)) and not isinstance(valor, bool):
@@ -325,6 +326,8 @@ def eh_numeracao(valor):
     return bool(re.fullmatch(r"\s*\d{1,3}\s*[.)]?\s*", str(valor)))
 
 
+=======
+>>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
 def valor_por_prefixo(ws, *prefixos):
     """Valor do 1º rótulo da One_Page que começa com um dos prefixos ("Frente Transv.:", "OKRs:"...).
     Procura: texto após ":" na própria célula; células à direita (pula vazias/mescladas, até 6);
@@ -346,13 +349,18 @@ def valor_por_prefixo(ws, *prefixos):
                 if resto:
                     return texto_celula(resto)
             # 2) células à direita, pulando vazias (rótulo mesclado), até encontrar valor ou outro rótulo
+<<<<<<< HEAD
             # para antes da coluna I (9), onde começa o Macro Cronograma (numeração "01.", "14."...)
             for cc in range(c + 1, min(c + 7, 9)):
+=======
+            for cc in range(c + 1, min(c + 7, 31)):
+>>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
                 valor = limpar(ws.cell(r, cc).value)
                 if valor == "":
                     continue
                 if isinstance(valor, str) and valor.strip().endswith(":") and len(valor) < 40:
                     break  # outro rótulo: não pertence a este campo
+<<<<<<< HEAD
                 if eh_numeracao(valor):
                     break  # numeração de linha não é valor do campo
                 return texto_celula(valor)
@@ -361,6 +369,12 @@ def valor_por_prefixo(ws, *prefixos):
             if abaixo == "" or eh_numeracao(abaixo) or (isinstance(abaixo, str) and abaixo.strip().endswith(":")):
                 return ""  # vazio: o dashboard mostra "-"
             return texto_celula(abaixo)
+=======
+                return texto_celula(valor)
+            # 3) logo abaixo
+            abaixo = limpar(ws.cell(r + 1, c).value)
+            return texto_celula(abaixo) if abaixo != "" else ""
+>>>>>>> d63b3f05b396d60bedb9be5f719fe028eb4587f2
     return ""
 
 
