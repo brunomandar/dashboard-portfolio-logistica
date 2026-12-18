@@ -3,7 +3,7 @@
   "projeto": "Claro Go (Projeto Beon) - \"contratação de autônomo\"",
   "marcaDgpIcg": "",
   "area": "Desconexão",
-  "pontoFocal": "Bernardino Lagoa",
+  "pontoFocal": "Bruno Feijó",
   "inicio": "2026-01-29",
   "termino": "2027-01-31",
   "inicioAnotacao": "",
@@ -12,8 +12,8 @@
   "iniciativa": "Op. Logística",
   "pmo": "Edinalva",
   "risco": "Baixo",
-  "status": "L0",
-  "situacao": "Planejado",
+  "status": "L4",
+  "situacao": "Em execução",
   "prioridade": "P0",
   "tipoAgenda": "Estratégica",
   "frenteTransversal": "Novos negócios e logística como serviço",
@@ -52,7 +52,7 @@
       "numero": "2",
       "atividade": "Piloto 1 em Guarulhos",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -153,7 +153,7 @@
       "numero": "2",
       "atividade": "Piloto 1 em Guarulhos",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -162,7 +162,7 @@
       "numero": "2.1",
       "atividade": "Executar piloto em Guarulhos (fim 25/05/2026)",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -180,7 +180,7 @@
       "numero": "3.1",
       "atividade": "Apurar resultados e fechar apresentação do piloto",
       "responsavel": "A confirmar",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-05-28",
       "fim": "2026-06-11",
       "anotacao": ""
@@ -207,7 +207,7 @@
       "numero": "4",
       "atividade": "Nova fase do piloto com a Eu Entrego",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-07-21",
       "fim": "2026-07-27",
       "anotacao": ""
@@ -2957,7 +2957,7 @@
   "fonte": {
     "arquivo": "LOG-062 - Claro Go (Projeto Beon) - contratação de autônomo.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-062%20-%20Claro%20Go%20%28Projeto%20Beon%29%20-%20contrata%C3%A7%C3%A3o%20de%20aut%C3%B4nomo.xlsx?web=1",
-    "extraidoEm": "2026-12-17T11:02:16-03:00",
-    "excelModificadoEm": "2026-12-16T08:38:19-03:00"
+    "extraidoEm": "2026-12-18T10:43:37-03:00",
+    "excelModificadoEm": "2026-12-18T10:33:29-03:00"
   }
 }
