@@ -41,52 +41,97 @@
   "macroAtividades": [
     {
       "numero": "1",
-      "atividade": "Estruturação e definição das frentes E2E",
-      "responsavel": "A confirmar",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
+      "atividade": "Definir escopo, objetivos, entregas e premissas",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-01-02",
+      "fim": "2026-02-27",
       "anotacao": ""
     },
     {
       "numero": "2",
-      "atividade": "Piloto 1 em Guarulhos",
+      "atividade": "Mapear restrições e dependências do projeto",
       "responsavel": "Desconexão",
       "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-01-03",
+      "fim": "2026-03-30",
       "anotacao": ""
     },
     {
       "numero": "3",
-      "atividade": "Apuração e apresentação do piloto 1",
-      "responsavel": "A confirmar",
+      "atividade": "Piloto 1 em Guarulhos",
+      "responsavel": "Desconexão/Qualidade",
       "status": 4,
-      "inicio": "2026-05-28",
-      "fim": "2026-06-17",
+      "inicio": "2026-04-02",
+      "fim": "2026-05-25",
       "anotacao": ""
     },
     {
       "numero": "4",
+      "atividade": "Apuração e apresentação do piloto 1",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-06-17",
+      "fim": "2026-06-17",
+      "anotacao": ""
+    },
+    {
+      "numero": "5",
+      "atividade": "Apresentar resultados à diretoria (prazo 17/06)",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-06-17",
+      "fim": "2026-06-17",
+      "anotacao": ""
+    },
+    {
+      "numero": "6",
+      "atividade": "Validar cronograma com time Desconexão (17/06)",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-06-17",
+      "fim": "2026-06-17",
+      "anotacao": ""
+    },
+    {
+      "numero": "7",
       "atividade": "Nova fase do piloto com a Eu Entrego",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-07-21",
       "fim": "2026-07-27",
       "anotacao": ""
     },
     {
-      "numero": "5",
-      "atividade": "3º piloto",
+      "numero": "8",
+      "atividade": "Executar nova fase do piloto (Eu Entrego)",
       "responsavel": "Desconexão",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-07-21",
+      "fim": "2026-07-27",
       "anotacao": ""
     },
     {
-      "numero": "6",
+      "numero": "9",
+      "atividade": "3º piloto",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-08-01",
+      "fim": "2026-09-22",
+      "anotacao": ""
+    },
+    {
+      "numero": "10",
       "atividade": "Encerramento do ciclo de pilotos",
+      "responsavel": "A confirmar",
+      "status": 4,
+      "inicio": "2026-04-02",
+      "fim": "2026-11-30",
+      "anotacao": ""
+    },
+    {
+      "numero": "11",
+      "atividade": "Reunião de encerramento e aprendizados (23/09)",
       "responsavel": "A confirmar",
       "status": 4,
       "inicio": "2026-09-23",
@@ -94,28 +139,82 @@
       "anotacao": ""
     },
     {
-      "numero": "7",
+      "numero": "12",
       "atividade": "Avaliação da diretoria sobre continuidade",
       "responsavel": "Edgar",
-      "status": 2,
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
     },
     {
-      "numero": "8",
+      "numero": "13",
+      "atividade": "Definir próximas etapas após a decisão",
+      "responsavel": "A confirmar",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "14",
       "atividade": "Expansão de campo e redesenho de processos",
       "responsavel": "A confirmar",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
     },
     {
-      "numero": "9",
+      "numero": "15",
+      "atividade": "Ampliar campo com motoboys/squads e regionais",
+      "responsavel": "A confirmar",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "16",
+      "atividade": "Redesenhar jornada de retirada e devolução",
+      "responsavel": "A confirmar",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "17",
       "atividade": "Sistemas, cobrança e governança E2E",
       "responsavel": "TI / Jurídico / Cobrança",
-      "status": "A confirmar",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "18",
+      "atividade": "Evoluir sistemas de pagamento e status",
+      "responsavel": "TI",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "19",
+      "atividade": "Estruturar cobrança e baixa após pagamento",
+      "responsavel": "Jurídico / Cobrança",
+      "status": 0,
+      "inicio": "",
+      "fim": "",
+      "anotacao": ""
+    },
+    {
+      "numero": "20",
+      "atividade": "Implantar governança E2E com KPIs e auditorias",
+      "responsavel": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -124,78 +223,51 @@
   "cronogramaDetalhado": [
     {
       "numero": "1",
-      "atividade": "Estruturação e definição das frentes E2E",
-      "responsavel": "A confirmar",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
+      "atividade": "Definir escopo, objetivos, entregas e premissas",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-01-02",
+      "fim": "2026-02-27",
       "anotacao": ""
     },
     {
       "numero": "1.1",
-      "atividade": "Definir escopo, objetivos, entregas e premissas",
-      "responsavel": "A confirmar",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "1.2",
       "atividade": "Mapear restrições e dependências do projeto",
-      "responsavel": "A confirmar",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-01-03",
+      "fim": "2026-03-30",
       "anotacao": ""
     },
     {
       "numero": "2",
       "atividade": "Piloto 1 em Guarulhos",
-      "responsavel": "Desconexão",
+      "responsavel": "Desconexão/Qualidade",
       "status": 4,
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "2.1",
-      "atividade": "Executar piloto em Guarulhos (fim 25/05/2026)",
-      "responsavel": "Desconexão",
-      "status": 4,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-04-02",
+      "fim": "2026-05-25",
       "anotacao": ""
     },
     {
       "numero": "3",
       "atividade": "Apuração e apresentação do piloto 1",
-      "responsavel": "A confirmar",
-      "status": 4,
-      "inicio": "2026-05-28",
-      "fim": "2026-06-17",
-      "anotacao": ""
-    },
-    {
-      "numero": "3.1",
-      "atividade": "Apurar resultados e fechar apresentação do piloto",
-      "responsavel": "A confirmar",
-      "status": 4,
-      "inicio": "2026-05-28",
-      "fim": "2026-06-11",
-      "anotacao": ""
-    },
-    {
-      "numero": "3.2",
-      "atividade": "Apresentar resultados à diretoria (prazo 17/06)",
-      "responsavel": "A confirmar",
+      "responsavel": "Desconexão",
       "status": 4,
       "inicio": "2026-06-17",
       "fim": "2026-06-17",
       "anotacao": ""
     },
     {
-      "numero": "3.3",
+      "numero": "3.1",
+      "atividade": "Apresentar resultados à diretoria (prazo 17/06)",
+      "responsavel": "Desconexão",
+      "status": 4,
+      "inicio": "2026-06-17",
+      "fim": "2026-06-17",
+      "anotacao": ""
+    },
+    {
+      "numero": "3.2",
       "atividade": "Validar cronograma com time Desconexão (17/06)",
       "responsavel": "Desconexão",
       "status": 4,
@@ -216,7 +288,7 @@
       "numero": "4.1",
       "atividade": "Executar nova fase do piloto (Eu Entrego)",
       "responsavel": "Desconexão",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-07-21",
       "fim": "2026-07-27",
       "anotacao": ""
@@ -225,18 +297,9 @@
       "numero": "5",
       "atividade": "3º piloto",
       "responsavel": "Desconexão",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "5.1",
-      "atividade": "Concluir 3º piloto (semana anterior a 22/09)",
-      "responsavel": "Desconexão",
-      "status": 3,
-      "inicio": "",
-      "fim": "",
+      "status": 4,
+      "inicio": "2026-08-01",
+      "fim": "2026-09-22",
       "anotacao": ""
     },
     {
@@ -245,7 +308,7 @@
       "responsavel": "A confirmar",
       "status": 4,
       "inicio": "2026-09-23",
-      "fim": "2026-09-23",
+      "fim": "2026-11-30",
       "anotacao": ""
     },
     {
@@ -258,34 +321,16 @@
       "anotacao": ""
     },
     {
-      "numero": "6.2",
-      "atividade": "Apresentar feedback do ciclo ao Edgar",
-      "responsavel": "A confirmar",
-      "status": "A confirmar",
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
       "numero": "7",
       "atividade": "Avaliação da diretoria sobre continuidade",
       "responsavel": "Edgar",
-      "status": 2,
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
     },
     {
       "numero": "7.1",
-      "atividade": "Avaliar continuidade ou não da iniciativa",
-      "responsavel": "Edgar",
-      "status": 2,
-      "inicio": "",
-      "fim": "",
-      "anotacao": ""
-    },
-    {
-      "numero": "7.2",
       "atividade": "Definir próximas etapas após a decisão",
       "responsavel": "A confirmar",
       "status": 0,
@@ -297,7 +342,7 @@
       "numero": "8",
       "atividade": "Expansão de campo e redesenho de processos",
       "responsavel": "A confirmar",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -306,7 +351,7 @@
       "numero": "8.1",
       "atividade": "Ampliar campo com motoboys/squads e regionais",
       "responsavel": "A confirmar",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -315,7 +360,7 @@
       "numero": "8.2",
       "atividade": "Redesenhar jornada de retirada e devolução",
       "responsavel": "A confirmar",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -324,7 +369,7 @@
       "numero": "9",
       "atividade": "Sistemas, cobrança e governança E2E",
       "responsavel": "TI / Jurídico / Cobrança",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -333,7 +378,7 @@
       "numero": "9.1",
       "atividade": "Evoluir sistemas de pagamento e status",
       "responsavel": "TI",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -342,7 +387,7 @@
       "numero": "9.2",
       "atividade": "Estruturar cobrança e baixa após pagamento",
       "responsavel": "Jurídico / Cobrança",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
@@ -351,14 +396,14 @@
       "numero": "9.3",
       "atividade": "Implantar governança E2E com KPIs e auditorias",
       "responsavel": "A confirmar",
-      "status": "A confirmar",
+      "status": 0,
       "inicio": "",
       "fim": "",
       "anotacao": ""
     }
   ],
   "historico": [],
-  "statusProjeto": "09/12/2026 - Não possui alteração \n29/09/26 - Projeto aguardando avaliação da diretoria para seguir com as próximas etapas.\n22/09/26 - 3º piloto concluído na última semana.\n22/09/26 - Reunião de encerramento prevista para 23/09 para consolidar resultados e aprendizados; feedback será apresentado ao Edgar, que avaliará a continuidade da iniciativa.\n21/07/26 - Início de nova fase do piloto em Guarulhos, em parceria com a Eu Entrego, com execução programada de 21/07 a 27/07.\n18/06/26 - Novo piloto com novo parceiro em Guarulhos previsto, com data a definir.\n11/06/26 - Necessário atualizar a ação pós-piloto.\n11/06/26 - Reunião de fechamento da apresentação do piloto de Guarulhos realizada; agenda com Edgar para apresentar resultados e alinhar próximos direcionamentos prevista até 17/06.\n01/06/26 - Reunião de apuração de resultados do piloto prevista para 28/05, com apresentação dos resultados após a reunião.\n25/05/26 - Piloto em Guarulhos realizado e finalizado.",
+  "statusProjeto": "18/12/2026 - Todas as etapas do piloto foram concluídas no final de novembro. Aguardando alinhamento com Edgar sobre a continuidade do projeto.\n29/09/26 - Projeto aguardando avaliação da diretoria para seguir com as próximas etapas.\n22/09/26 - 3º piloto concluído na última semana.\n22/09/26 - Reunião de encerramento prevista para 23/09 para consolidar resultados e aprendizados; feedback será apresentado ao Edgar, que avaliará a continuidade da iniciativa.\n21/07/26 - Início de nova fase do piloto em Guarulhos, em parceria com a Eu Entrego, com execução programada de 21/07 a 27/07.\n18/06/26 - Novo piloto com novo parceiro em Guarulhos previsto, com data a definir.\n11/06/26 - Necessário atualizar a ação pós-piloto.\n11/06/26 - Reunião de fechamento da apresentação do piloto de Guarulhos realizada; agenda com Edgar para apresentar resultados e alinhar próximos direcionamentos prevista até 17/06.\n01/06/26 - Reunião de apuração de resultados do piloto prevista para 28/05, com apresentação dos resultados após a reunião.\n25/05/26 - Piloto em Guarulhos realizado e finalizado.",
   "financeiro": [
     {
       "id": "LOG-062",
@@ -2957,7 +3002,7 @@
   "fonte": {
     "arquivo": "LOG-062 - Claro Go (Projeto Beon) - contratação de autônomo.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-062%20-%20Claro%20Go%20%28Projeto%20Beon%29%20-%20contrata%C3%A7%C3%A3o%20de%20aut%C3%B4nomo.xlsx?web=1",
-    "extraidoEm": "2026-12-18T10:43:37-03:00",
-    "excelModificadoEm": "2026-12-18T10:33:29-03:00"
+    "extraidoEm": "2026-12-18T10:58:12-03:00",
+    "excelModificadoEm": "2026-12-18T10:43:25-03:00"
   }
 }

@@ -1197,7 +1197,7 @@
       "detalhe": "Demanda com PPM ( PPM 143811) aberto para SAP. Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro. Em função das prioridades relacionadas ao projeto McKinsey, as demandas de TI encontram-se temporariamente em segundo plano."
     }
   ],
-  "statusProjeto": "11/12/2026 - Pendente confirmação de JOSE ROBERTO SARAFIAN TEIXEIRA sobre a conclusão da análise e aprovação do PPM 143811 na esteira GR, conforme direcionamento informado por Valmir em 05/08.\n03/09/2026 - Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro",
+  "statusProjeto": "18/12/2026  Projeto cadastrado no SharePoint do Financeiro, aguardando validação do Business Plan e da estimativa de benefícios para avaliação pela GR. As demandas de TI seguem temporariamente com menor prioridade devido às iniciativas do projeto McKinsey.\n11/12/2026 - Pendente confirmação de JOSE ROBERTO SARAFIAN TEIXEIRA sobre a conclusão da análise e aprovação do PPM 143811 na esteira GR, conforme direcionamento informado por Valmir em 05/08.\n03/09/2026 - Aguardando reunião de ideação da demanda\nProjeto incluído no SharePoint do Financeiro",
   "financeiro": [
     {
       "id": "LOG-063",
@@ -3856,7 +3856,7 @@
   "fonte": {
     "arquivo": "LOG-063 - S&OP Móvel (Consolidação de OV).xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-063%20-%20S%26OP%20M%C3%B3vel%20%28Consolida%C3%A7%C3%A3o%20de%20OV%29.xlsx?web=1",
-    "extraidoEm": "2026-12-17T11:02:16-03:00",
-    "excelModificadoEm": "2026-12-15T09:23:01-03:00"
+    "extraidoEm": "2026-12-18T10:58:12-03:00",
+    "excelModificadoEm": "2026-12-18T10:50:19-03:00"
   }
 }
