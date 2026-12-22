@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
 Projetos JSON: 79
-Dados atualizados em: 2026-12-22T13:12:27-03:00
+Dados atualizados em: 2026-12-22T13:27:35-03:00
 
 Projetos:
 - LOG-001.json
