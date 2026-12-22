@@ -12,9 +12,9 @@
   "iniciativa": "Op. Transporte",
   "pmo": "Bruno",
   "risco": "Médio",
-  "status": "L0",
-  "situacao": "Atenção",
-  "prioridade": "P1",
+  "status": "L5",
+  "situacao": "Concluído",
+  "prioridade": "Congelado",
   "tipoAgenda": "Geral",
   "frenteTransversal": "Experiência logística e NPS",
   "okrs": "1.1  Custo log. por receita (%)",
@@ -202,7 +202,7 @@
     }
   ],
   "historico": [],
-  "statusProjeto": "07/12/26 - Canais ainda seguem participando das discussões para buscar a melhor solução e execução de um plano de implementação, com previsão de definição a partir de 2027.\n13/11/26 - Sera marcada novos forum com o intuito de realizar o entendimento das outras areas afetadas. Previsão para inicio do projeto só para 2027.\n27/10/26 - Projeto ficou parado devido ao estudo de outras frentes que impactam na demanda. Agenda para 27/10 com o intiuto de finalizar o mapeamento do ecommerce.\n02/10/26 - Agendas em andamento para discutir o melhor modelo a seguir e validar pontos do e-commerce, biometria e outros temas.\n17/09/26 - Agenda prevista para 18/09 para discutir o melhor modelo e validar pontos do e-commerce, biometria e outros temas.\n10/09/26 - Agenda prevista para 11/09 para discutir o melhor modelo e validar pontos do e-commerce.\n09/09/26 - Agenda prevista na semana para discutir o melhor modelo e validar pontos do e-commerce.\n03/09/26 - Agendas recorrentes em andamento para mapear os pontos discutidos, com a biometria como tema principal a adequar ao modelo proposto.\n03/09/26 - Agenda prevista para 04/09 para discutir o melhor modelo e validar biometria e portabilidade, sem ação logística no momento.\n27/08/26 - Kickoff do projeto realizado.",
+  "statusProjeto": "22/12/26 - Na ultima agenda, foi feita a eloboração inicial do desenho de todo o fluxo do projeto. Ainda não esta fechado e esta marcada novas agendas para concretizar o fluxo a partir de 2027.\n07/12/26 - Canais ainda seguem participando das discussões para buscar a melhor solução e execução de um plano de implementação, com previsão de definição a partir de 2027.\n13/11/26 - Sera marcada novos forum com o intuito de realizar o entendimento das outras areas afetadas. Previsão para inicio do projeto só para 2027.\n27/10/26 - Projeto ficou parado devido ao estudo de outras frentes que impactam na demanda. Agenda para 27/10 com o intiuto de finalizar o mapeamento do ecommerce.\n02/10/26 - Agendas em andamento para discutir o melhor modelo a seguir e validar pontos do e-commerce, biometria e outros temas.\n17/09/26 - Agenda prevista para 18/09 para discutir o melhor modelo e validar pontos do e-commerce, biometria e outros temas.\n10/09/26 - Agenda prevista para 11/09 para discutir o melhor modelo e validar pontos do e-commerce.\n09/09/26 - Agenda prevista na semana para discutir o melhor modelo e validar pontos do e-commerce.\n03/09/26 - Agendas recorrentes em andamento para mapear os pontos discutidos, com a biometria como tema principal a adequar ao modelo proposto.\n03/09/26 - Agenda prevista para 04/09 para discutir o melhor modelo e validar biometria e portabilidade, sem ação logística no momento.\n27/08/26 - Kickoff do projeto realizado.",
   "financeiro": [
     {
       "id": "LOG-072",
@@ -2801,7 +2801,7 @@
   "fonte": {
     "arquivo": "LOG-072 - BOOST - Combo Multi no Canal Ecommerce.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-072%20-%20BOOST%20-%20Combo%20Multi%20no%20Canal%20Ecommerce.xlsx?web=1",
-    "extraidoEm": "2026-12-15T16:29:25-03:00",
-    "excelModificadoEm": "2026-12-15T16:14:29-03:00"
+    "extraidoEm": "2026-12-22T14:15:38-03:00",
+    "excelModificadoEm": "2026-12-22T11:47:35-03:00"
   }
 }
