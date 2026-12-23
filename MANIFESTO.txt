@@ -1,7 +1,7 @@
 DASHBOARD PORTFÓLIO LOGÍSTICA — MANIFESTO
 
-Projetos JSON: 79
-Dados atualizados em: 2026-12-23T11:41:51-03:00
+Projetos JSON: 98
+Dados atualizados em: 2026-12-23T12:14:08-03:00
 
 Projetos:
 - LOG-001.json
@@ -44,6 +44,7 @@ Projetos:
 - LOG-048.json
 - LOG-049.json
 - LOG-051.json
+- LOG-052.json
 - LOG-056.json
 - LOG-057.json
 - LOG-058.json
@@ -69,38 +70,35 @@ Projetos:
 - LOG-082.json
 - LOG-083.json
 - LOG-084.json
+- LOG-085.json
+- LOG-086.json
 - LOG-087.json
 - LOG-088.json
 - LOG-089.json
+- LOG-090.json
 - LOG-091.json
 - LOG-092.json
+- LOG-093.json
 - LOG-094.json
 - LOG-095.json
 - LOG-096.json
+- LOG-097.json
+- LOG-098.json
+- LOG-099.json
+- LOG-100.json
+- LOG-101.json
 - LOG-102.json
 - LOG-103.json
+- LOG-104.json
 - LOG-105.json
+- LOG-106.json
+- LOG-107.json
+- LOG-108.json
 - LOG-109.json
 - LOG-110.json
+- LOG-111.json
 - LOG-112.json
-
-Arquivos com erro (não publicados):
-- LOG-052 - Checklist Jornada de Integração e Tracking de Transportadores.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-052 - Checklist Jornada de Integração e Tracking de Transportadores.xlsx'
-- LOG-085 - 8118 - Controle do estoque em poder de técnicos e roteirização.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-085 - 8118 - Controle do estoque em poder de técnicos e roteirização.xlsx'
-- LOG-086 - 8129 - Modelo preditivo de demanda para compra de miscelâneas.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-086 - 8129 - Modelo preditivo de demanda para compra de miscelâneas.xlsx'
-- LOG-090 - 8109 - Aumento do % de retorno de equipamentos (cobrança de clientes).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-090 - 8109 - Aumento do % de retorno de equipamentos (cobrança de clientes).xlsx'
-- LOG-093 - 8106 - Mudança de fornecedores para reversa (custo + receita).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-093 - 8106 - Mudança de fornecedores para reversa (custo + receita).xlsx'
-- LOG-097 - 8110 - Retirada inteligente (parceria com Mercado Livre, lockers).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-097 - 8110 - Retirada inteligente (parceria com Mercado Livre, lockers).xlsx'
-- LOG-098 - 8107 - Revisão da malha de transporte e trade-offs (CDs) - Reforma Tributária.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-098 - 8107 - Revisão da malha de transporte e trade-offs (CDs) - Reforma Tributária.xlsx'
-- LOG-099 - 8108 - Motor de decisão com IA para logística reversa e roteirização (regra dos 25 OSs por moto).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-099 - 8108 - Motor de decisão com IA para logística reversa e roteirização (regra dos 25 OSs por moto).xlsx'
-- LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-100 - 8112 - Ampliar a retenção em loja com prevenção a churn nas devoluções e cancelamentos.xlsx'
-- LOG-101 - 8114 - Evoluir processo de S&OP Móvel (cross time de aparelhos).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-101 - 8114 - Evoluir processo de S&OP Móvel (cross time de aparelhos).xlsx'
-- LOG-104 - 8117 - Redução de complexidade e variabilidade de SKUs (cross com engenharia e compras).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-104 - 8117 - Redução de complexidade e variabilidade de SKUs (cross com engenharia e compras).xlsx'
-- LOG-106 - 8120 - Medir a alta rotatividade de defeito e decidir condenação e compra pelo custo total da cadeia.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-106 - 8120 - Medir a alta rotatividade de defeito e decidir condenação e compra pelo custo total da cadeia.xlsx'
-- LOG-107 - 8121 - Revisar sistema NETSMS para cobrança devida de equipamentos.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-107 - 8121 - Revisar sistema NETSMS para cobrança devida de equipamentos.xlsx'
-- LOG-108 - 8122 - Aumento das vendas de ESIM, reduzindo despesas de aquisição, armazenagem e entrega de SIM Cards.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-108 - 8122 - Aumento das vendas de ESIM, reduzindo despesas de aquisição, armazenagem e entrega de SIM Cards.xlsx'
-- LOG-111 - 8125 - Ofertar serviços de retiradas e entregas para clientes da Claro (ex. - PME).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-111 - 8125 - Ofertar serviços de retiradas e entregas para clientes da Claro (ex. - PME).xlsx'
-- LOG-113 - 8317 - Abastecimento direto e simplificação dos fluxos logísticos para determinados SKUs.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-113 - 8317 - Abastecimento direto e simplificação dos fluxos logísticos para determinados SKUs.xlsx'
-- LOG-114 - 8318 - Ofertar a malha de reversa como serviço para PME e ecommerce.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-114 - 8318 - Ofertar a malha de reversa como serviço para PME e ecommerce.xlsx'
-- LOG-115 - 8319 - Estoque no fornecedor - não ter estoque na Claro para itens recorrentes de alto volume.xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-115 - 8319 - Estoque no fornecedor - não ter estoque na Claro para itens recorrentes de alto volume.xlsx'
-- LOG-116 - 8127 - Compra de materiais pelas EPOs (miscelâneas e itens curva C).xlsx: [Errno 2] No such file or directory: 'C:\\Users\\F305013\\OneDrive - Claro SA\\USER-Transporte - Torre, Performance e Projetos - Sustentação Transporte\\_Suporte operacional e melhoria contínua\\_Portfolio\\0_Portfolio_Logística\\LOG-116 - 8127 - Compra de materiais pelas EPOs (miscelâneas e itens curva C).xlsx'
+- LOG-113.json
+- LOG-114.json
+- LOG-115.json
+- LOG-116.json
