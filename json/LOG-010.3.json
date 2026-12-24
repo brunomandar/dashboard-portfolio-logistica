@@ -71,7 +71,7 @@
       "numero": "04.",
       "atividade": "Deadline envio RFP Round 1",
       "responsavel": "Compras/McK/Log",
-      "status": 3,
+      "status": 4,
       "inicio": "2026-08-11",
       "fim": "2026-09-15",
       "anotacao": "04/09/2026"
@@ -1153,8 +1153,8 @@
   "historico": [
     {
       "data": "2026-12-21",
-      "acoes": "Logistica : Cobrou Mck quando a conclusão equalização",
-      "detalhe": "Mck : Não retornou sobre a conlusão da equalziação"
+      "acoes": "Logistica : Cobrou Mck quando a conclusão equalização R4 final",
+      "detalhe": "Mck : Não retornou sobre a conlusão da equalização"
     },
     {
       "data": "2026-12-08",
@@ -1192,7 +1192,7 @@
       "detalhe": "No que se refere à Movel, o Bruno apresentou uma visão geral das atualizações realizadas na base de fornecedores da operação Expressa, com foco principal nos fornecedores de frete por moto.\nTambém foi informado que o BID está dividido em duas frentes distintas: uma voltada para a operação de SIM Card e outra para E-commerce. Para o E-commerce, a estratégia é utilizar a mesma base de fornecedores já contemplada no BID da Movel.\nEm relação aos fornecedores responsáveis pelas entregas de SIM Card, o Bruno ficou de compartilhar conosco a nova relação de fornecedores para avaliação."
     }
   ],
-  "statusProjeto": "08/12/2026 - A checagem de valores de escolta da Brings foi realizada e está em processo de analise pela Mckinsey\n30/11/2026 - Dispobilizada a lista com as transportadoras finalistas\n27/11/2026- A MCK concluiu o R3 com ganho estimado de R$ 2,2 MM e realizará uma última rodada com a Brinks para inclusão dos custos de escolta. Os finalistas aguardam parecer da área de Risco para definição da premiação, enquanto a Logística solicita manter um quarto fornecedor como backup nas rotas atendidas pela Brinks.\n\n12/11/2026 Equalização 2ª round -  já temos cotações por mes oregião e longtail rota a rota, Próximo round será apenas para fechar cotações que faltram como escolta para algumas transportadoras. Discussão sobre a projeção de cenarios com a escolta já que o frete é calculado por protocolo e a aescolta adicionada a um grupo de protocolos.\n30/10/2026: Retorno Rodada 2",
+  "statusProjeto": "21/12/2026 - Logistica cobrou Mck quanto a equaização do R4\n08/12/2026 - A checagem de valores de escolta da Brings foi realizada e está em processo de analise pela Mckinsey\n30/11/2026 - Dispobilizada a lista com as transportadoras finalistas\n27/11/2026- A MCK concluiu o R3 com ganho estimado de R$ 2,2 MM e realizará uma última rodada com a Brinks para inclusão dos custos de escolta. Os finalistas aguardam parecer da área de Risco para definição da premiação, enquanto a Logística solicita manter um quarto fornecedor como backup nas rotas atendidas pela Brinks.\n\n12/11/2026 Equalização 2ª round -  já temos cotações por mes oregião e longtail rota a rota, Próximo round será apenas para fechar cotações que faltram como escolta para algumas transportadoras. Discussão sobre a projeção de cenarios com a escolta já que o frete é calculado por protocolo e a aescolta adicionada a um grupo de protocolos.\n30/10/2026: Retorno Rodada 2",
   "financeiro": [
     {
       "id": "LOG-010.3",
@@ -3791,7 +3791,7 @@
   "fonte": {
     "arquivo": "LOG-010.3 - BID Transportes - Móvel.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.3%20-%20BID%20Transportes%20-%20M%C3%B3vel.xlsx?web=1",
-    "extraidoEm": "2026-12-24T11:27:51-03:00",
-    "excelModificadoEm": "2026-12-24T11:15:43-03:00"
+    "extraidoEm": "2026-12-24T11:41:33-03:00",
+    "excelModificadoEm": "2026-12-24T11:18:47-03:00"
   }
 }
