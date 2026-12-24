@@ -1189,6 +1189,11 @@
   ],
   "historico": [
     {
+      "data": "2026-12-23",
+      "acoes": "Logistica: Apresentar para gerentes e corrdenadores a conclusão BID",
+      "detalhe": "Reunião 23/12- A reunião teve como foco as iniciativas de evolução do TMS, com destaque para as modificações no fluxo de Canal Vermelho e a implementação da nova tabela de frete, que substituirá o processo atual de cotações"
+    },
+    {
       "data": "2026-12-16",
       "acoes": "Catalde : Agenda para definir massa de teste para testar  a nova tabela no TMS",
       "detalhe": "SAP: Viana ficou de gerar as notas de teste e envair para Catalde\nCatalde : Assim que receber as notas vai montar os protocolos e testar as tabelas\nFicou alinhado que os esse periódo de teste pode levar em torno de 3 dias, prazo para retomar com Catalde dia 21/12"
@@ -3998,7 +4003,7 @@
   "fonte": {
     "arquivo": "LOG-010.1 - BID Transportes - Engenharia.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-010.1%20-%20BID%20Transportes%20-%20Engenharia.xlsx?web=1",
-    "extraidoEm": "2026-12-17T15:02:16-03:00",
-    "excelModificadoEm": "2026-12-17T11:05:11-03:00"
+    "extraidoEm": "2026-12-24T10:59:39-03:00",
+    "excelModificadoEm": "2026-12-24T10:48:00-03:00"
   }
 }
