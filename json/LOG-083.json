@@ -5,7 +5,7 @@
   "area": "Transportes",
   "pontoFocal": "Tiago",
   "inicio": "2026-11-03",
-  "termino": "2027-05-25",
+  "termino": "2027-05-10",
   "inicioAnotacao": "",
   "terminoAnotacao": "",
   "inicioCaptura": "",
@@ -50,46 +50,46 @@
     {
       "numero": "02.",
       "atividade": "Mapa completo da operação atual",
-      "responsavel": "Tiago",
-      "status": 1,
+      "responsavel": "McKinsey",
+      "status": 4,
       "inicio": "2026-11-10",
       "fim": "2026-12-21",
       "anotacao": ""
     },
     {
       "numero": "03.",
-      "atividade": "Elaborar matriz de sinergias e oportunidades",
+      "atividade": "Consolidar matriz preliminar de sinergias",
       "responsavel": "Tiago",
       "status": 0,
       "inicio": "2026-12-22",
-      "fim": "2027-01-04",
+      "fim": "2026-12-29",
       "anotacao": ""
     },
     {
       "numero": "04.",
       "atividade": "Elaboração e comparação de cenários Claro x Desktop",
       "responsavel": "Tiago",
-      "status": 0,
-      "inicio": "2027-01-05",
-      "fim": "2027-02-16",
+      "status": 1,
+      "inicio": "2026-11-19",
+      "fim": "2027-01-28",
       "anotacao": ""
     },
     {
       "numero": "05.",
-      "atividade": "Validação dos cenários",
+      "atividade": "Validar os cenários operacionais e financeiros",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-02-17",
-      "fim": "2027-02-23",
+      "inicio": "2027-01-29",
+      "fim": "2027-02-04",
       "anotacao": ""
     },
     {
       "numero": "06.",
-      "atividade": "Elaborar Business Case (impactos financeiros)",
+      "atividade": "Consolidar o Business Case após a validação dos cenários.",
       "responsavel": "Luisa (McKinsey)",
       "status": 0,
-      "inicio": "2027-02-24",
-      "fim": "2027-03-02",
+      "inicio": "2027-02-05",
+      "fim": "2027-02-11",
       "anotacao": ""
     },
     {
@@ -97,8 +97,8 @@
       "atividade": "Desenho da operação futura",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-03-03",
-      "fim": "2027-03-23",
+      "inicio": "2027-02-12",
+      "fim": "2027-03-04",
       "anotacao": ""
     },
     {
@@ -106,17 +106,17 @@
       "atividade": "Conclusão do processo de integração",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-03-24",
-      "fim": "2027-05-25",
+      "inicio": "2027-03-05",
+      "fim": "2027-05-10",
       "anotacao": ""
     },
     {
       "numero": "09.",
-      "atividade": "",
-      "responsavel": "",
-      "status": "",
-      "inicio": "",
-      "fim": "",
+      "atividade": "Acompanhamento das reuniões de integração Claro x Desktop",
+      "responsavel": "Tiago",
+      "status": 1,
+      "inicio": "2026-11-11",
+      "fim": "2027-05-10",
       "anotacao": ""
     },
     {
@@ -296,7 +296,7 @@
       "numero": 2,
       "atividade": "Mapa completo da operação atual",
       "responsavel": "McKinsey",
-      "status": 1,
+      "status": 4,
       "inicio": "2026-11-10",
       "fim": "2026-12-21",
       "anotacao": ""
@@ -343,7 +343,7 @@
       "responsavel": "Tiago",
       "status": 0,
       "inicio": "2026-12-22",
-      "fim": "2026-12-28",
+      "fim": "2026-12-29",
       "anotacao": ""
     },
     {
@@ -352,7 +352,7 @@
       "responsavel": "Tiago",
       "status": 1,
       "inicio": "2026-11-19",
-      "fim": "2026-12-31",
+      "fim": "2027-01-28",
       "anotacao": ""
     },
     {
@@ -387,8 +387,8 @@
       "atividade": "Padronização dos CDs e validação das 169 rotas",
       "responsavel": "Tiago / McKinsey",
       "status": 1,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-12-18",
+      "fim": "2026-12-24",
       "anotacao": ""
     },
     {
@@ -396,8 +396,8 @@
       "atividade": "Roteirização e dimensionamento da frota",
       "responsavel": "Desktop",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2026-12-28",
+      "fim": "2027-01-11",
       "anotacao": ""
     },
     {
@@ -405,8 +405,8 @@
       "atividade": "Revisão dos custos e capacidade operacional Desktop",
       "responsavel": "Desktop",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2027-01-12",
+      "fim": "2027-01-18",
       "anotacao": ""
     },
     {
@@ -414,8 +414,8 @@
       "atividade": "Validação operacional dos cenários Claro x Desktop",
       "responsavel": "McKinsey/Claro/Desktop",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2027-01-19",
+      "fim": "2027-01-25",
       "anotacao": ""
     },
     {
@@ -423,8 +423,8 @@
       "atividade": "Consolidação dos cenários e oportunidades de sinergia",
       "responsavel": "McKinsey/Claro/Desktop",
       "status": 0,
-      "inicio": "",
-      "fim": "",
+      "inicio": "2027-01-26",
+      "fim": "2027-01-28",
       "anotacao": ""
     },
     {
@@ -432,8 +432,8 @@
       "atividade": "Validar os cenários operacionais e financeiros",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-01-06",
-      "fim": "2027-01-12",
+      "inicio": "2027-01-29",
+      "fim": "2027-02-04",
       "anotacao": ""
     },
     {
@@ -441,8 +441,8 @@
       "atividade": "Consolidar o Business Case após a validação dos cenários.",
       "responsavel": "Luisa (McKinsey)",
       "status": 0,
-      "inicio": "2027-01-13",
-      "fim": "2027-01-19",
+      "inicio": "2027-02-05",
+      "fim": "2027-02-11",
       "anotacao": ""
     },
     {
@@ -450,8 +450,8 @@
       "atividade": "Desenho da operação futura",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-01-20",
-      "fim": "2027-02-09",
+      "inicio": "2027-02-12",
+      "fim": "2027-03-04",
       "anotacao": ""
     },
     {
@@ -459,8 +459,8 @@
       "atividade": "Conclusão do processo de integração",
       "responsavel": "Tiago",
       "status": 0,
-      "inicio": "2027-02-10",
-      "fim": "2027-04-13",
+      "inicio": "2027-03-05",
+      "fim": "2027-05-10",
       "anotacao": ""
     },
     {
@@ -469,7 +469,7 @@
       "responsavel": "Tiago",
       "status": 1,
       "inicio": "2026-11-11",
-      "fim": "2027-04-13",
+      "fim": "2027-05-10",
       "anotacao": ""
     }
   ],
@@ -3109,7 +3109,7 @@
   "fonte": {
     "arquivo": "LOG-083 - RUBY Operação de Transportes Desktop.xlsx",
     "url": "https://corpclarobr.sharepoint.com/sites/USER-Transporte-TorrePerformanceeProjetos/Documentos%20Compartilhados/Sustenta%C3%A7%C3%A3o%20Transporte/_Suporte%20operacional%20e%20melhoria%20cont%C3%ADnua/_Portfolio/0_Portfolio_Log%C3%ADstica/LOG-083%20-%20RUBY%20Opera%C3%A7%C3%A3o%20de%20Transportes%20Desktop.xlsx?web=1",
-    "extraidoEm": "2026-12-22T11:05:52-03:00",
-    "excelModificadoEm": "2026-12-22T10:50:57-03:00"
+    "extraidoEm": "2026-12-28T12:12:07-03:00",
+    "excelModificadoEm": "2026-12-24T13:05:59-03:00"
   }
 }
